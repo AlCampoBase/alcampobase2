@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Al Campo Base – Casa vacanze in Via Castello, 28 a Civitella Alfedena (AQ), nel cuore del Parco Nazionale d'Abruzzo, Lazio e Molise. Prenotazione diretta senza commissioni." />
+  <meta name="robots" content="index, follow" />
+  <title>Al Campo Base – Casa Vacanze a Civitella Alfedena (AQ)</title>
+  <!-- Google Fonts: Fredericka the Great, Cormorant Garamond, Josefin Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700;1,800&family=Fredericka+the+Great&family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS (per le utility strutturali già presenti nel prompt) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icone Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-red': '#f12911',
+            'brand-forest': 'var(--color-dark)',
+            'brand-snow': 'var(--bg-page)',
+            'brand-slate': 'var(--text-on-light)',
+            'brand-wood': 'var(--color-mid)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* =====================================================================
+       VARIABILI STAGIONALI (Impostate automaticamente via JS, invisibili)
+       Default di sicurezza: VERSIONE INVERNALE (21 dic - 21 mar)
+    ===================================================================== */
+    :root {
+      --color-dark: #1b1f2b;
+      --color-mid: #8BB9DA;
+      --color-light: #f0efe9;
+      --bg-page: #1b1f2b;
+      --bg-alt: #8BB9DA;
+      --bg-dark-section: #1b1f2b;
+      --text-main: #f0efe9;
+      --text-on-light: #1b1f2b;
+      --text-on-dark: #f0efe9;
+      --surface-card: #f0efe9;
+      --border-soft: rgba(240, 239, 233, 0.22);
+      --accent-red: #f12911;
+      --whatsapp-green: #25D366;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: "Josefin Sans", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+      transition: background-color 0.4s ease, color 0.4s ease;
+    }
+    /* Classi Tipografiche Fedeli */
+    .font-fredericka {
+      font-family: "Fredericka the Great", serif;
+    }
+    .font-cormorant {
+      font-family: "Cormorant Garamond", serif;
+    }
+    .font-josefin {
+      font-family: "Josefin Sans", sans-serif;
+    }
+    /* Evidenziazione extrabold italic (fallback webfont 700/800) */
+    .cormorant-extra-italic {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-weight: 800;
+    }
+    /* Header Sticky */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: var(--color-light);
+      color: #000000;
+      border-bottom: 2px solid var(--accent-red);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    }
+    /* Menu a tendina */
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 100%;
+      min-width: 240px;
+      background-color: var(--color-light);
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+      padding: 8px 0;
+      z-index: 100;
+    }
+    .dropdown-wrapper:hover .dropdown-menu,
+    .dropdown-wrapper:focus-within .dropdown-menu,
+    .dropdown-menu.open {
+      display: block;
+    }
+    .dropdown-menu a {
+      display: block;
+      padding: 10px 20px;
+      font-family: "Josefin Sans", sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: #f12911;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+    .dropdown-menu a:hover {
+      background-color: rgba(241, 41, 17, 0.08);
+    }
+    /* Sezione Hero: sfondo sfumato integrato + foto in primo piano */
+    .hero-section {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.14), transparent 62%),
+        linear-gradient(
+          180deg,
+          var(--bg-page) 0%,
+          color-mix(in srgb, var(--color-mid) 28%, var(--bg-page)) 52%,
+          var(--bg-page) 100%
+        );
+      color: var(--text-main);
+      padding: 48px 20px 64px;
+      text-align: center;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .hero-media-wrap {
+      position: relative;
+      max-width: 1040px;
+      margin: 0 auto 32px;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .hero-media-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, var(--bg-page) 0%, transparent 12%, transparent 88%, var(--bg-page) 100%),
+        radial-gradient(circle at center, transparent 62%, rgba(0, 0, 0, 0.22) 100%);
+      opacity: 0.55;
+      z-index: 4;
+    }
+    .hero-photo {
+      display: block;
+      width: 100%;
+      max-height: 58vh;
+      object-fit: cover;
+    }
+    @keyframes heroKenBurns {
+      0% {
+        transform: scale(1) translate3d(0, 0, 0);
+      }
+      50% {
+        transform: scale(1.06) translate3d(-1.5%, -1%, 0);
+      }
+      100% {
+        transform: scale(1) translate3d(0, 0, 0);
+      }
+    }
+    .hero-photo--animated {
+      transform-origin: center center;
+      animation: heroKenBurns 22s ease-in-out infinite;
+      will-change: transform;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-photo--animated {
+        animation: none;
+        transform: none;
+      }
+    }
+    /* Divisore intestazione sezione */
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-family: "Fredericka the Great", serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #f12911;
+    }
+    .eyebrow-line {
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background-color: #f12911;
+    }
+    /* Card Punti di Interesse */
+    .poi-card {
+      position: relative;
+      border: 1px solid #1a1a1a;
+      background-color: #ebe3d9;
+      color: #1a1a1a;
+      padding: 5px;
+      border-radius: 16px;
+      overflow: hidden;
+      min-height: 360px;
+      display: flex;
+      align-items: stretch;
+    }
+    .poi-card-inner {
+      position: relative;
+      width: 100%;
+      padding: 28px 26px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      z-index: 2;
+    }
+    .poi-bg-photo {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      bottom: 5px;
+      width: 58%;
+      background-size: cover;
+      background-position: center;
+      z-index: 1;
+      border-radius: 0 11px 11px 0;
+      -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to left, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
+    }
+    .poi-content-limit {
+      max-width: 68%;
+      position: relative;
+      z-index: 3;
+    }
+    /* Galleria Fotografica */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 900px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 600px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      aspect-ratio: 4 / 3;
+      background-color: #111;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    .gallery-caption {
+      position: absolute;
+      bottom: 10px;
+      right: 12px;
+      max-width: 90%;
+      text-align: right;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-family: "Josefin Sans", sans-serif;
+      font-weight: 400;
+      font-size: 15px;
+      color: #f12911;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+    /* Animazione reveal allo scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Widget Meteo Invernale */
+    .winter-widget {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      border-radius: 22px;
+      padding: 28px 26px;
+      background:
+        radial-gradient(circle at 85% 10%, rgba(168, 220, 255, 0.24), transparent 45%),
+        linear-gradient(160deg, #0f2438, #1d4363);
+      box-shadow: 0 20px 50px rgba(15, 36, 56, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f5f9fc;
+      font-family: "Josefin Sans", sans-serif;
+    }
+    .winter-widget .widget-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .winter-widget .widget-title {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .winter-widget .widget-datetime {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #a8dcff;
+      letter-spacing: 0.04em;
+      text-transform: capitalize;
+    }
+    .winter-widget .rows-head {
+      display: grid;
+      grid-template-columns: 1.45fr 1.25fr 0.65fr;
+      gap: 12px;
+      padding: 0 14px 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(245, 249, 252, 0.78);
+    }
+    .winter-widget .rows-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .winter-widget .spot-row {
+      display: grid;
+      grid-template-columns: 1.45fr 1.25fr 0.65fr;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .winter-widget .spot-row:hover {
+      background: rgba(255, 255, 255, 0.14);
+      transform: translateY(-1px);
+    }
+    .winter-widget .spot-name {
+      font-size: 1.02rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .winter-widget .spot-meta {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 300;
+      color: rgba(245, 249, 252, 0.78);
+      margin-top: 3px;
+    }
+    .winter-widget .spot-weather {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.96rem;
+      font-weight: 400;
+    }
+    .winter-widget .spot-snow {
+      justify-self: end;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(168, 220, 255, 0.16);
+      border: 1px solid rgba(168, 220, 255, 0.34);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #a8dcff;
+      white-space: nowrap;
+    }
+    .winter-widget .skeleton {
+      opacity: 0.65;
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .winter-widget .widget-footer {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 300;
+      color: rgba(245, 249, 252, 0.78);
+    }
+    .winter-widget .refresh-btn {
+      background: transparent;
+      color: #a8dcff;
+      border: 1px solid rgba(168, 220, 255, 0.48);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-family: "Josefin Sans", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .winter-widget .refresh-btn:hover {
+      background: rgba(168, 220, 255, 0.16);
+    }
+    /* Banner Cookie/Privacy */
+    #cookie-banner {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(920px, calc(100% - 32px));
+      background: #1b1f2b;
+      color: #f0efe9;
+      border: 1px solid #8BB9DA;
+      border-radius: 16px;
+      padding: 18px 22px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+      z-index: 200;
+    }
+  </style>
+</head>
+<body>
+  <!-- ==================== HEADER – NAVBAR STICKY ==================== -->
+  <header class="site-header">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <!-- Logo SVG Fedele "Al Campo Base" -->
+      <a href="#top" aria-label="Al Campo Base Home" class="shrink-0">
+        <div style="width:200px;height:68.75px;display:block;margin-left:0;margin-right:auto;text-align:left;">
+          <svg width="200" height="68.75" viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg" style="display:block;margin-left:0;margin-right:auto;text-align:left;">
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 163.27 44.88">
+              <defs>
+                <style>
+                  .cls-1{mix-blend-mode:darken}
+                  .cls-2{fill:#f12911;stroke:#000000;stroke-width:0.019;stroke-miterlimit:10}
+                  .cls-3{fill:#f12911;stroke:#f12911;stroke-width:1.364;stroke-linecap:round;stroke-linejoin:round}
+                  .cls-4{font-family:'Mystical Woods', sans-serif;font-size:90px;fill:#eaa852;stroke:#000000;stroke-width:0.1;stroke-miterlimit:10;letter-spacing:0.81px;font-kerning:none}
+                </style>
+              </defs>
+              <g id="Layer_1" data-name="Layer 1">
+                <g>
+                  <path d="M3.659 39.617 C3.474 39.155 3.603 38.191 3.603 38.191 C3.603 38.191 3.723 37.607 3.799 37.316 C3.869 37.046 4.07 36.526 4.07 36.526 C4.07 36.526 8.872 24.406 11.218 18.325 C11.477 17.652 11.741 16.923 11.995 16.306 C12.48 15.13 13.029 13.841 13.461 12.782 C13.84 11.852 14.249 10.849 14.602 9.992 C14.782 9.555 14.994 9.111 15.142 8.681 C15.197 8.521 15.295 8.224 15.307 8.202 C15.333 8.154 15.583 7.605 15.759 7.326 C15.936 7.044 16.193 6.751 16.362 6.532 C16.781 5.985 17.323 5.389 17.768 5.023 C18.216 4.654 18.733 4.261 19.208 4.053 C19.68 3.846 20.186 3.634 20.677 3.587 C20.869 3.569 21.254 3.559 21.254 3.559 C21.254 3.559 22.322 3.582 22.827 3.758 C23.242 3.903 23.634 4.092 23.995 4.337 C24.272 4.525 24.501 4.833 24.706 5.122 C24.989 5.521 25.142 5.992 25.343 6.435 C25.613 7.031 25.869 7.638 26.031 8.272 C26.178 8.852 26.319 9.434 26.472 10.012 C26.688 10.832 26.879 11.246 27.153 12.461 C27.423 13.655 27.756 15.567 28.011 16.032 C28.61 14.414 28.608 14.26 28.871 13.363 C29.034 12.809 29.036 12.438 29.412 11.715 C29.412 11.715 29.905 11.087 30.222 10.843 C30.551 10.591 30.983 10.403 31.315 10.27 C31.803 10.074 32.849 9.938 32.849 9.938 C32.849 9.938 33.383 9.948 33.648 9.982 C34.105 10.041 34.638 10.182 34.981 10.328 C35.506 10.551 36.416 11.239 36.416 11.239 C36.416 11.239 37.11 12.099 37.383 12.579 C37.767 13.255 37.968 14.175 38.209 14.746 C38.537 15.526 39.08 17.129 39.08 17.129 L46.289 36.872 C46.289 36.872 46.475 37.376 46.538 37.638 C46.57 37.77 46.619 38.038 46.619 38.038 C46.619 38.038 46.631 38.22 46.634 38.312 C46.667 39.165 46.711 38.999 46.673 39.343 C46.633 39.7 46.744 39.934 46.392 40.378 C46.229 40.583 46.022 40.62 45.824 40.719 C44.818 41.224 44.186 41.239 43.33 41.17 C42.624 41.112 41.944 40.925 41.32 40.558 C41.166 40.467 40.945 40.337 40.793 40.182 C40.716 40.103 40.572 39.938 40.572 39.938 C40.572 39.938 40.471 39.696 40.441 39.568 C40.382 39.316 40.242 38.831 40.242 38.831 C40.242 38.831 40.09 38.332 40.014 38.083 C39.923 37.788 39.862 37.482 39.784 37.181 C38.426 31.949 36.601 26.763 34.418 21.773 C34.212 21.301 33.954 20.84 33.788 20.362 C33.723 20.173 33.621 19.784 33.621 19.784 C33.621 19.784 33.495 20.036 33.455 20.171 C33.423 20.279 33.443 20.397 33.427 20.51 C33.404 20.676 33.392 20.843 33.374 21.01 C33.303 21.649 33.14 22.924 33.14 22.924 L32.851 24.202 C32.851 24.202 32.568 24.879 32.363 25.183 C32.175 25.464 31.953 25.732 31.698 25.962 C31.404 26.227 31.02 26.426 30.714 26.612 C30.405 26.799 29.932 26.991 29.513 27.106 C28.98 27.253 27.875 27.295 27.875 27.295 C27.875 27.295 27.446 27.28 27.233 27.252 C26.644 27.176 25.951 26.993 25.545 26.726 C25.32 26.577 25.089 26.347 24.88 26.136 C24.678 25.933 24.453 25.738 24.313 25.491 C24.262 25.4 24.172 25.211 24.172 25.211 C24.172 25.211 23.056 19.406 22.191 16.579 C21.689 14.941 20.448 11.526 20.484 11.733 C20.406 12.268 14.136 27.152 11.186 34.951 C11.076 35.242 11.014 35.549 10.915 35.844 C10.781 36.248 10.626 36.645 10.465 37.039 C10.326 37.38 10.135 37.699 10.02 38.048 C9.954 38.245 9.838 38.424 9.795 38.628 C9.767 38.758 9.747 38.888 9.739 39.021 C9.729 39.186 9.779 39.351 9.758 39.515 C9.735 39.689 9.702 39.862 9.61 40.015 C9.436 40.303 9.15 40.497 8.843 40.627 C8.587 40.736 8.319 40.814 8.047 40.876 C7.595 40.978 7.132 41.001 6.667 40.999 C5.958 40.995 5.253 40.946 4.63 40.609 C4.22 40.387 3.838 40.064 3.659 39.617 Z" class="cls-2"/>
+                  <line x1="54.294" y1="34.191" x2="158.288" y2="34.191" class="cls-3"/>
+                  <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
+                </g>
+              </g>
+            </svg>
+          </svg>
+        </div>
+      </a>
+      <!-- Testo centrale allineato verticalmente col logo -->
+      <div class="text-center leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;color:#000000;">
+        CASA VACANZE<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)
+      </div>
+      <!-- NAVBAR rapida a destra con menu a tendina -->
+      <nav class="relative dropdown-wrapper" aria-label="Menu principale">
+        <button id="dropdown-btn" type="button" class="flex items-center gap-2 px-4 py-2 rounded-lg border border-[#f12911]/30 hover:bg-[#f12911]/10 transition-colors cursor-pointer" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;color:#f12911;" aria-expanded="false">
+          <span>Menu</span>
+          <i data-lucide="chevron-down" class="w-5 h-5"></i>
+        </button>
+        <div id="dropdown-menu" class="dropdown-menu">
+          <a href="#la-casa">La casa</a>
+          <a href="#parco">Il Parco Nazionale</a>
+          <a href="#esperienze">Esperienze</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#recensioni">Recensioni</a>
+          <a href="#mappa">Mappa</a>
+          <a href="#prenota">Contatti</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <!-- ==================== SEZIONE: PRESENTAZIONE GENERALE ==================== -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <!-- Logo SVG Fedele "Al Campo Base" in apertura -->
+        <div class="mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" style="display: block; margin: 0 auto; width: 500px; max-width: 100%;">
+            <defs>
+              <style>
+                .cls-2{fill:#f12911;stroke:#000000;stroke-width:0.019;stroke-miterlimit:10}
+                .cls-3{fill:#f12911;stroke:#f12911;stroke-width:1.364;stroke-linecap:round;stroke-linejoin:round}
+                .cls-4{font-family:'Mystical Woods', sans-serif;font-size:90px;fill:#eaa852;stroke:#000000;stroke-width:0.1;stroke-miterlimit:10;letter-spacing:0.81px;font-kerning:none}
+              </style>
+            </defs>
+            <g>
+              <path d="M3.659 39.617 C3.474 39.155 3.603 38.191 3.603 38.191 C3.603 38.191 3.723 37.607 3.799 37.316 C3.869 37.046 4.07 36.526 4.07 36.526 C4.07 36.526 8.872 24.406 11.218 18.325 C11.477 17.652 11.741 16.923 11.995 16.306 C12.48 15.13 13.029 13.841 13.461 12.782 C13.84 11.852 14.249 10.849 14.602 9.992 C14.782 9.555 14.994 9.111 15.142 8.681 C15.197 8.521 15.295 8.224 15.307 8.202 C15.333 8.154 15.583 7.605 15.759 7.326 C15.936 7.044 16.193 6.751 16.362 6.532 C16.781 5.985 17.323 5.389 17.768 5.023 C18.216 4.654 18.733 4.261 19.208 4.053 C19.68 3.846 20.186 3.634 20.677 3.587 C20.869 3.569 21.254 3.559 21.254 3.559 C21.254 3.559 22.322 3.582 22.827 3.758 C23.242 3.903 23.634 4.092 23.995 4.337 C24.272 4.525 24.501 4.833 24.706 5.122 C24.989 5.521 25.142 5.992 25.343 6.435 C25.613 7.031 25.869 7.638 26.031 8.272 C26.178 8.852 26.319 9.434 26.472 10.012 C26.688 10.832 26.879 11.246 27.153 12.461 C27.423 13.655 27.756 15.567 28.011 16.032 C28.61 14.414 28.608 14.26 28.871 13.363 C29.034 12.809 29.036 12.438 29.412 11.715 C29.412 11.715 29.905 11.087 30.222 10.843 C30.551 10.591 30.983 10.403 31.315 10.27 C31.803 10.074 32.849 9.938 32.849 9.938 C32.849 9.938 33.383 9.948 33.648 9.982 C34.105 10.041 34.638 10.182 34.981 10.328 C35.506 10.551 36.416 11.239 36.416 11.239 C36.416 11.239 37.11 12.099 37.383 12.579 C37.767 13.255 37.968 14.175 38.209 14.746 C38.537 15.526 39.08 17.129 39.08 17.129 L46.289 36.872 C46.289 36.872 46.475 37.376 46.538 37.638 C46.57 37.77 46.619 38.038 46.619 38.038 C46.619 38.038 46.631 38.22 46.634 38.312 C46.667 39.165 46.711 38.999 46.673 39.343 C46.633 39.7 46.744 39.934 46.392 40.378 C46.229 40.583 46.022 40.62 45.824 40.719 C44.818 41.224 44.186 41.239 43.33 41.17 C42.624 41.112 41.944 40.925 41.32 40.558 C41.166 40.467 40.945 40.337 40.793 40.182 C40.716 40.103 40.572 39.938 40.572 39.938 C40.572 39.938 40.471 39.696 40.441 39.568 C40.382 39.316 40.242 38.831 40.242 38.831 C40.242 38.831 40.09 38.332 40.014 38.083 C39.923 37.788 39.862 37.482 39.784 37.181 C38.426 31.949 36.601 26.763 34.418 21.773 C34.212 21.301 33.954 20.84 33.788 20.362 C33.723 20.173 33.621 19.784 33.621 19.784 C33.621 19.784 33.495 20.036 33.455 20.171 C33.423 20.279 33.443 20.397 33.427 20.51 C33.404 20.676 33.392 20.843 33.374 21.01 C33.303 21.649 33.14 22.924 33.14 22.924 L32.851 24.202 C32.851 24.202 32.568 24.879 32.363 25.183 C32.175 25.464 31.953 25.732 31.698 25.962 C31.404 26.227 31.02 26.426 30.714 26.612 C30.405 26.799 29.932 26.991 29.513 27.106 C28.98 27.253 27.875 27.295 27.875 27.295 C27.875 27.295 27.446 27.28 27.233 27.252 C26.644 27.176 25.951 26.993 25.545 26.726 C25.32 26.577 25.089 26.347 24.88 26.136 C24.678 25.933 24.453 25.738 24.313 25.491 C24.262 25.4 24.172 25.211 24.172 25.211 C24.172 25.211 23.056 19.406 22.191 16.579 C21.689 14.941 20.448 11.526 20.484 11.733 C20.406 12.268 14.136 27.152 11.186 34.951 C11.076 35.242 11.014 35.549 10.915 35.844 C10.781 36.248 10.626 36.645 10.465 37.039 C10.326 37.38 10.135 37.699 10.02 38.048 C9.954 38.245 9.838 38.424 9.795 38.628 C9.767 38.758 9.747 38.888 9.739 39.021 C9.729 39.186 9.779 39.351 9.758 39.515 C9.735 39.689 9.702 39.862 9.61 40.015 C9.436 40.303 9.15 40.497 8.843 40.627 C8.587 40.736 8.319 40.814 8.047 40.876 C7.595 40.978 7.132 41.001 6.667 40.999 C5.958 40.995 5.253 40.946 4.63 40.609 C4.22 40.387 3.838 40.064 3.659 39.617 Z" class="cls-2"/>
+              <line x1="54.294" y1="34.191" x2="158.288" y2="34.191" class="cls-3"/>
+              <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
+            </g>
+          </svg>
+        </div>
+        <!-- 1. Titolo Principale in alto (senza coprire la foto) -->
+        <h1 class="leading-tight mb-8" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:50px;letter-spacing:3.5px;">
+          Il tuo rifugio<br> tra le vette<br> d’Abruzzo
+        </h1>
+        <!-- 2. Rotazione casuale di 4 foto (dimensioni leggermente più grandi) -->
+        <div class="hero-media-wrap hero-media-wrap--lg" data-effect="kenburns-crossfade" data-interval="5000">
+          <img
+            src="./webp/1000civitella.webp"
+            alt="Panorama di Civitella Alfedena nel Parco Nazionale d'Abruzzo"
+            class="hero-photo is-active"
+          />
+          <img
+            src=""
+            alt=""
+            aria-hidden="true"
+            class="hero-photo is-incoming"
+          />
+        </div>
+        <!-- 3. Sottotitolo / Paragrafo dopo la foto -->
+        <p class="max-w-4xl mx-auto mb-10 leading-snug" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:45px;letter-spacing:1px;">
+          Nel cuore di <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;">Civitella Alfedena</span>,<br> dove i vicoli in pietra incontrano<br> i sentieri silenziosi dei faggi secolari,<br> del lupo, dei cervi e dell’orso marsicano
+        </p>
+<style>
+  .hero-media-wrap--lg {
+    position: relative;
+    width: min(100%, 1180px);
+    aspect-ratio: 16 / 10;
+    max-height: 76vh;
+    margin: 0 auto 2.5rem;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+  .hero-media-wrap--lg .hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1);
+    pointer-events: none;
+    will-change: opacity, transform, clip-path, filter;
+  }
+  .hero-media-wrap--lg .hero-photo.is-active {
+    opacity: 1;
+    z-index: 2;
+  }
+  .hero-media-wrap--lg .hero-photo.is-incoming {
+    z-index: 3;
+  }
+  /* Effetto 1 (attivo): Ken Burns + dissolvenza morbida */
+  .fx-kb-in {
+    animation: kbIn 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  .fx-kb-out {
+    animation: kbOut 1.8s ease forwards;
+  }
+  @keyframes kbIn {
+    0%   { opacity: 0; transform: scale(1.09) translate3d(0, 1%, 0); }
+    100% { opacity: 1; transform: scale(1.02) translate3d(0, 0, 0); }
+  }
+  @keyframes kbOut {
+    0%   { opacity: 1; transform: scale(1.02); }
+    100% { opacity: 0; transform: scale(1.06); }
+  }
+  /* Effetto 2 (opzionale): apertura a maschera circolare */
+  .fx-iris-in {
+    opacity: 1;
+    animation: irisIn 1.4s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+  }
+  .fx-iris-out {
+    animation: irisOut 1.4s ease forwards;
+  }
+  @keyframes irisIn {
+    0%   { clip-path: circle(8% at 50% 50%); transform: scale(1.06); }
+    100% { clip-path: circle(85% at 50% 50%); transform: scale(1); }
+  }
+  @keyframes irisOut {
+    0%   { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  /* Effetto 3 (opzionale): scorrimento laterale + blur */
+  .fx-drift-in {
+    animation: driftIn 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  .fx-drift-out {
+    animation: driftOut 1.6s ease forwards;
+  }
+  @keyframes driftIn {
+    0%   { opacity: 0; filter: blur(6px); transform: translateX(4%) scale(1.04); }
+    100% { opacity: 1; filter: blur(0);    transform: translateX(0) scale(1); }
+  }
+  @keyframes driftOut {
+    0%   { opacity: 1; filter: blur(0);    transform: translateX(0) scale(1); }
+    100% { opacity: 0; filter: blur(4px); transform: translateX(-3%) scale(1.02); }
+  }
+</style>
+<script>
+  (() => {
+    const wrap = document.querySelector('.hero-media-wrap--lg');
+    if (!wrap) return;
+    // Sostituisci o aggiungi qui le tue foto .webp
+    const slides = [
+      { src: './webp/1000civitella.webp', alt: "Panorama di Civitella Alfedena nel Parco Nazionale d'Abruzzo" },
+      { src: './webp/1001civitella.webp', alt: 'Panorama invernale di Civitella Alfedena dal Belvedere di Santa Lucia' },
+      { src: './webp/1002civitella.webp', alt: 'Scorcio invernale di Civitella' },
+      { src: './webp/1003civitella.webp', alt: 'Civitella Presepe' }
+    ];
+    const imgs = wrap.querySelectorAll('.hero-photo');
+    let currentSlot = 0;
+    let currentIndex = 0;
+    const intervalMs = Number(wrap.dataset.interval) || 5000;
+    const effect = wrap.dataset.effect || 'kenburns-crossfade';
+    // Preload delle foto per evitare scatti al primo cambio
+    slides.forEach((s) => {
+      const pre = new Image();
+      pre.src = s.src;
+    });
+    function pickRandomIndex(exclude) {
+      if (slides.length <= 1) return 0;
+      let next = Math.floor(Math.random() * slides.length);
+      while (next === exclude) {
+        next = Math.floor(Math.random() * slides.length);
+      }
+      return next;
+    }
+    function runTransition(incoming, outgoing, effectName) {
+      imgs.forEach((img) => {
+        img.classList.remove(
+          'fx-kb-in', 'fx-kb-out',
+          'fx-iris-in', 'fx-iris-out',
+          'fx-drift-in', 'fx-drift-out'
+        );
+      });
+      incoming.classList.remove('is-active');
+      incoming.classList.add('is-incoming');
+      void incoming.offsetWidth;
+      if (effectName === 'iris-wipe') {
+        incoming.classList.add('fx-iris-in');
+        outgoing.classList.add('fx-iris-out');
+      } else if (effectName === 'pan-drift') {
+        incoming.classList.add('fx-drift-in');
+        outgoing.classList.add('fx-drift-out');
+      } else {
+        incoming.classList.add('fx-kb-in');
+        outgoing.classList.add('fx-kb-out');
+      }
+      const duration = effectName === 'iris-wipe' ? 1400 : 1800;
+      window.setTimeout(() => {
+        outgoing.classList.remove('is-active', 'is-incoming');
+        outgoing.style.opacity = '0';
+        incoming.classList.remove('is-incoming');
+        incoming.classList.add('is-active');
+        incoming.style.opacity = '1';
+        currentSlot = currentSlot === 0 ? 1 : 0;
+      }, duration);
+    }
+    currentIndex = pickRandomIndex(-1);
+    imgs[0].src = slides[currentIndex].src;
+    imgs[0].alt = slides[currentIndex].alt;
+    imgs[0].style.opacity = '1';
+    let timerId = null;
+    function startRotation() {
+      stopRotation();
+      timerId = window.setInterval(() => {
+        const nextIndex = pickRandomIndex(currentIndex);
+        const activeImg = imgs[currentSlot];
+        const nextImg = imgs[currentSlot === 0 ? 1 : 0];
+        nextImg.src = slides[nextIndex].src;
+        nextImg.alt = slides[nextIndex].alt;
+        nextImg.setAttribute('aria-hidden', 'false');
+        activeImg.setAttribute('aria-hidden', 'true');
+        runTransition(nextImg, activeImg, effect);
+        currentIndex = nextIndex;
+      }, intervalMs);
+    }
+    function stopRotation() {
+      if (timerId !== null) {
+        window.clearInterval(timerId);
+        timerId = null;
+      }
+    }
+    wrap.addEventListener('mouseenter', stopRotation);
+    wrap.addEventListener('mouseleave', startRotation);
+    startRotation();
+  })();
+</script>
+        <!-- Barra rapida verifica disponibilità -->
+        <div class="max-w-4xl mx-auto bg-white/95 text-black rounded-2xl p-5 shadow-2xl border-2 border-[#f12911]/40">
+          <form id="hero-search-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end text-left">
+            <div>
+              <label for="hero-checkin" class="block font-josefin font-bold text-sm mb-1">Data di check-in</label>
+              <input type="date" id="hero-checkin" required class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white" />
+            </div>
+            <div>
+              <label for="hero-checkout" class="block font-josefin font-bold text-sm mb-1">Data di check-out</label>
+              <input type="date" id="hero-checkout" required class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white" />
+            </div>
+            <div>
+              <label for="hero-guests" class="block font-josefin font-bold text-sm mb-1">Numero ospiti</label>
+              <select id="hero-guests" class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white">
+                <option value="2">2 ospiti</option>
+                <option value="3">3 ospiti</option>
+                <option value="4" selected>4 ospiti</option>
+                <option value="5">5 ospiti</option>
+                <option value="6">6 ospiti</option>
+                <option value="7">7 ospiti</option>
+                <option value="8">8 ospiti</option>
+                <option value="9">9 ospiti</option>
+                <option value="10">10 ospiti</option>
+              </select>
+            </div>
+            <button type="submit" class="w-full py-3 px-4 rounded-lg bg-[#f12911] hover:bg-[#d1200a] text-white font-josefin font-extrabold text-lg transition-colors cursor-pointer">
+              Cerca e Calcola
+            </button>
+          </form>
+          <!-- Microgaranzie sotto la barra -->
+          <div class="mt-4 pt-3 border-t border-black/10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm font-josefin font-semibold text-black/80">
+            <span>&bull; Durata minima del soggiorno: 2 notti</span>
+            <span>&bull; Prenotazione diretta senza commissioni</span>
+            <span>&bull; Tre camini e legna inclusa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: LA NOSTRA CASA ==================== -->
+    <section id="la-casa" class="py-20 px-6" style="background-color:var(--bg-page);color:var(--text-main);">
+      <div class="max-w-5xl mx-auto text-center reveal">
+        <div class="section-eyebrow mb-4">
+          <span class="eyebrow-line"></span>
+          <span>La casa e l’ospitalità</span>
+          <span class="eyebrow-line"></span>
+        </div>
+        <h2 class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:45px;font-weight:800;">
+          Pietra viva, legni caldi,<br>vista sulle montagne<br> e sul lago di Barrea
+        </h2>
+        <p class="max-w-4xl mx-auto mb-14 leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+          <span class="cormorant-extra-italic" style="font-size:35px;">Al Campo Base</span> nasce dal restauro conservativo della nostra casa<br> di famiglia situata nell'area pedonale del centro<br> storico di Civitella Alfedena <br> Pensata per escursionisti, famiglie e amanti della quiete,<br> unisce il fascino autentico delle case di montagna<br> abruzzesi ai comfort contemporanei<br> Dopo una giornata sui sentieri della Val di Rose o un'alba alla ricerca del camoscio, rientra e goditi il calore del camino scoppiettante, gusta un buon calice di vino o sorseggia una tisana alle erbe del Parco e assapora il silenzio stellato a oltre mille metri di quota
+        </p>
+        <!-- Metriche della casa: 2 righe x 2 card -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+          <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
+            <i data-lucide="bed" class="w-8 h-8 text-[#f12911]"></i>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">4 camere</div>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">+ divano letto</div>
+          </div>
+          <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
+            <i data-lucide="home" class="w-8 h-8 text-[#f12911]"></i>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">250 mq</div>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ampi spazi comuni</div>
+          </div>
+          <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
+            <i data-lucide="users" class="w-8 h-8 text-[#f12911]"></i>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">2-10</div>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ospiti</div>
+          </div>
+          <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
+            <i data-lucide="flame" class="w-8 h-8 text-[#f12911]"></i>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">3 camini</div>
+            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">riscaldamento autonomo</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: FOTOGALLERY ==================== -->
+    <section id="galleria" class="py-20 px-6" style="background-color:var(--bg-alt);color:#000000;">
+      <div class="max-w-7xl mx-auto reveal">
+        <div class="text-center mb-10">
+          <h2 class="mb-2" style="font-family:'Fredericka the Great',serif;font-weight:800;text-transform:uppercase;font-size:25px;">
+            Uno sguardo dentro e fuori
+          </h2>
+          <p style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">
+            Clicca sulla foto per ingrandire o filtra gli ambienti della casa
+          </p>
+        </div>
+        <!-- 4 Bottoni filtro su una sola riga -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto mb-10">
+          <button type="button" data-filter="camere" class="gallery-filter-btn px-4 py-3 rounded-xl border border-black/30 bg-white/80 hover:bg-[#1b1f2b] hover:text-white transition-colors cursor-pointer" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">
+            Camere e Bagni
+          </button>
+          <button type="button" data-filter="cucina" class="gallery-filter-btn px-4 py-3 rounded-xl border border-black/30 bg-white/80 hover:bg-[#1b1f2b] hover:text-white transition-colors cursor-pointer" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">
+            Cucina e Pranzo
+          </button>
+          <button type="button" data-filter="relax" class="gallery-filter-btn px-4 py-3 rounded-xl border border-black/30 bg-white/80 hover:bg-[#1b1f2b] hover:text-white transition-colors cursor-pointer" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">
+            Relax e Camini
+          </button>
+          <button type="button" data-filter="vicoli" class="gallery-filter-btn px-4 py-3 rounded-xl border border-black/30 bg-white/80 hover:bg-[#1b1f2b] hover:text-white transition-colors cursor-pointer" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">
+            I vicoli del borgo
+          </button>
+        </div>
+        <!-- Griglia 3 foto per riga x 11 righe (33 foto) -->
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: CIVITELLA ALFEDENA E IL PARCO NAZIONALE ==================== -->
+    <section id="parco" class="py-20 px-6" style="background-color:var(--bg-dark-section);color:var(--text-on-dark);">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center mb-12">
+          <div class="section-eyebrow mb-4">
+            <span class="eyebrow-line"></span>
+            <span>Il territorio e il Parco Nazionale</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:40px;letter-spacing:1px;font-weight:800;">
+            Civitella Alfedena,<br> un gioiello di pietra <br>nel cuore selvaggio d’Italia
+          </h2>
+          <p class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+            Con meno di 300 abitanti, <span class="cormorant-extra-italic" style="font-size:35px;">Civitella Alfedena</span> è uno dei borghi<br> più piccoli e intatti d'Italia e, da oltre un decennio,<br> è <span class="cormorant-extra-italic" style="font-size:35px;">Bandiera Arancione del Touring Club Italiano</span><br> riconoscimento della qualità turistica e ambientale
+            <br><br>
+            Arroccato su uno sperone roccioso affacciato sul <span class="cormorant-extra-italic" style="font-size:35px;">lago di Barrea</span>,<br> è il punto di partenza privilegiato per immergersi<br> nella <span class="cormorant-extra-italic" style="font-size:35px;">biodiversità</span> più antica d'Europa<br><br>
+            Civitella è abitata sin dall'epoca preistorica, inizialmente come territorio di caccia di popolazioni che vivevano più a valle, poi come insediamento di abitanti dediti all'agricoltura e all'allevamento<br>
+            Dopo le guerre di Roma con i Sanniti, la popolazione si dedicò principalmente all'attività di allevamento del bestiame<br> con la pastorizia transumante verso la Puglia
+            <br><br>
+            A partire dalla metà del 1400, sotto il regno di Napoli, venne dato<br> forte impulso alla transumanza, con la riapertura dei tratturi,<br> disposta da Re Alfonso I d'Aragona<br><br>
+            Il <span class="cormorant-extra-italic" style="font-size:35px;">lago di Barrea</span> venne creato all'inizio degli anni '50 con la costruzione di una <span class="cormorant-extra-italic" style="font-size:35px;">diga sul fiume Sangro</span> nel comune di Barrea
+          </p>
+        </div>
+        <!-- 4 Card Punti di Interesse -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14">
+          <article class="poi-card">
+            <div class="poi-bg-photo" style="background-image:url('./webp/1007civitella.webp');"></div>
+            <div class="poi-card-inner">
+              <div class="poi-content-limit">
+                <i data-lucide="landmark" class="w-7 h-7 text-[#f12911] mb-3"></i>
+                <div style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;" class="mb-1">centro storico</div>
+                <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;line-height:1.15;" class="mb-3">VICOLI, TORRI E BOTTEGHE</h3>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;line-height:1.2;">Case-mura medievali in pietra chiara; la Torre cilindrica quattrocentesca e la Torre saettera ancora più antica; botteghe artigiane e trattorie tipiche</p>
+              </div>
+              <div class="w-6 h-[1px] bg-black/50 mx-auto my-4 relative z-10"></div>
+              <div class="flex items-center gap-2 relative z-10" style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;">
+                <i data-lucide="utensils" class="w-5 h-5 text-[#f12911]"></i>
+                <span>Pecorino, orapi e pasta fatta a mano</span>
+              </div>
+            </div>
+          </article>
+          <article class="poi-card">
+            <div class="poi-bg-photo" style="background-image:url('./webp/3002animali.webp');"></div>
+            <div class="poi-card-inner">
+              <div class="poi-content-limit">
+                <i data-lucide="paw-print" class="w-7 h-7 text-[#f12911] mb-3"></i>
+                <div style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;" class="mb-1">a 400 metri da casa</div>
+                <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;line-height:1.15;" class="mb-3">AREA FAUNISTICA DEL LUPO</h3>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;line-height:1.2;">Vicino al Museo del Lupo, un'area boschiva recintata di oltre 4 ettari dove osservare in semi-libertà un branco di lupi appenninici</p>
+              </div>
+              <div class="w-6 h-[1px] bg-black/50 mx-auto my-4 relative z-10"></div>
+              <div class="flex items-center gap-2 relative z-10" style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;">
+                <i data-lucide="footprints" class="w-5 h-5 text-[#f12911]"></i>
+                <span>raggiungibile a piedi dal borgo</span>
+              </div>
+            </div>
+          </article>
+          <article class="poi-card">
+            <div class="poi-bg-photo" style="background-image:url('./webp/2003lago.webp');"></div>
+            <div class="poi-card-inner">
+              <div class="poi-content-limit">
+                <i data-lucide="waves" class="w-7 h-7 text-[#f12911] mb-3"></i>
+                <div style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;" class="mb-1">a 2,5 chilometri</div>
+                <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;line-height:1.15;" class="mb-3">LAGO DI BARREA</h3>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;line-height:1.2;">Uno specchio d'acqua smeraldo incastonato tra le montagne, dove al tramonto i cervi scendono ad abbeverarsi lungo le sponde silenziose</p>
+              </div>
+              <div class="w-6 h-[1px] bg-black/50 mx-auto my-4 relative z-10"></div>
+              <div class="flex items-center gap-2 relative z-10" style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;">
+                <i data-lucide="binoculars" class="w-5 h-5 text-[#f12911]"></i>
+                <span>birdwatching e caona</span>
+              </div>
+            </div>
+          </article>
+          <article class="poi-card">
+            <div class="poi-bg-photo" style="background-image:url('./webp/4001camosciara.webp');"></div>
+            <div class="poi-card-inner">
+              <div class="poi-content-limit">
+                <i data-lucide="mountain" class="w-7 h-7 text-[#f12911] mb-3"></i>
+                <div style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;" class="mb-1">a 5 chilometri</div>
+                <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;line-height:1.15;" class="mb-3">ANFITEATRO DELLA CAMOSCIARA</h3>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;line-height:1.2;">Il cuore simbolico del Parco Nazionale: pareti dolomitiche vertiginose, cascate delle Ninfe e delle Tre Cannelle e habitat ideale del camoscio d'Abruzzo</p>
+              </div>
+              <div class="w-6 h-[1px] bg-black/50 mx-auto my-4 relative z-10"></div>
+              <div class="flex items-center gap-2 relative z-10" style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;">
+                <i data-lucide="map-pin" class="w-5 h-5 text-[#f12911]"></i>
+                <span>sentieri per tutte le età</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: ESPERIENZE ==================== -->
+    <section id="esperienze" class="py-20 px-6" style="background-color:var(--bg-page);color:var(--text-main);">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center mb-10">
+          <div class="section-eyebrow mb-4">
+            <span>Natura da vivere 365 giorni</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 class="mb-6" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+            ESPERIENZE PER OGNI STAGIONE
+          </h2>
+          <p class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+            Sia che tu ami il candido manto della neve o il vento che passa<br> fra le fronde degli abeti e degli aceri oppure i colori vibranti<br> della primavera e il caldo buono dell’estate,<br> <span class="cormorant-extra-italic" style="font-size:35px;">Al Campo Base</span> è il punto di partenza perfetto
+          </p>
+        </div>
+        <!-- Selettore Stagioni -->
+        <div class="text-center mb-10">
+          <h3 class="mb-4" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:35px;color:#f12911;">
+            Scegli la stagione
+          </h3>
+          <div class="inline-grid grid-cols-2 gap-2 px-6 py-3 bg-[#ebe3d9] rounded-2xl border border-black/15">
+            <button id="tab-estate" type="button" onclick="switchSeason('estate')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer bg-brand-forest text-white shadow-sm" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
+              Primavera e Estate
+            </button>
+            <button id="tab-inverno" type="button" onclick="switchSeason('inverno')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
+              Autunno e Inverno
+            </button>
+          </div>
+        </div>
+        <!-- TAB: PRIMAVERA E ESTATE -->
+        <div id="content-estate" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
+          <div>
+            <img src="./webp/1004civitella.webp" alt="Primavera e Estate a Civitella Alfedena" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+          </div>
+          <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
+            <div>
+              <h4 class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:25px;">
+                Sentieri, fioriture e fauna selvatica
+              </h4>
+              <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">
+                Dalle fioriture primaverili delle orchidee selvatiche al foliage dorato delle faggete vetuste Patrimonio Unesco: ogni giorno un itinerario diverso con partenza a piedi da <span class="cormorant-extra-italic" style="font-size:20px;">Al Campo Base</span>
+              </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="compass" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">Trekking e Passeggiate</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Itinerari spettacolari dal Monte Amaro al Marsicano; dal Petroso al Monte Greco</p>
+              </div>
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="binoculars" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">Wildlife watching</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Escursioni all’alba o al tramonto per ammirare l’orso, i cervi e l’aquila</p>
+              </div>
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="waves" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">In bici e in barca</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Percorsi cicloturistici nel Parco, escursioni sul lago di Barrea</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- TAB: AUTUNNO E INVERNO -->
+        <div id="content-inverno" class="hidden grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
+          <div>
+            <img src="./webp/2001lago.webp" alt="Autunno e Inverno sul lago di Barrea" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+          </div>
+          <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
+            <div>
+              <h4 class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:25px;">
+                La candida magia dell’Appennino
+              </h4>
+              <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">
+                In autunno lo spettacolo lo regalano i colori degli alberi; in inverno Civitella Alfedena si trasforma in un presepe silenzioso avvolto dalla neve e fra i faggi si possono vedere le tracce della fauna selvatica
+              </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="footprints" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">Fiaccolata di Capodanno</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">La sera del 30 dicembre, fiaccole ardenti, coreografie e musiche per la discesa a piedi lungo la montagna</p>
+              </div>
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="mountain-snow" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">Sci di fondo e discesa</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Negli impianti di Pescasseroli (a circa 17 km da Civitella)</p>
+              </div>
+              <div class="bg-white/75 p-4 rounded-2xl border border-black/10 text-left">
+                <i data-lucide="flame" class="w-6 h-6 text-[#f12911] mb-2"></i>
+                <h5 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-1">Rientro al camino</h5>
+                <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Dopo una giornata all’aria aperta, ti aspetta il camino acceso, una cioccolata calda e giochi da tavolo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- WIDGET METEO (e neve) -->
+        <section class="winter-widget" id="civitella-winter-widget" aria-live="polite">
+          <div class="widget-header">
+            <h2 class="widget-title">Bollettino Invernale</h2>
+            <div class="widget-datetime" id="widget-datetime">Caricamento data e ora…</div>
+          </div>
+          <div class="rows-head">
+            <span>Località</span>
+            <span>Meteo</span>
+            <span style="text-align: right;">Neve</span>
+          </div>
+          <div class="rows-list" id="widget-rows"></div>
+          <div class="widget-footer">
+            <span>Fonte: Open-Meteo (altezza neve modellata, indicativa)</span>
+            <button type="button" class="refresh-btn" id="widget-refresh">Aggiorna</button>
+          </div>
+        </section>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: COMFORT & ATTENZIONI ==================== -->
+    <section id="servizi" class="py-20 px-6" style="background-color:var(--bg-alt);color:#000000;">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center mb-12">
+          <div class="section-eyebrow mb-4">
+            <span style="text-transform:uppercase;">Comfort &amp; Attenzioni</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+            TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI AL CAMPO BASE
+          </h2>
+          <p class="max-w-4xl mx-auto" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+            Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="car" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Parcheggio vicino</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Le aree di parcheggio distano pochi metri da casa</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="ev-charger" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Colonnine di ricarica</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Sono disponibili stalli con colonnine di ricarica per le auto elettriche</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="baby" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Ideale per famiglie</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Disponibile gratuitamente su richiesta un lettino per bimbi fino a 2 anni</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="paw-print" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Pet friendly</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">I tuoi amici a 4 zampe sono benvenuti (ma ricorda di rispettare le regole del Parco)</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="flame" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Legna per i camini</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Inclusa la legna per le grigliate e i camini</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="coffee" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Colazione</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Avete a disposizione la moka classica o la macchinetta a capsule Nespresso</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="washing-machine" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Cucina attrezzata</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">A vostra disposizione la lavatrice e la lavastoviglie</p>
+          </div>
+          <div class="bg-[#ebe3d9] p-6 rounded-2xl border border-black/15">
+            <div class="w-12 h-12 rounded-xl bg-[#1b1f2b] text-white flex items-center justify-center mb-4">
+              <i data-lucide="book-open" class="w-6 h-6"></i>
+            </div>
+            <h3 style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Fumetti &amp; Libri</h3>
+            <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Nella sala di lettura trovate libri di avventure e fumetti per i più piccoli</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: RECENSIONI ==================== -->
+    <section id="recensioni" class="py-20 px-6" style="background-color:var(--bg-page);color:var(--text-main);">
+      <div class="max-w-5xl mx-auto text-center reveal">
+        <div class="flex justify-center gap-2 mb-6" aria-label="5 stelle">
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#FFD700" stroke="#f12911" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#FFD700" stroke="#f12911" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#FFD700" stroke="#f12911" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#FFD700" stroke="#f12911" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#FFD700" stroke="#f12911" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h2 class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+          I RACCONTI DI CHI È STATO NOSTRO OSPITE
+        </h2>
+        <p class="mb-10" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+          Le recensioni sono tratte da quelle lasciate su booking.com e su Google Ads
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <a href="https://www.booking.com/hotel/it/al-campo-base.it.html" target="_blank" rel="noopener noreferrer" class="block bg-[#ebe3d9] text-black p-8 rounded-2xl border border-black/20 hover:border-[#f12911] transition-colors text-left">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-fredericka font-bold text-xl">Booking.com</span>
+              <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
+            </div>
+            <p class="font-cormorant italic text-2xl">Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.</p>
+          </a>
+          <a href="https://www.google.it/travel/hotels/entity/ChkIr5Lnpe_09LNjGg0vZy8xMW5obDhfd2JxEAE" target="_blank" rel="noopener noreferrer" class="block bg-[#ebe3d9] text-black p-8 rounded-2xl border border-black/20 hover:border-[#f12911] transition-colors text-left">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-fredericka font-bold text-xl">Google</span>
+              <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
+            </div>
+            <p class="font-cormorant italic text-2xl">Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel / Google Ads.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== SEZIONE: PRENOTAZIONE E CONTATTI ==================== -->
+    <section id="prenota" class="py-20 px-6" style="background-color:var(--bg-alt);color:#000000;">
+      <div class="max-w-7xl mx-auto reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-7 gap-10">
+          <!-- Colonna Sinistra -->
+          <div class="lg:col-span-4 bg-[#ebe3d9] p-8 rounded-3xl border border-black/15 shadow-lg">
+            <div class="section-eyebrow mb-3" style="text-transform:uppercase;">
+              <span>richiesta diretta senza intermediari né commissioni</span>
+              <span class="eyebrow-line"></span>
+            </div>
+            <h2 class="mb-3" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+              PIANIFICA IL TUO SOGGIORNO
+            </h2>
+            <p class="mb-6" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;line-height:1.2;">
+              Seleziona le date per ottenere subito una stima trasparente del soggiorno
+              <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;">
+                <br>* dati obbligatori
+                <br>Nota: minimo 2 notti
+              </span>
+            </p>
+            <form id="booking-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="book-checkin" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di arrivo (check-in)*</label>
+                  <input type="date" id="book-checkin" required class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
+                </div>
+                <div>
+                  <label for="book-checkout" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di uscita (check-out)*</label>
+                  <input type="date" id="book-checkout" required class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="book-guests" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Numero ospiti</label>
+                  <select id="book-guests" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg">
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4" selected>4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10 (max)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="book-extra" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Esigenze speciali</label>
+                  <select id="book-extra" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg">
+                    <option value="nessuna">nessuna esigenza extra</option>
+                    <option value="pet">viaggio con animale domestico (+20€ di pulizia)</option>
+                    <option value="culla">richiedo lettino bimbo (gratuito)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="bg-white rounded-2xl p-6 border-2 border-[#f12911]/30">
+                <div style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:25px;" class="mb-2">
+                  Stima preventivo per il soggiorno
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 text-sm font-josefin text-black/70 mb-2">
+                  <span id="quote-nights-text">2 notti</span>
+                  <span id="quote-discount-badge">Nessuno sconto applicato</span>
+                </div>
+                <div id="quote-total" class="text-2xl sm:text-3xl" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#000000;">
+                  350 €
+                </div>
+                <div class="mt-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">
+                  Inclusi legna per i camini; pulizie; biancheria da letto e da bagno
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="book-name" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Nome e Cognome*</label>
+                  <input type="text" id="book-name" required placeholder="Mario Rossi" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
+                </div>
+                <div>
+                  <label for="book-contact" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Email o Whatsapp*</label>
+                  <input type="text" id="book-contact" required placeholder="email o numero di telefono" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
+                </div>
+              </div>
+              <div>
+                <label for="book-message" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Messaggio o domande (facoltativo)</label>
+                <textarea id="book-message" rows="3" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg"></textarea>
+              </div>
+              <button type="submit" class="w-full py-4 rounded-xl cursor-pointer hover:opacity-95 transition-opacity" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#ffffff;background-color:#f12911;">
+                Invia richiesta
+              </button>
+            </form>
+            <div id="booking-confirmation" class="hidden mt-6 p-6 rounded-2xl bg-white border-2 border-[#2a9d8f] text-center space-y-4">
+              <p id="confirmation-summary" class="font-josefin text-lg"></p>
+              <button type="button" onclick="resetBookingForm()" class="px-6 py-2.5 rounded-lg bg-[#1b1f2b] text-white font-josefin font-bold cursor-pointer">
+                Invia un'altra richiesta
+              </button>
+            </div>
+          </div>
+          <!-- Colonna Destra -->
+          <div class="lg:col-span-3 flex flex-col gap-6">
+            <div class="bg-[#1b1f2b] text-[#f0efe9] p-7 rounded-3xl shadow-lg text-center space-y-5">
+              <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;">
+                Contattaci
+              </h3>
+              <p style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:30px;text-align:center;line-height:1.25;">
+                Scrivici su whatsapp<br> Rispondiamo sempre con piacere
+              </p>
+              <a href="https://wa.me/393335204790" target="_blank" rel="noopener noreferrer" class="block bg-white/10 border border-white/20 rounded-2xl p-5 hover:bg-white/15 transition-colors text-center">
+                <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:30px;color:#25D366;">Whatsapp</div>
+                <div style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#ffffff;">+39 333 5204790</div>
+              </a>
+              <div class="bg-white/10 border border-white/20 rounded-2xl p-5 text-center">
+                <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:30px;">Email</div>
+                <div class="break-all" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:22px;">alcampobase.civitella@gmail.com</div>
+                <button type="button" onclick="copyEmail()" class="mt-3 px-4 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-josefin font-bold uppercase tracking-wider cursor-pointer">
+                  <span id="copy-btn-text">Copia</span>
+                </button>
+              </div>
+            </div>
+            <section id="mappa">
+              <div class="bg-brand-snow p-5 rounded-3xl border border-brand-forest/10 shadow-card space-y-4">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <h4 class="font-bold text-base flex items-center gap-2" style="color:#ffffff;">
+                      <i data-lucide="map-pin" class="w-4 h-4 text-brand-red"></i>
+                      <span>Civitella Alfedena (AQ) – Abruzzo</span>
+                    </h4>
+                    <p class="text-xs mt-1" style="color:#222222;">Centro Storico &bull; 67030 Civitella Alfedena (AQ), Italia</p>
+                  </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-brand-forest/15 h-56 bg-brand-forest/5 relative">
+                  <iframe
+                    title="Mappa di Civitella Alfedena nel Parco Nazionale d'Abruzzo"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=13.9320%2C41.7580%2C13.9540%2C41.7710&amp;layer=mapnik&amp;marker=41.7647%2C13.9431"
+                    class="w-full h-full border-0"
+                    loading="lazy">
+                  </iframe>
+                </div>
+                <div class="text-xs space-y-1.5 pt-1" style="color:#222222;">
+                  <p><strong>Da Roma (ca. 2h 15m):</strong> Autostrada A25 uscita Pescina, poi SS83 Marsicana attraversando Pescasseroli e Opi.</p>
+                  <p><strong>Da Napoli (ca. 2h 15m):</strong> A1 uscita Caianello, direzione Venafro – Castel di Sangro – Alfedena – Barrea.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="w-full py-14 px-6" style="background-color:var(--bg-dark-section);color:var(--text-on-dark);">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/15">
+        <div class="space-y-4">
+          <div style="width:200px;height:68.75px;display:block;margin-left:0;margin-right:auto;text-align:left;">
+            <svg width="200" height="68.75" viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg" style="display:block;margin-left:0;margin-right:auto;text-align:left;">
+              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 163.27 44.88">
+                <defs>
+                  <style>
+                    .cls-1{mix-blend-mode:darken}
+                    .cls-2{fill:#f12911;stroke:#000000;stroke-width:0.019;stroke-miterlimit:10}
+                    .cls-3{fill:#f12911;stroke:#f12911;stroke-width:1.364;stroke-linecap:round;stroke-linejoin:round}
+                    .cls-4{font-family:'Mystical Woods', sans-serif;font-size:90px;fill:#eaa852;stroke:#000000;stroke-width:0.1;stroke-miterlimit:10;letter-spacing:0.81px;font-kerning:none}
+                  </style>
+                </defs>
+                <g>
+                  <path d="M3.659 39.617 C3.474 39.155 3.603 38.191 3.603 38.191 C3.603 38.191 3.723 37.607 3.799 37.316 C3.869 37.046 4.07 36.526 4.07 36.526 C4.07 36.526 8.872 24.406 11.218 18.325 C11.477 17.652 11.741 16.923 11.995 16.306 C12.48 15.13 13.029 13.841 13.461 12.782 C13.84 11.852 14.249 10.849 14.602 9.992 C14.782 9.555 14.994 9.111 15.142 8.681 C15.197 8.521 15.295 8.224 15.307 8.202 C15.333 8.154 15.583 7.605 15.759 7.326 C15.936 7.044 16.193 6.751 16.362 6.532 C16.781 5.985 17.323 5.389 17.768 5.023 C18.216 4.654 18.733 4.261 19.208 4.053 C19.68 3.846 20.186 3.634 20.677 3.587 C20.869 3.569 21.254 3.559 21.254 3.559 C21.254 3.559 22.322 3.582 22.827 3.758 C23.242 3.903 23.634 4.092 23.995 4.337 C24.272 4.525 24.501 4.833 24.706 5.122 C24.989 5.521 25.142 5.992 25.343 6.435 C25.613 7.031 25.869 7.638 26.031 8.272 C26.178 8.852 26.319 9.434 26.472 10.012 C26.688 10.832 26.879 11.246 27.153 12.461 C27.423 13.655 27.756 15.567 28.011 16.032 C28.61 14.414 28.608 14.26 28.871 13.363 C29.034 12.809 29.036 12.438 29.412 11.715 C29.412 11.715 29.905 11.087 30.222 10.843 C30.551 10.591 30.983 10.403 31.315 10.27 C31.803 10.074 32.849 9.938 32.849 9.938 C32.849 9.938 33.383 9.948 33.648 9.982 C34.105 10.041 34.638 10.182 34.981 10.328 C35.506 10.551 36.416 11.239 36.416 11.239 C36.416 11.239 37.11 12.099 37.383 12.579 C37.767 13.255 37.968 14.175 38.209 14.746 C38.537 15.526 39.08 17.129 39.08 17.129 L46.289 36.872 C46.289 36.872 46.475 37.376 46.538 37.638 C46.57 37.77 46.619 38.038 46.619 38.038 C46.619 38.038 46.631 38.22 46.634 38.312 C46.667 39.165 46.711 38.999 46.673 39.343 C46.633 39.7 46.744 39.934 46.392 40.378 C46.229 40.583 46.022 40.62 45.824 40.719 C44.818 41.224 44.186 41.239 43.33 41.17 C42.624 41.112 41.944 40.925 41.32 40.558 C41.166 40.467 40.945 40.337 40.793 40.182 C40.716 40.103 40.572 39.938 40.572 39.938 C40.572 39.938 40.471 39.696 40.441 39.568 C40.382 39.316 40.242 38.831 40.242 38.831 C40.242 38.831 40.09 38.332 40.014 38.083 C39.923 37.788 39.862 37.482 39.784 37.181 C38.426 31.949 36.601 26.763 34.418 21.773 C34.212 21.301 33.954 20.84 33.788 20.362 C33.723 20.173 33.621 19.784 33.621 19.784 C33.621 19.784 33.495 20.036 33.455 20.171 C33.423 20.279 33.443 20.397 33.427 20.51 C33.404 20.676 33.392 20.843 33.374 21.01 C33.303 21.649 33.14 22.924 33.14 22.924 L32.851 24.202 C32.851 24.202 32.568 24.879 32.363 25.183 C32.175 25.464 31.953 25.732 31.698 25.962 C31.404 26.227 31.02 26.426 30.714 26.612 C30.405 26.799 29.932 26.991 29.513 27.106 C28.98 27.253 27.875 27.295 27.875 27.295 C27.875 27.295 27.446 27.28 27.233 27.252 C26.644 27.176 25.951 26.993 25.545 26.726 C25.32 26.577 25.089 26.347 24.88 26.136 C24.678 25.933 24.453 25.738 24.313 25.491 C24.262 25.4 24.172 25.211 24.172 25.211 C24.172 25.211 23.056 19.406 22.191 16.579 C21.689 14.941 20.448 11.526 20.484 11.733 C20.406 12.268 14.136 27.152 11.186 34.951 C11.076 35.242 11.014 35.549 10.915 35.844 C10.781 36.248 10.626 36.645 10.465 37.039 C10.326 37.38 10.135 37.699 10.02 38.048 C9.954 38.245 9.838 38.424 9.795 38.628 C9.767 38.758 9.747 38.888 9.739 39.021 C9.729 39.186 9.779 39.351 9.758 39.515 C9.735 39.689 9.702 39.862 9.61 40.015 C9.436 40.303 9.15 40.497 8.843 40.627 C8.587 40.736 8.319 40.814 8.047 40.876 C7.595 40.978 7.132 41.001 6.667 40.999 C5.958 40.995 5.253 40.946 4.63 40.609 C4.22 40.387 3.838 40.064 3.659 39.617 Z" class="cls-2"/>
+                  <line x1="54.294" y1="34.191" x2="158.288" y2="34.191" class="cls-3"/>
+                  <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
+                </g>
+              </svg>
+            </svg>
+          </div>
+          <div class="inline-block px-3.5 py-2 rounded-xl bg-white/5 border border-white/10 font-mono" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:15px;">
+            CIN: IT066035C2H68FBT4<br>CIR: 066035CVP0013
+          </div>
+        </div>
+        <div>
+          <h4 class="mb-4" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:800;font-size:15px;">
+            Esplora
+          </h4>
+          <ul class="space-y-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">
+            <li><a href="#la-casa" class="hover:underline">La nostra casa</a></li>
+            <li><a href="#parco" class="hover:underline">Civitella Alfedena e il Parco Nazionale</a></li>
+            <li><a href="#esperienze" class="hover:underline">Esperienze</a></li>
+            <li><a href="#servizi" class="hover:underline">Servizi</a></li>
+            <li><a href="#prenota" class="hover:underline">Prenota</a></li>
+            <li><button type="button" onclick="openPrivacyModal()" class="hover:underline cursor-pointer">Privacy &amp; Cookie Policy</button></li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex items-start gap-3" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:400;font-size:15px;">
+            <i data-lucide="map-pin" class="w-5 h-5 text-[#f12911] shrink-0 mt-0.5"></i>
+            <span>Indirizzo: via Castello, 28 – 67030 Civitella Alfedena (AQ)</span>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex items-start gap-3" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:400;font-size:15px;">
+            <i data-lucide="clock" class="w-5 h-5 text-[#f12911] shrink-0 mt-0.5"></i>
+            <span>
+              Check-in: dalle 17.00 alle 20.00<br>
+              Check-out: entro le ore 10.00
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs opacity-75">
+        <p>&copy; <span id="current-year">2026</span> Al Campo Base – Casa Vacanze Civitella Alfedena. Tutti i diritti riservati.</p>
+        <p class="flex items-center gap-1.5">
+          <span>Ospitalità autentica nel Parco Nazionale d'Abruzzo, Lazio e Molise</span>
+          <span class="text-brand-red">&hearts;</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- ==================== LIGHTBOX MODALE GALLERIA ==================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-[#1b1f2b]/95 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Galleria fotografica">
+    <button type="button" onclick="closeLightbox()" class="absolute top-5 right-5 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer" aria-label="Chiudi galleria">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <button type="button" onclick="changeLightboxImage(-1)" class="absolute left-3 sm:left-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer" aria-label="Foto precedente">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <div class="max-w-4xl w-full text-center space-y-4">
+      <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto mx-auto rounded-2xl shadow-2xl object-contain" />
+      <div class="text-white">
+        <h4 id="lightbox-caption" class="text-lg font-bold mt-0.5 font-josefin"></h4>
+      </div>
+    </div>
+    <button type="button" onclick="changeLightboxImage(1)" class="absolute right-3 sm:right-6 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer" aria-label="Foto successiva">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+  <!-- ==================== BANNER PRIVACY / COOKIE (GDPR) ==================== -->
+  <div id="cookie-banner" class="hidden" role="dialog" aria-label="Informativa cookie e privacy">
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm font-josefin">
+        Questo sito utilizza cookie tecnici essenziali per il funzionamento e, previo consenso, servizi di terze parti (mappe OpenStreetMap e dati meteo Open-Meteo). Puoi consultare la nostra
+        <button type="button" onclick="openPrivacyModal()" class="underline text-[#8BB9DA] cursor-pointer">Privacy &amp; Cookie Policy</button>.
+      </p>
+      <div class="flex gap-2 shrink-0">
+        <button type="button" onclick="setCookieConsent('necessary')" class="px-4 py-2 rounded-lg border border-white/30 text-sm font-josefin cursor-pointer">Solo necessari</button>
+        <button type="button" onclick="setCookieConsent('all')" class="px-4 py-2 rounded-lg bg-[#f12911] text-white text-sm font-josefin font-bold cursor-pointer">Accetta tutto</button>
+      </div>
+    </div>
+  </div>
+  <!-- ==================== MODALE PRIVACY & SICUREZZA ==================== -->
+  <div id="privacy-modal" class="fixed inset-0 z-[210] hidden bg-black/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Privacy e Cookie Policy">
+    <div class="bg-white text-black max-w-2xl w-full rounded-2xl p-6 sm:p-8 max-h-[80vh] overflow-y-auto space-y-4 font-josefin">
+      <div class="flex items-center justify-between border-b pb-3">
+        <h3 class="font-fredericka font-bold text-2xl">Privacy, Sicurezza e Cookie Policy</h3>
+        <button type="button" onclick="closePrivacyModal()" class="p-1 cursor-pointer" aria-label="Chiudi">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+      <p class="text-sm"><strong>Titolare del trattamento:</strong> Al Campo Base – Casa Vacanze, Via Castello 28, 67030 Civitella Alfedena (AQ) – Email: alcampobase.civitella@gmail.com – CIN: IT066035C2H68FBT4 – CIR: 066035CVP0013.</p>
+      <p class="text-sm"><strong>Finalità:</strong> I dati inseriti nel modulo di richiesta disponibilità sono trattati esclusivamente per rispondere alle richieste di soggiorno e predisporre preventivi (art. 6, par. 1, lett. b GDPR).</p>
+      <p class="text-sm"><strong>Sicurezza e tracciabilità:</strong> Il sito applica intestazioni di sicurezza (<code>X-Content-Type-Options: nosniff</code>, <code>referrer-policy: strict-origin-when-cross-origin</code>) e non memorizza dati personali sensibili sul browser dell'utente.</p>
+      <p class="text-sm"><strong>Diritti dell'interessato:</strong> Accesso, rettifica, cancellazione, limitazione e opposizione ai sensi degli artt. 15–22 del Regolamento UE 2016/679 (GDPR) scrivendo all'indirizzo email sopra indicato.</p>
+    </div>
+  </div>
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    (function applySeasonalPalette() {
+      const now = new Date();
+      const m = now.getMonth() + 1;
+      const d = now.getDate();
+      const md = m * 100 + d;
+      const root = document.documentElement;
+      if (md >= 321 && md < 621) {
+        root.style.setProperty('--color-dark', '#1a2633');
+        root.style.setProperty('--color-mid', '#E6A15C');
+        root.style.setProperty('--color-light', '#F4F1DE');
+        root.style.setProperty('--bg-page', '#F4F1DE');
+        root.style.setProperty('--bg-alt', '#E6A15C');
+        root.style.setProperty('--bg-dark-section', '#1a2633');
+        root.style.setProperty('--text-main', '#1a2633');
+        root.style.setProperty('--text-on-dark', '#F4F1DE');
+      } else if (md >= 621 && md < 921) {
+        root.style.setProperty('--color-dark', '#0f1f18');
+        root.style.setProperty('--color-mid', '#2a9d8f');
+        root.style.setProperty('--color-light', '#F0E0E7');
+        root.style.setProperty('--bg-page', '#F0E0E7');
+        root.style.setProperty('--bg-alt', '#2a9d8f');
+        root.style.setProperty('--bg-dark-section', '#0f1f18');
+        root.style.setProperty('--text-main', '#0f1f18');
+        root.style.setProperty('--text-on-dark', '#F0E0E7');
+      } else if (md >= 921 && md < 1221) {
+        root.style.setProperty('--color-dark', '#744625');
+        root.style.setProperty('--color-mid', '#caa24d');
+        root.style.setProperty('--color-light', '#f6e49d');
+        root.style.setProperty('--bg-page', '#f6e49d');
+        root.style.setProperty('--bg-alt', '#caa24d');
+        root.style.setProperty('--bg-dark-section', '#744625');
+        root.style.setProperty('--text-main', '#744625');
+        root.style.setProperty('--text-on-dark', '#f6e49d');
+      } else {
+        root.style.setProperty('--color-dark', '#1b1f2b');
+        root.style.setProperty('--color-mid', '#8BB9DA');
+        root.style.setProperty('--color-light', '#f0efe9');
+        root.style.setProperty('--bg-page', '#1b1f2b');
+        root.style.setProperty('--bg-alt', '#8BB9DA');
+        root.style.setProperty('--bg-dark-section', '#1b1f2b');
+        root.style.setProperty('--text-main', '#f0efe9');
+        root.style.setProperty('--text-on-dark', '#f0efe9');
+      }
+    })();
+    const dropdownBtn = document.getElementById('dropdown-btn');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+    dropdownBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = dropdownMenu.classList.toggle('open');
+      dropdownBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    document.addEventListener('click', () => {
+      dropdownMenu.classList.remove('open');
+      dropdownBtn.setAttribute('aria-expanded', 'false');
+    });
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealElements.forEach(el => revealObserver.observe(el));
+    const galleryBasePath = './webp/';
+    const galleryData = [
+      { file: '001ingresso.webp', cat: 'relax', caption: 'L’ingresso' },
+      { file: '002ingresso.webp', cat: 'relax', caption: 'Il salone di ingresso con il camino' },
+      { file: '003ingresso.webp', cat: 'relax', caption: 'Il salone di ingresso' },
+      { file: '004pranzo.webp', cat: 'cucina', caption: 'Il grande camino attrezzato per le grigliate' },
+      { file: '005pranzo.webp', cat: 'cucina', caption: 'Il camino della sala da pranzo' },
+      { file: '006pranzo.webp', cat: 'cucina', caption: 'Le radici della pietra della montagna' },
+      { file: '007pranzo.webp', cat: 'cucina', caption: 'Il grande tavolo da pranzo' },
+      { file: '008pranzo.webp', cat: 'cucina', caption: 'La vista sul lago di Barrea dalla sala da pranzo' },
+      { file: '009cucina.webp', cat: 'cucina', caption: 'La cucina attrezzata: 6 fuochi; forno elettrico; microonde' },
+      { file: '010cucina.webp', cat: 'cucina', caption: 'La cucina attrezzata: lavatrice; lavastoviglie, macchina da caffè Nespresso' },
+      { file: '011cucina.webp', cat: 'cucina', caption: 'Anche in cucina, la roccia è alla base della casa' },
+      { file: '012lettura.webp', cat: 'relax', caption: 'Il camino della sala di lettura' },
+      { file: '013lettura.webp', cat: 'relax', caption: 'Il tavolo per giocare o leggere davanti al camino' },
+      { file: '014lettura.webp', cat: 'relax', caption: 'Il tavolo della sala di lettura' },
+      { file: '015matrimoniale1.webp', cat: 'camere', caption: 'La prima camera matrimoniale' },
+      { file: '016matrimoniale2.webp', cat: 'camere', caption: 'La seconda camera matrimoniale' },
+      { file: '017doppiamatrimoniale.webp', cat: 'camere', caption: 'La terza camera da letto in versione matrimoniale' },
+      { file: '018doppiadoppia.webp', cat: 'camere', caption: 'La terza camera da letto in versione stanza doppia' },
+      { file: '019mansarda.webp', cat: 'camere', caption: 'La mansarda con il futon matrimoniale' },
+      { file: '020mansardapanoramica.webp', cat: 'camere', caption: 'La mansarda panoramica' },
+      { file: '021mansardapanorama.webp', cat: 'camere', caption: 'La vista dalla mansarda panoramica' },
+      { file: '022bagnoazz.webp', cat: 'camere', caption: 'Il bagno azzurro' },
+      { file: '023bagnoros.webp', cat: 'camere', caption: 'Il bagno rosa' },
+      { file: '024bagnover.webp', cat: 'camere', caption: 'Il bagno verde' },
+      { file: '025vicoli.webp', cat: 'vicoli', caption: 'I vicoli di Civitella' },
+      { file: '026vicoli.webp', cat: 'vicoli', caption: 'I tetti di Civitella' },
+      { file: '027vicoli.webp', cat: 'vicoli', caption: 'La pietra viva con cui è costruito il borgo' },
+      { file: '028vicoli.webp', cat: 'vicoli', caption: 'La torre cilindrica' },
+      { file: '029vicoli.webp', cat: 'vicoli', caption: 'La torre saettera' },
+      { file: '030vicoli.webp', cat: 'vicoli', caption: 'I vicoli di Civitella' },
+      { file: '031vicoli.webp', cat: 'vicoli', caption: 'Una delle fonti di Civitella' },
+      { file: '032vicoli.webp', cat: 'vicoli', caption: 'I vicoli di Civitella' },
+      { file: '033vicoli.webp', cat: 'vicoli', caption: 'L’alba a Civitella' }
+    ];
+    const galleryGrid = document.getElementById('gallery-grid');
+    galleryGrid.innerHTML = galleryData.map((item, idx) => `
+      <figure class="gallery-item" data-category="${item.cat}" onclick="openLightbox(${idx})">
+        <img src="${galleryBasePath}${item.file}" alt="${item.caption}" loading="lazy" />
+        <figcaption class="gallery-caption">${item.caption}</figcaption>
+      </figure>
+    `).join('');
+    let currentLightboxIndex = 0;
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxContent();
+      lightboxModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    function changeLightboxImage(step) {
+      currentLightboxIndex = (currentLightboxIndex + step + galleryData.length) % galleryData.length;
+      updateLightboxContent();
+    }
+    function updateLightboxContent() {
+      const item = galleryData[currentLightboxIndex];
+      lightboxImg.src = galleryBasePath + item.file;
+      lightboxImg.alt = item.caption;
+      lightboxCaption.textContent = item.caption;
+    }
+    document.addEventListener('keydown', (e) => {
+      if (lightboxModal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') changeLightboxImage(1);
+      if (e.key === 'ArrowLeft') changeLightboxImage(-1);
+    });
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+    const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        const alreadyActive = btn.classList.contains('bg-[#1b1f2b]');
+        filterBtns.forEach(b => b.classList.remove('bg-[#1b1f2b]', 'text-white'));
+        const items = document.querySelectorAll('.gallery-item');
+        if (alreadyActive) {
+          items.forEach(i => i.classList.remove('hidden'));
+          return;
+        }
+        btn.classList.add('bg-[#1b1f2b]', 'text-white');
+        items.forEach(i => {
+          i.classList.toggle('hidden', i.getAttribute('data-category') !== filter);
+        });
+      });
+    });
+    function switchSeason(season) {
+      const tabInverno = document.getElementById('tab-inverno');
+      const tabEstate = document.getElementById('tab-estate');
+      const contentInverno = document.getElementById('content-inverno');
+      const contentEstate = document.getElementById('content-estate');
+      if (season === 'inverno') {
+        tabInverno.classList.add('bg-brand-forest', 'text-white', 'shadow-sm');
+        tabInverno.classList.remove('text-brand-slate');
+        tabEstate.classList.remove('bg-brand-forest', 'text-white', 'shadow-sm');
+        tabEstate.classList.add('text-brand-slate');
+        contentInverno.classList.remove('hidden');
+        contentInverno.classList.add('grid');
+        contentEstate.classList.add('hidden');
+        contentEstate.classList.remove('grid');
+      } else {
+        tabEstate.classList.add('bg-brand-forest', 'text-white', 'shadow-sm');
+        tabEstate.classList.remove('text-brand-slate');
+        tabInverno.classList.remove('bg-brand-forest', 'text-white', 'shadow-sm');
+        tabInverno.classList.add('text-brand-slate');
+        contentEstate.classList.remove('hidden');
+        contentEstate.classList.add('grid');
+        contentInverno.classList.add('hidden');
+        contentInverno.classList.remove('grid');
+      }
+    }
+    const RATE_PER_GUEST = {
+      2: 70, 3: 50, 4: 40, 5: 40, 6: 35, 7: 35, 8: 35, 9: 35, 10: 32
+    };
+    const heroCheckin = document.getElementById('hero-checkin');
+    const heroCheckout = document.getElementById('hero-checkout');
+    const heroGuests = document.getElementById('hero-guests');
+    const heroSearchForm = document.getElementById('hero-search-form');
+    const bookCheckin = document.getElementById('book-checkin');
+    const bookCheckout = document.getElementById('book-checkout');
+    const bookGuests = document.getElementById('book-guests');
+    const bookExtra = document.getElementById('book-extra');
+    function formatDateISO(date) {
+      return date.toISOString().split('T')[0];
+    }
+    const today = new Date();
+    const defaultIn = new Date(today);
+    defaultIn.setDate(today.getDate() + 7);
+    const defaultOut = new Date(defaultIn);
+    defaultOut.setDate(defaultIn.getDate() + 2);
+    const minDateStr = formatDateISO(today);
+    [heroCheckin, heroCheckout, bookCheckin, bookCheckout].forEach(i => i.min = minDateStr);
+    heroCheckin.value = formatDateISO(defaultIn);
+    heroCheckout.value = formatDateISO(defaultOut);
+    bookCheckin.value = formatDateISO(defaultIn);
+    bookCheckout.value = formatDateISO(defaultOut);
+    function calculateQuote() {
+      const start = new Date(bookCheckin.value + 'T00:00:00');
+      const end = new Date(bookCheckout.value + 'T00:00:00');
+      if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) {
+        return { nights: 2, total: 350, discountLabel: 'Nessuno sconto applicato' };
+      }
+      let nights = Math.round((end - start) / (1000 * 60 * 60 * 24));
+      if (nights < 2) {
+        nights = 2;
+        const fixedOut = new Date(start);
+        fixedOut.setDate(start.getDate() + 2);
+        bookCheckout.value = formatDateISO(fixedOut);
+      }
+      const guests = parseInt(bookGuests.value, 10) || 4;
+      const basePerNight = guests * (RATE_PER_GUEST[guests] || 40);
+      let subtotal = basePerNight * nights;
+      let discountLabel = 'Nessuno sconto applicato';
+      if (nights >= 14) {
+        subtotal *= 0.85;
+        discountLabel = 'Sconto 15% soggiorno ≥ 14 notti';
+      } else if (nights >= 7) {
+        subtotal *= 0.90;
+        discountLabel = 'Sconto 10% soggiorno ≥ 7 notti';
+      }
+      const extraFee = (bookExtra.value === 'pet') ? 20 : 0;
+      const total = Math.ceil((subtotal + extraFee) / 50) * 50;
+      document.getElementById('quote-nights-text').textContent = `${nights} ${nights === 1 ? 'notte' : 'notti'} · ${guests} ospiti`;
+      document.getElementById('quote-discount-badge').textContent = discountLabel;
+      document.getElementById('quote-total').textContent = `${total} €`;
+      return { nights, total, discountLabel };
+    }
+    [bookCheckin, bookCheckout, bookGuests, bookExtra].forEach(el => {
+      el.addEventListener('change', calculateQuote);
+    });
+    heroSearchForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      bookCheckin.value = heroCheckin.value;
+      bookCheckout.value = heroCheckout.value;
+      bookGuests.value = heroGuests.value;
+      calculateQuote();
+      document.getElementById('prenota').scrollIntoView({ behavior: 'smooth' });
+    });
+    calculateQuote();
+    document.getElementById('booking-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const quote = calculateQuote();
+      const name = document.getElementById('book-name').value.trim();
+      const contact = document.getElementById('book-contact').value.trim();
+      const ci = bookCheckin.value;
+      const co = bookCheckout.value;
+      const guests = bookGuests.value;
+      const extraText = bookExtra.options[bookExtra.selectedIndex].text;
+      const msg = document.getElementById('book-message').value.trim();
+      const subject = encodeURIComponent(`Richiesta soggiorno Al Campo Base (${ci} → ${co})`);
+      const body = encodeURIComponent(
+        `Nome: ${name}\nContatto: ${contact}\nCheck-in: ${ci}\nCheck-out: ${co}\nNotti: ${quote.nights}\nOspiti: ${guests}\nEsigenze: ${extraText}\nStima preventivo: ${quote.total} € (${quote.discountLabel})\nMessaggio: ${msg || '-'}`
+      );
+      window.location.href = `mailto:alcampobase.civitella@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('booking-form').classList.add('hidden');
+      const conf = document.getElementById('booking-confirmation');
+      document.getElementById('confirmation-summary').innerHTML =
+        `Grazie <strong>${name}</strong>! Abbiamo preparato la richiesta per <strong>${quote.nights} notti</strong> (${ci} &rarr; ${co}, ${guests} ospiti) con stima di <strong>${quote.total} €</strong>. Se il client email non si è aperto automaticamente, puoi inviarla anche su WhatsApp al <strong>+39 333 5204790</strong>.`;
+      conf.classList.remove('hidden');
+    });
+    function resetBookingForm() {
+      document.getElementById('booking-confirmation').classList.add('hidden');
+      document.getElementById('booking-form').classList.remove('hidden');
+    }
+    function copyEmail() {
+      const email = 'alcampobase.civitella@gmail.com';
+      navigator.clipboard?.writeText(email).catch(() => {});
+      const txt = document.getElementById('copy-btn-text');
+      txt.textContent = 'Copiata!';
+      setTimeout(() => { txt.textContent = 'Copia'; }, 2000);
+    }
+    (function () {
+      const SPOTS = [
+        { name: 'Civitella Alfedena', lat: 41.765, lon: 13.943, elev: 1120 },
+        { name: 'Passo Godi',         lat: 41.855, lon: 13.955, elev: 1630 },
+        { name: 'Pescasseroli',       lat: 41.807, lon: 13.788, elev: 1167 },
+        { name: 'Roccaraso',          lat: 41.845, lon: 14.078, elev: 1250 }
+      ];
+      const WMO = {
+        0:  ['Sereno', '☀️'],
+        1:  ['Prevalentemente sereno', '🌤️'],
+        2:  ['Parzialmente nuvoloso', '⛅'],
+        3:  ['Coperto', '☁️'],
+        45: ['Nebbia', '🌫️'],
+        48: ['Nebbia con brina', '🌫️'],
+        51: ['Pioviggine leggera', '🌦️'],
+        53: ['Pioviggine', '🌦️'],
+        55: ['Pioviggine intensa', '🌧️'],
+        56: ['Pioviggine gelata', '🌧️'],
+        57: ['Pioviggine gelata forte', '🌧️'],
+        61: ['Pioggia debole', '🌧️'],
+        63: ['Pioggia moderata', '🌧️'],
+        65: ['Pioggia forte', '🌧️'],
+        66: ['Pioggia gelata', '🌨️'],
+        67: ['Pioggia gelata forte', '🌨️'],
+        71: ['Neve debole', '🌨️'],
+        73: ['Neve moderata', '❄️'],
+        75: ['Neve forte', '❄️'],
+        77: ['Nevischio', '🌨️'],
+        80: ['Rovesci deboli', '🌦️'],
+        81: ['Rovesci moderati', '🌧️'],
+        82: ['Rovesci violenti', '⛈️'],
+        85: ['Rovesci di neve', '🌨️'],
+        86: ['Rovesci di neve forti', '❄️'],
+        95: ['Temporale', '⛈️'],
+        96: ['Temporale con grandine', '⛈️'],
+        99: ['Temporale con grandine forte', '⛈️']
+      };
+      const rowsEl = document.getElementById('widget-rows');
+      const dtEl = document.getElementById('widget-datetime');
+      const refreshBtn = document.getElementById('widget-refresh');
+      function updateDateTime() {
+        const now = new Date();
+        const formatted = new Intl.DateTimeFormat('it-IT', {
+          weekday: 'long',
+          day: '2-digit',
+          month: 'long',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit'
+        }).format(now);
+        dtEl.textContent = formatted;
+      }
+      function renderSkeleton() {
+        rowsEl.innerHTML = SPOTS.map(s => `
+          <div class="spot-row skeleton">
+            <div>
+              <div class="spot-name">${s.name}</div>
+              <span class="spot-meta">${s.elev} m s.l.m.</span>
+            </div>
+            <div class="spot-weather">Aggiornamento…</div>
+            <div class="spot-snow">-- cm</div>
+          </div>
+        `).join('');
+      }
+      function formatSnow(cm) {
+        if (cm === null || cm === undefined || Number.isNaN(cm)) return 'N/D';
+        const val = Math.max(0, Math.round(cm));
+        return `${val} cm`;
+      }
+      async function loadWeather() {
+        updateDateTime();
+        renderSkeleton();
+        try {
+          const lats = SPOTS.map(s => s.lat).join(',');
+          const lons = SPOTS.map(s => s.lon).join(',');
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code,snow_depth&timezone=Europe%2FRome`;
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const list = Array.isArray(data) ? data : [data];
+          rowsEl.innerHTML = SPOTS.map((spot, i) => {
+            const cur = list[i]?.current || {};
+            const code = cur.weather_code;
+            const [desc, icon] = WMO[code] || ['Variabile', '🌡️'];
+            const temp = typeof cur.temperature_2m === 'number'
+              ? `${Math.round(cur.temperature_2m)}°C`
+              : '--°C';
+            const snowCm = typeof cur.snow_depth === 'number' ? cur.snow_depth * 100 : null;
+            return `
+              <div class="spot-row">
+                <div>
+                  <div class="spot-name">${spot.name}</div>
+                  <span class="spot-meta">${spot.elev} m s.l.m.</span>
+                </div>
+                <div class="spot-weather">
+                  <span aria-hidden="true">${icon}</span>
+                  <span>${desc} · <strong>${temp}</strong></span>
+                </div>
+                <div class="spot-snow">${formatSnow(snowCm)}</div>
+              </div>
+            `;
+          }).join('');
+        } catch (err) {
+          rowsEl.innerHTML = `
+            <div class="spot-row" style="grid-template-columns: 1fr;">
+              <div class="spot-name">Impossibile caricare il bollettino al momento. Riprova tra poco.</div>
+            </div>
+          `;
+        }
+      }
+      refreshBtn.addEventListener('click', loadWeather);
+      loadWeather();
+      setInterval(updateDateTime, 60000);
+    })();
+    const cookieBanner = document.getElementById('cookie-banner');
+    const privacyModal = document.getElementById('privacy-modal');
+    (function initConsent() {
+      const saved = localStorage.getItem('alcampobase_consent');
+      if (!saved) cookieBanner.classList.remove('hidden');
+    })();
+    function setCookieConsent(mode) {
+      localStorage.setItem('alcampobase_consent', mode);
+      cookieBanner.classList.add('hidden');
+    }
+    function openPrivacyModal() {
+      privacyModal.classList.remove('hidden');
+    }
+    function closePrivacyModal() {
+      privacyModal.classList.add('hidden');
+    }
+    privacyModal.addEventListener('click', (e) => {
+      if (e.target === privacyModal) closePrivacyModal();
+    });
+  </script>
+</body>
+</html>
