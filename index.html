@@ -123,7 +123,7 @@
     .dropdown-menu a:hover {
       background-color: rgba(241, 41, 17, 0.08);
     }
-    /* Sezione Hero: sfondo sfumato integrato + foto in primo piano */
+       /* Sezione Hero: sfondo sfumato integrato + foto in primo piano */
     .hero-section {
       position: relative;
       background:
@@ -148,6 +148,9 @@
     .hero-media-wrap {
       position: relative;
       max-width: 1040px;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 58vh;
       margin: 0 auto 32px;
       border-radius: 22px;
       overflow: hidden;
@@ -168,18 +171,19 @@
     .hero-photo {
       display: block;
       width: 100%;
-      max-height: 58vh;
+      height: 100%;
       object-fit: cover;
+      object-position: center;
     }
     @keyframes heroKenBurns {
       0% {
-        transform: scale(1) translate3d(0, 0, 0);
+        transform: scale(1.03) translate3d(0, 0, 0);
       }
       50% {
-        transform: scale(1.06) translate3d(-1.5%, -1%, 0);
+        transform: scale(1.09) translate3d(-1.2%, -0.8%, 0);
       }
       100% {
-        transform: scale(1) translate3d(0, 0, 0);
+        transform: scale(1.03) translate3d(0, 0, 0);
       }
     }
     .hero-photo--animated {
@@ -277,6 +281,7 @@
       border: 1px solid rgba(0, 0, 0, 0.15);
     }
     .gallery-item img {
+      display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
