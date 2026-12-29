@@ -841,7 +841,7 @@
         </div>
       </div>
     </section>
-        <!-- ==================== SEZIONE: ESPERIENZE ==================== -->
+    <!-- ==================== SEZIONE: ESPERIENZE ==================== -->
     <section id="esperienze" class="py-20 px-6">
       <div class="max-w-6xl mx-auto reveal">
         <div class="text-center mb-10">
@@ -862,7 +862,7 @@
             Scegli la stagione
           </h3>
           <div class="inline-grid grid-cols-2 gap-2 px-6 py-3 bg-[#ebe3d9] rounded-2xl border border-black/15">
-            <button id="tab-estate" type="button" onclick="switchSeason('estate')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer bg-brand-forest text-white shadow-sm" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
+            <button id="tab-estate" type="button" onclick="switchSeason('estate')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer bg-[#f12911] text-[#eaa852] shadow-sm" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
               Primavera e Estate
             </button>
             <button id="tab-inverno" type="button" onclick="switchSeason('inverno')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
@@ -870,11 +870,12 @@
             </button>
           </div>
         </div>
-        <div id="content-estate" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
+        <!-- SCHEDA PRIMAVERA E ESTATE (layout unificato identico ad Autunno e Inverno) -->
+        <div id="content-estate" class="flex flex-col gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15 text-left">
           <div>
-            <img src="./webp/1004civitella.webp" alt="Primavera e Estate a Civitella Alfedena" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+            <img src="./webp/1004civitella.webp" alt="Primavera e Estate a Civitella Alfedena" class="w-full h-[380px] sm:h-[460px] object-cover rounded-2xl" />
           </div>
-          <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
+          <div class="flex flex-col justify-between gap-6 text-left">
             <div>
               <h4 class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:25px;">Sentieri, fioriture e fauna selvatica</h4>
               <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">
@@ -900,11 +901,12 @@
             </div>
           </div>
         </div>
-        <div id="content-inverno" class="hidden grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
+        <!-- SCHEDA AUTUNNO E INVERNO (layout unificato identico a Primavera e Estate) -->
+        <div id="content-inverno" class="hidden flex-col gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15 text-left">
           <div>
-            <img src="./webp/2001lago.webp" alt="Autunno e Inverno sul lago di Barrea" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+            <img src="./webp/2001lago.webp" alt="Autunno e Inverno sul lago di Barrea" class="w-full h-[380px] sm:h-[460px] object-cover rounded-2xl" />
           </div>
-          <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
+          <div class="flex flex-col justify-between gap-6 text-left">
             <div>
               <h4 class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:25px;">La candida magia dell’Appennino</h4>
               <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">
@@ -1509,7 +1511,7 @@
         if (e.key === 'ArrowRight') nextLightboxImg();
       }
     });
-    // Stagionalità automatica
+    // Stagionalità automatica (Colori pagina)
     (function applySeasonalPalette() {
       const now = new Date();
       const md = (now.getMonth() + 1) * 100 + now.getDate();
@@ -1567,23 +1569,43 @@
       entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add('active'); });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    // Cambio scheda stagionale (pulsante attivo rosso #f12911, testo ocra #eaa852)
     function switchSeason(season) {
       const estateTab = document.getElementById('tab-estate');
       const invernoTab = document.getElementById('tab-inverno');
       const estateContent = document.getElementById('content-estate');
       const invernoContent = document.getElementById('content-inverno');
       if (season === 'estate') {
-        estateTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer bg-brand-forest text-white shadow-sm';
+        estateTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer bg-[#f12911] text-[#eaa852] shadow-sm';
         invernoTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate';
         estateContent.classList.remove('hidden');
+        estateContent.classList.add('flex');
         invernoContent.classList.add('hidden');
+        invernoContent.classList.remove('flex');
       } else {
-        invernoTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer bg-brand-forest text-white shadow-sm';
+        invernoTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer bg-[#f12911] text-[#eaa852] shadow-sm';
         estateTab.className = 'px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate';
         invernoContent.classList.remove('hidden');
+        invernoContent.classList.add('flex');
         estateContent.classList.add('hidden');
+        estateContent.classList.remove('flex');
       }
     }
+
+    // Impostazione automatica scheda esperienze in base alla data (invisibile all'utente)
+    (function initSeasonalExperienceTab() {
+      const now = new Date();
+      const md = (now.getMonth() + 1) * 100 + now.getDate();
+      // Dal 21 marzo al 20 settembre -> Primavera e Estate
+      // Dal 21 settembre al 20 marzo -> Autunno e Inverno
+      if (md >= 321 && md < 921) {
+        switchSeason('estate');
+      } else {
+        switchSeason('inverno');
+      }
+    })();
+
     // Widget Meteo
     const SPOTS = [
       { name: 'Civitella Alfedena', meta: 'Borgo · 1.120 m', lat: 41.7647, lon: 13.9431 },
