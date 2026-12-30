@@ -1101,7 +1101,6 @@
                 <div style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:25px;" class="mb-2">Stima preventivo per il soggiorno</div>
                 <div class="flex flex-wrap items-center justify-between gap-2 text-sm font-josefin text-black/70 mb-2">
                   <span id="quote-nights-text">2 notti</span>
-                  <span id="quote-discount-badge">Nessuno sconto applicato</span>
                 </div>
                 <div id="quote-total" class="text-2xl sm:text-3xl" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#000000;">350 €</div>
                 <div class="mt-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">Inclusi legna per i camini; pulizie; biancheria da letto e da bagno</div>
@@ -1671,22 +1670,18 @@
       const extra = document.getElementById('book-extra').value;
       const nights = Math.round((co - ci) / 86400000);
       const nightsEl = document.getElementById('quote-nights-text');
-      const discEl = document.getElementById('quote-discount-badge');
       const totalEl = document.getElementById('quote-total');
       if (isNaN(nights) || nights < 2) {
         nightsEl.textContent = 'Seleziona almeno 2 notti';
-        discEl.textContent = '';
         totalEl.textContent = '—';
         return;
       }
       const extraGuests = Math.max(0, guests - 4);
       let total = (175 + extraGuests * 20) * nights;
-      let discountLabel = 'Nessuno sconto applicato';
-      if (nights >= 7) { total *= 0.90; discountLabel = 'Sconto 10% soggiorno lungo'; }
-      else if (nights >= 5) { total *= 0.95; discountLabel = 'Sconto 5% soggiorno 5+ notti'; }
+      if (nights >= 7) { total *= 0.90; }
+      else if (nights >= 5) { total *= 0.95; }
       if (extra === 'pet') total += 20;
       nightsEl.textContent = `${nights} notti · ${guests} ospiti`;
-      discEl.textContent = discountLabel;
       totalEl.textContent = `${Math.round(total)} €`;
     }
     initDefaultDates();
