@@ -803,7 +803,7 @@
             Civitella Alfedena,<br> un gioiello di pietra <br>nel cuore selvaggio d’Italia
           </h2>
           <p class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
-            Con meno di 300 abitanti, <span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Civitella Alfedena</span> è uno dei borghi<br> più piccoli e intatti d'Italia e, da oltre un decennio,<br> <span style="display:inline-flex; align-items:center; justify-content:center; gap:24px; vertical-align:middle;"><img src="bandieraarancione.svg" alt="Logo Bandiera Arancione del Touring Club Italiano" style="height:88px; width:auto; display:block;" /><span>è <span class="cormorant-extra-italic" style="font-size:35px;">Bandiera Arancione del Touring Club Italiano</span></span></span><br> riconoscimento della qualità turistica e ambientale
+            Con meno di 300 abitanti, <span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Civitella Alfedena</span> è uno dei borghi<br> più piccoli e intatti d'Italia e, da oltre un decennio,<br> <span style="display:inline-flex; align-items:center; justify-content:center; gap:24px; vertical-align:middle;"><img src="./bandieraarancione.svg" alt="Logo Bandiera Arancione del Touring Club Italiano" style="height:88px; width:auto; display:block;" /><span>è <span class="cormorant-extra-italic" style="font-size:35px;">Bandiera Arancione del Touring Club Italiano</span></span></span><br> riconoscimento della qualità turistica e ambientale
             <br><br>
             Arroccato su uno sperone roccioso affacciato sul <span class="cormorant-extra-italic" style="font-size:35px;">lago di Barrea</span>,<br> è il punto di partenza privilegiato per immergersi<br> nella <span class="cormorant-extra-italic" style="font-size:35px;">biodiversità</span> più antica d'Europa<br><br>
             Civitella è abitata sin dall'epoca preistorica, inizialmente come territorio di caccia di popolazioni che vivevano più a valle, poi come insediamento di abitanti dediti all'agricoltura e all'allevamento<br>
@@ -1437,7 +1437,7 @@
       comuni: [
         { title: 'Il salone di ingresso', cover: './webp/002ingresso.webp', photos: ['./webp/002ingresso.webp', './webp/003ingresso.webp', './webp/004ingresso.webp', './webp/005ingresso.webp', './webp/006ingresso.webp', './webp/007ingresso.webp'] },
         { title: 'La sala da pranzo', cover: './webp/007pranzo.webp', photos: ['./webp/007pranzo.webp', './webp/008pranzo.webp', './webp/009pranzo.webp', './webp/010pranzo.webp', './webp/011pranzo.webp', './webp/012pranzo.webp', './webp/013pranzo.webp', './webp/014pranzo.webp', './webp/016pranzo.webp', './webp/022pranzo.webp'] },
-        { title: 'La cucina', cover: './webp/016cucina.webp', photos: ['./webp/016cucina.webp', './webp/017cucina.webp', './webp/018cucina.webp', './webp/019cucina.webp', './webp/020cucina.webp', './webp/021cucina.webp', './webp/023cucina.webp'] },
+        { title: 'La cucina', cover: './webp/016cucina.webp', photos: ['./webp/016cucina.webp', './webp/018cucina.webp', './webp/019cucina.webp', './webp/020cucina.webp', './webp/021cucina.webp', './webp/023cucina.webp'] },
         { title: 'La sala di lettura', cover: './webp/024lettura.webp', photos: ['./webp/024lettura.webp', './webp/025lettura.webp', './webp/026lettura.webp', './webp/027lettura.webp', './webp/028lettura.webp', './webp/029lettura.webp', './webp/030lettura.webp'] },
         { title: 'La mansarda panoramica', cover: './webp/042mansardapanoramica.webp', photos: ['./webp/042mansardapanoramica.webp', './webp/043mansardapanorama.webp'] }
       ],
@@ -1470,9 +1470,13 @@
     function closeVideoIntro() {
       const overlay = document.getElementById('video-intro-overlay');
       const video = document.getElementById('intro-video-player');
+      const btn = document.getElementById('video-enter-btn');
       video.pause();
       video.currentTime = 0;
-      video.src = '';
+      video.removeAttribute('src');
+      video.load();
+      video.onclick = null;
+      if (btn) btn.onclick = null;
       overlay.classList.add('hidden');
       overlay.classList.remove('flex');
     }
@@ -1504,7 +1508,7 @@
         card.type = 'button';
         card.className = 'group text-center cursor-pointer bg-white/80 rounded-xl border border-black/30 overflow-hidden hover:bg-[#1b1f2b] hover:text-white transition-colors p-0';
         card.onclick = () => openGalleryLightbox(item.photos, 0, item.title);
-        card.innerHTML = `<div class="aspect-[4/3] overflow-hidden w-full"><img src="${item.cover}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"></div><div class="px-4 py-3" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">${item.title}</div>`;
+        card.innerHTML = `<div class="aspect-[4/3] overflow-hidden w-full"><img src="${item.cover}" alt="${item.title}" loading="lazy" onerror="this.onerror=null;this.alt='Immagine non disponibile';" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"></div><div class="px-4 py-3" style="font-family:'Fredericka the Great',serif;font-weight:400;text-transform:uppercase;font-size:15px;">${item.title}</div>`;
         grid.appendChild(card);
       });
     }
@@ -1519,7 +1523,7 @@
         btn.type = 'button';
         btn.className = 'group overflow-hidden rounded-xl border border-black/30 bg-white/80 aspect-[4/3] cursor-pointer p-0';
         btn.onclick = () => openGalleryLightbox(VICOLI_PHOTOS, index, 'Un giro per i vicoli del borgo');
-        btn.innerHTML = `<img src="${src}" alt="Vicolo del borgo ${index + 1}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">`;
+        btn.innerHTML = `<img src="${src}" alt="Vicolo del borgo ${index + 1}" loading="lazy" onerror="this.onerror=null;this.alt='Immagine non disponibile';" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">`;
         grid.appendChild(btn);
       });
     }
