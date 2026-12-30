@@ -700,7 +700,7 @@
         <div id="gallery-home" class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           <button type="button" onclick="openVideoIntro('casa')" class="group text-center cursor-pointer bg-transparent border-0 p-0 focus:outline-none">
             <div class="overflow-hidden rounded-xl border border-black/30 bg-white/80 aspect-[4/3] relative">
-              <img src="img/porta-ingresso.webp" alt="Porta di ingresso" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="./webp/001ingresso.webp" alt="Porta di ingresso" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
               <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
                 <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-[#1b1f2b]/90 text-white px-4 py-2 rounded-xl text-xs uppercase tracking-wider" style="font-family:'Josefin Sans',sans-serif;">
                   ▶ Guarda il video
@@ -713,7 +713,7 @@
           </button>
           <button type="button" onclick="openVideoIntro('vicoli')" class="group text-center cursor-pointer bg-transparent border-0 p-0 focus:outline-none">
             <div class="overflow-hidden rounded-xl border border-black/30 bg-white/80 aspect-[4/3] relative">
-              <img src="img/vicoli-copertina.webp" alt="I vicoli del borgo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="./webp/001vicoli.webp" alt="I vicoli del borgo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
               <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
                 <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-[#1b1f2b]/90 text-white px-4 py-2 rounded-xl text-xs uppercase tracking-wider" style="font-family:'Josefin Sans',sans-serif;">
                   ▶ Guarda il video
@@ -1424,33 +1424,33 @@
     })();
     // Video Intro & Gallery
     const VIDEO_PATHS = {
-      casa: 'img/ingresso.mp4',
-      vicoli: 'img/girovicoli.mp4'
+      casa: './webp/Ingresso.mp4',
+      vicoli: './webp/Girovicoli.mp4'
     };
     const CASA_DATA = {
       camere: [
-        { title: 'La prima camera matrimoniale', cover: 'img/camera-matrimoniale-1-cover.webp', photos: ['img/camera-matrimoniale-1-1.webp', 'img/camera-matrimoniale-1-2.webp'] },
-        { title: 'La seconda camera matrimoniale', cover: 'img/camera-matrimoniale-2-cover.webp', photos: ['img/camera-matrimoniale-2-1.webp', 'img/camera-matrimoniale-2-2.webp'] },
-        { title: 'La camera doppia o matrimoniale', cover: 'img/camera-doppia-cover.webp', photos: ['img/camera-doppia-1.webp', 'img/camera-doppia-2.webp'] },
-        { title: 'La mansarda matrimoniale', cover: 'img/mansarda-matrimoniale-cover.webp', photos: ['img/mansarda-matrimoniale-1.webp', 'img/mansarda-matrimoniale-2.webp'] },
-        { title: 'Il divano letto', cover: 'img/divano-letto-cover.webp', photos: ['img/divano-letto-1.webp', 'img/divano-letto-2.webp'] }
+        { title: 'La prima camera matrimoniale', cover: './webp/031matrimoniale1.webp', photos: ['./webp/031matrimoniale1.webp', './webp/032matrimoniale1.webp', './webp/033matrimoniale1.webp'] },
+        { title: 'La seconda camera matrimoniale', cover: './webp/034matrimoniale2.webp', photos: ['./webp/034matrimoniale2.webp', './webp/035matrimoniale2.webp'] },
+        { title: 'La camera doppia o matrimoniale', cover: './webp/036doppiamatrimoniale.webp', photos: ['./webp/036doppiamatrimoniale.webp', './webp/037doppiadoppia.webp', './webp/038doppia.webp', './webp/039doppia.webp'] },
+        { title: 'La mansarda matrimoniale', cover: './webp/040mansarda.webp', photos: ['./webp/040mansarda.webp', './webp/041mansarda.webp'] }
       ],
       comuni: [
-        { title: 'Il salone di ingresso', cover: 'img/salone-ingresso-cover.webp', photos: ['img/salone-ingresso-1.webp', 'img/salone-ingresso-2.webp'] },
-        { title: 'La sala da pranzo', cover: 'img/sala-pranzo-cover.webp', photos: ['img/sala-pranzo-1.webp', 'img/sala-pranzo-2.webp'] },
-        { title: 'La cucina', cover: 'img/cucina-cover.webp', photos: ['img/cucina-1.webp', 'img/cucina-2.webp'] },
-        { title: 'La sala di lettura', cover: 'img/sala-lettura-cover.webp', photos: ['img/sala-lettura-1.webp', 'img/sala-lettura-2.webp'] },
-        { title: 'La mansarda panoramica', cover: 'img/mansarda-panoramica-cover.webp', photos: ['img/mansarda-panoramica-1.webp', 'img/mansarda-panoramica-2.webp'] }
+        { title: 'Il salone di ingresso', cover: './webp/002ingresso.webp', photos: ['./webp/002ingresso.webp', './webp/003ingresso.webp', './webp/004ingresso.webp', './webp/005ingresso.webp', './webp/006ingresso.webp', './webp/007ingresso.webp'] },
+        { title: 'La sala da pranzo', cover: './webp/007pranzo.webp', photos: ['./webp/007pranzo.webp', './webp/008pranzo.webp', './webp/009pranzo.webp', './webp/010pranzo.webp', './webp/011pranzo.webp', './webp/012pranzo.webp', './webp/013pranzo.webp', './webp/014pranzo.webp', './webp/016pranzo.webp', './webp/022pranzo.webp'] },
+        { title: 'La cucina', cover: './webp/016cucina.webp', photos: ['./webp/016cucina.webp', './webp/017cucina.webp', './webp/018cucina.webp', './webp/019cucina.webp', './webp/020cucina.webp', './webp/021cucina.webp', './webp/023cucina.webp'] },
+        { title: 'La sala di lettura', cover: './webp/024lettura.webp', photos: ['./webp/024lettura.webp', './webp/025lettura.webp', './webp/026lettura.webp', './webp/027lettura.webp', './webp/028lettura.webp', './webp/029lettura.webp', './webp/030lettura.webp'] },
+        { title: 'La mansarda panoramica', cover: './webp/042mansardapanoramica.webp', photos: ['./webp/042mansardapanoramica.webp', './webp/043mansardapanorama.webp'] }
       ],
       bagni: [
-        { title: 'Il bagno azzurro', cover: 'img/bagno-azzurro-cover.webp', photos: ['img/bagno-azzurro-1.webp', 'img/bagno-azzurro-2.webp'] },
-        { title: 'Il bagno rosa', cover: 'img/bagno-rosa-cover.webp', photos: ['img/bagno-rosa-1.webp', 'img/bagno-rosa-2.webp'] },
-        { title: 'Il bagno verde', cover: 'img/bagno-verde-cover.webp', photos: ['img/bagno-verde-1.webp', 'img/bagno-verde-2.webp'] }
+        { title: 'Il bagno azzurro', cover: './webp/044bagnoazz.webp', photos: ['./webp/044bagnoazz.webp'] },
+        { title: 'Il bagno rosa', cover: './webp/045bagnoros.webp', photos: ['./webp/045bagnoros.webp'] },
+        { title: 'Il bagno verde', cover: './webp/046bagnover.webp', photos: ['./webp/046bagnover.webp'] }
       ]
     };
     const VICOLI_PHOTOS = [
-      'img/vicoli-1.webp', 'img/vicoli-2.webp', 'img/vicoli-3.webp',
-      'img/vicoli-4.webp', 'img/vicoli-5.webp', 'img/vicoli-6.webp'
+      './webp/5025vicoli.webp', './webp/5026vicoli.webp', './webp/5027vicoli.webp',
+      './webp/5028vicoli.webp', './webp/5029vicoli.webp', './webp/5030vicoli.webp',
+      './webp/5031vicoli.webp', './webp/5032vicoli.webp', './webp/5033vicoli.webp'
     ];
     let currentVideoTarget = null;
     function openVideoIntro(target) {
