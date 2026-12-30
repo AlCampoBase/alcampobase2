@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" data-vc-generated-classes="cls:6" viewBox="0 0 540 547.373">
+  <defs>
+    <style>
+      .cls-1{fill:#f5821f}
+      .cls-2{fill:none;stroke:#ed1c24;stroke-width:16;stroke-miterlimit:10}
+      .cls-3{fill:#ffffff}
+      .cls-4{fill:url(#linear-gradient-1)}
+      .cls-5{fill:none;stroke:#f15a24;stroke-width:16;stroke-miterlimit:10}
+      .cls-6{font-family:&apos;Acumin Pro&apos;, sans-serif;font-size:72px;fill:#000000}
+      @font-face{font-family:&quot;Acumin Pro&quot;;font-weight:400;font-style:normal;src:url(data:font/otf;base64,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AGMAbwByAHAAbwByAGEAdABlAGQALgAgAEEAbABsACAAUgBpAGcAaAB0AHMAIABSAGUAcwBlAHIAdgBlAGQALgBBAGMAdQBtAGkAbgAgAFAAcgBvAFIAZQBnAHUAbABhAHIAMQAuADAAMQAxADsAQQBEAEIARQA7AEEAYwB1AG0AaQBuAFAAcgBvAC0AUgBlAGcAdQBsAGEAcgA7AEEARABPAEIARQA7ADwAVABrAEQALQAyADYAMAA2ADIALQAzAGMANAA0ADAAOQBmADAAZAA3AGMAMQA3ADkANQBlAGIAYQA5ADUANwAwAGEAZgAwADgAMwBlADMAMABkAGQAYgBjAGUAMgA5ADgAMwAzAD4AVgBlAHIAcwBpAG8AbgAgADEALgAwADEAMQA7AFAAUwAgADEALgAwADsAaABvAHQAYwBvAG4AdgAgADEALgAwAC4AOAA2ADsAbQBhAGsAZQBvAHQAZgAuAGwAaQBiADIALgA1AC4ANgAzADQAMAA2AEEAYwB1AG0AaQBuAFAAcgBvAC0AUgBlAGcAdQBsAGEAcgBBAGMAdQBtAGkAbgAgAGkAcwAgAGUAaQB0AGgAZQByACAAYQAgAHIAZQBnAGkAcwB0AGUAcgBlAGQAIAB0AHIAYQBkAGUAbQBhAHIAawAgAG8AcgAgAGEAIAB0AHIAYQBkAGUAbQBhAHIAawAgAG8AZgAgAEEAZABvAGIAZQAgAFMAeQBzAHQAZQBtAHMAIABJAG4AYwBvAHIAcABvAHIAYQB0AGUAZAAgAGkAbgAgAHQAaABlACAAVQBuAGkAdABlAGQAIABTAHQAYQB0AGUAcwAgAGEAbgBkAC8AbwByACAAbwB0AGgAZQByACAAYwBvAHUAbgB0AHIAaQBlAHMALgBBAGQAbwBiAGUAIABTAHkAcwB0AGUAbQBzACAASQBuAGMAbwByAHAAbwByAGEAdABlAGQAUgBvAGIAZQByAHQAIABTAGwAaQBtAGIAYQBjAGgAaAB0AHQAcAA6AC8ALwB3AHcAdwAuAGEAZABvAGIAZQAuAGMAbwBtAC8AdAB5AHAAZQBoAHQAdABwADoALwAvAHQAeQBwAGUAawBpAHQALgBjAG8AbQAvAGUAdQBsAGEAcwAvADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMQA5ADMAYwA5AAAAAwAAAAAAAP+1ADIAAAAAAAAAAAAAAAAAAAAAAAAAAA==) format(&quot;opentype&quot;)}
+    </style>
+    <clipPath id="clip-path-1">
+      <path d="M0 270 C0 120.883 120.883 0 270 0 C419.117 0 540 120.883 540 270 C540 419.117 419.117 540 270 540 C120.883 540 0 419.117 0 270 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M78.007 270 C78.007 164.309 163.965 78.63 270 78.63 C376.035 78.63 461.993 164.309 461.993 270 C461.993 375.691 376.035 461.37 270 461.37 C163.965 461.37 78.007 375.691 78.007 270 Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-1" x1="-70.917" y1="349.534" x2="365.186" y2="190.806" gradientUnits="userSpaceOnUse">
+      <stop offset="0.394" stop-color="#f57a20"/>
+      <stop offset="0.611" stop-color="#ffc00d"/>
+      <stop offset="0.749" stop-color="#ed2223"/>
+      <stop offset="1" stop-color="#f47621"/>
+    </linearGradient>
+    <clipPath id="clip-path-3">
+      <path d="M63.567 159.043 L118.878 356.022 C118.878 356.022 127.225 353.768 131.408 352.674 C153.334 346.936 194.344 337.279 197.62 337.268 C210.692 337.222 224.573 335.551 236.369 342.138 C252.032 350.885 250.36 373.419 262.995 384.994 C268.533 390.068 275.59 395.704 281.25 398.063 C292.881 402.911 317.741 398.839 317.741 398.839 L334.502 394.599 L532.23 344.7 L392.143 269.673 L483.734 143.056 L274.05 197.053 C274.05 197.053 266.181 198.34 262.212 198.712 C251.135 199.748 231.858 198.635 228.992 197.56 C220.979 194.552 211.597 186.919 204.969 179.17 C195.79 168.438 199.422 150.525 188.137 141.254 C173.604 129.313 136.75 136.333 136.75 136.333 Z"/>
+    </clipPath>
+  </defs>
+  <title>bandiera-arancione-logo-png_seeklogo-16185.png</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <circle cx="270" cy="270" r="270" class="cls-1"/>
+      <circle cx="270" cy="270" r="270" class="cls-2" clip-path="url(#clip-path-1)"/>
+    </g>
+    <g>
+      <ellipse cx="270" cy="270" rx="191.993" ry="191.37" class="cls-3"/>
+      <ellipse cx="270" cy="270" rx="191.993" ry="191.37" class="cls-2" clip-path="url(#clip-path-2)"/>
+    </g>
+    <g>
+      <path d="M63.567 159.043 L118.878 356.022 C118.878 356.022 127.225 353.768 131.408 352.674 C153.334 346.936 194.344 337.279 197.62 337.268 C210.692 337.222 224.573 335.551 236.369 342.138 C252.032 350.885 250.36 373.419 262.995 384.994 C268.533 390.068 275.59 395.704 281.25 398.063 C292.881 402.911 317.741 398.839 317.741 398.839 L334.502 394.599 L532.23 344.7 L392.143 269.673 L483.734 143.056 L274.05 197.053 C274.05 197.053 266.181 198.34 262.212 198.712 C251.135 199.748 231.858 198.635 228.992 197.56 C220.979 194.552 211.597 186.919 204.969 179.17 C195.79 168.438 199.422 150.525 188.137 141.254 C173.604 129.313 136.75 136.333 136.75 136.333 Z" class="cls-4"/>
+      <path d="M63.567 159.043 L118.878 356.022 C118.878 356.022 127.225 353.768 131.408 352.674 C153.334 346.936 194.344 337.279 197.62 337.268 C210.692 337.222 224.573 335.551 236.369 342.138 C252.032 350.885 250.36 373.419 262.995 384.994 C268.533 390.068 275.59 395.704 281.25 398.063 C292.881 402.911 317.741 398.839 317.741 398.839 L334.502 394.599 L532.23 344.7 L392.143 269.673 L483.734 143.056 L274.05 197.053 C274.05 197.053 266.181 198.34 262.212 198.712 C251.135 199.748 231.858 198.635 228.992 197.56 C220.979 194.552 211.597 186.919 204.969 179.17 C195.79 168.438 199.422 150.525 188.137 141.254 C173.604 129.313 136.75 136.333 136.75 136.333 Z" class="cls-5" clip-path="url(#clip-path-3)"/>
+    </g>
+    <g id="ARANCIONE">
+      <text transform="matrix(0.767 0.642 -0.642 0.767 80.608 441.78)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">A</tspan></text>
+      <text transform="matrix(0.86 0.51 -0.51 0.86 116.515 473.517)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">R</tspan></text>
+      <text transform="matrix(0.915 0.404 -0.404 0.915 155.897 497.978)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">A</tspan></text>
+      <text transform="matrix(0.983 0.184 -0.184 0.983 199.054 516.777)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">N</tspan></text>
+      <text transform="matrix(0.996 -0.087 0.087 0.996 256.31 528.365)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">C</tspan></text>
+      <text transform="matrix(0.987 -0.161 0.161 0.987 304.432 524.238)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">I</tspan></text>
+      <text transform="matrix(0.961 -0.277 0.277 0.961 321.781 519.569)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">O</tspan></text>
+      <text transform="matrix(0.862 -0.506 0.506 0.862 375.736 500.608)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">N</tspan></text>
+      <text transform="matrix(0.808 -0.589 0.589 0.808 419.124 472.733)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">E</tspan></text>
+    </g>
+    <g id="BANDIERA">
+      <text transform="matrix(0.713 -0.701 0.701 0.713 109.849 143.05)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">B</tspan></text>
+      <text transform="matrix(0.856 -0.518 0.518 0.856 143.499 108.926)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">A</tspan></text>
+      <text transform="matrix(0.951 -0.308 0.308 0.951 184.717 84.542)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">N</tspan></text>
+      <text transform="matrix(0.999 -0.033 0.033 0.999 234.085 67.917)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">D</tspan></text>
+      <text transform="matrix(0.988 0.155 -0.155 0.988 285.35 68.074)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">I</tspan></text>
+      <text transform="matrix(0.957 0.291 -0.291 0.957 305.384 69.549)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">E</tspan></text>
+      <text transform="matrix(0.842 0.539 -0.539 0.842 351.111 85.686)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">R</tspan></text>
+      <text transform="matrix(0.702 0.712 -0.712 0.702 389.672 111.272)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">A</tspan></text>
+    </g>
+  </g>
+</svg>
