@@ -563,24 +563,36 @@
           <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
         </svg>
       </a>
-      <div class="text-center leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;color:#000000;">
+      <div class="text-center leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:700;font-size:15px;color:#000000;" data-i18n-html="header.address">
         CASA VACANZE<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)
       </div>
-      <nav class="relative dropdown-wrapper" aria-label="Menu principale">
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="relative" aria-label="Selezione lingua">
+          <label for="lang-select" class="sr-only">Lingua</label>
+          <select id="lang-select" onchange="setLanguage(this.value)" class="px-3 py-2 rounded-lg border border-[#f12911]/30 bg-white hover:bg-[#f12911]/10 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#f12911]/40" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:16px;color:#f12911;">
+            <option value="it">IT · Italiano</option>
+            <option value="en">EN · English</option>
+            <option value="fr">FR · Français</option>
+            <option value="de">DE · Deutsch</option>
+            <option value="es">ES · Español</option>
+          </select>
+        </div>
+        <nav class="relative dropdown-wrapper" aria-label="Menu principale">
         <button id="dropdown-btn" type="button" class="flex items-center gap-2 px-4 py-2 rounded-lg border border-[#f12911]/30 hover:bg-[#f12911]/10 transition-colors cursor-pointer" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;color:#f12911;" aria-expanded="false">
-          <span>Menu</span>
+          <span data-i18n="nav.menu">Menu</span>
           <i data-lucide="chevron-down" class="w-5 h-5"></i>
         </button>
         <div id="dropdown-menu" class="dropdown-menu">
-          <a href="#la-casa">La casa</a>
-          <a href="#parco">Il Parco Nazionale</a>
-          <a href="#esperienze">Esperienze</a>
-          <a href="#servizi">Servizi</a>
-          <a href="#recensioni">Recensioni</a>
-          <a href="#mappa">Mappa</a>
-          <a href="#prenota">Contatti</a>
+          <a href="#la-casa" data-i18n="nav.casa">La casa</a>
+          <a href="#parco" data-i18n="nav.parco">Il Parco Nazionale</a>
+          <a href="#esperienze" data-i18n="nav.esperienze">Esperienze</a>
+          <a href="#servizi" data-i18n="nav.servizi">Servizi</a>
+          <a href="#recensioni" data-i18n="nav.recensioni">Recensioni</a>
+          <a href="#mappa" data-i18n="nav.mappa">Mappa</a>
+          <a href="#prenota" data-i18n="nav.contatti">Contatti</a>
         </div>
       </nav>
+      </div>
     </div>
   </header>
   <main id="top">
@@ -601,28 +613,28 @@
           <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
         </svg>
         </div>
-        <h1 class="leading-tight mb-8" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:50px;letter-spacing:3.5px;">
+        <h1 data-i18n-html="hero.title" class="leading-tight mb-8" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:50px;letter-spacing:3.5px;">
           Il tuo rifugio<br> tra le vette<br> d’Abruzzo
         </h1>
         <div class="hero-media-wrap hero-media-wrap--lg" data-effect="kenburns-crossfade" data-interval="2500">
           <img src="./webp/1000civitella.webp" alt="Panorama di Civitella Alfedena nel Parco Nazionale d'Abruzzo" class="hero-photo is-active" />
           <img src="" alt="" aria-hidden="true" class="hero-photo is-incoming" />
         </div>
-        <p class="max-w-4xl mx-auto mb-10 leading-snug" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:45px;letter-spacing:1px;">
+        <p data-i18n-html="hero.subtitle" class="max-w-4xl mx-auto mb-10 leading-snug" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:45px;letter-spacing:1px;">
           Nel cuore di <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> dove i vicoli in pietra incontrano<br> i sentieri silenziosi dei faggi secolari,<br> del lupo, dei cervi e dell’orso marsicano
         </p>
         <div class="max-w-4xl mx-auto bg-white/95 text-black rounded-2xl p-5 shadow-2xl border-2 border-[#f12911]/40">
           <form id="hero-search-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end text-left">
             <div>
-              <label for="hero-checkin" class="block font-josefin font-bold text-sm mb-1">Data di check-in</label>
+              <label for="hero-checkin" data-i18n="hero.checkin" class="block font-josefin font-bold text-sm mb-1">Data di check-in</label>
               <input type="date" id="hero-checkin" required class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white" />
             </div>
             <div>
-              <label for="hero-checkout" class="block font-josefin font-bold text-sm mb-1">Data di check-out</label>
+              <label for="hero-checkout" data-i18n="hero.checkout" class="block font-josefin font-bold text-sm mb-1">Data di check-out</label>
               <input type="date" id="hero-checkout" required class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white" />
             </div>
             <div>
-              <label for="hero-guests" class="block font-josefin font-bold text-sm mb-1">Numero ospiti</label>
+              <label for="hero-guests" data-i18n="hero.guests" class="block font-josefin font-bold text-sm mb-1">Numero ospiti</label>
               <select id="hero-guests" class="w-full px-3 py-2.5 rounded-lg border border-black/25 font-josefin text-base bg-white">
                 <option value="2">2 ospiti</option>
                 <option value="3">3 ospiti</option>
@@ -635,14 +647,14 @@
                 <option value="10">10 ospiti</option>
               </select>
             </div>
-            <button type="submit" class="w-full py-3 px-4 rounded-lg bg-[#f12911] hover:bg-[#d1200a] text-white font-josefin font-extrabold text-lg transition-colors cursor-pointer">
+            <button type="submit" data-i18n="hero.cta" class="w-full py-3 px-4 rounded-lg bg-[#f12911] hover:bg-[#d1200a] text-white font-josefin font-extrabold text-lg transition-colors cursor-pointer">
               Cerca e Calcola
             </button>
           </form>
           <div class="mt-4 pt-3 border-t border-black/10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm font-josefin font-semibold text-black/80">
-            <span>&bull; Durata minima del soggiorno: 2 notti</span>
-            <span>&bull; Prenotazione diretta senza commissioni</span>
-            <span>&bull; Tre camini e legna inclusa</span>
+            <span data-i18n="hero.note1">&bull; Durata minima del soggiorno: 2 notti</span>
+            <span data-i18n="hero.note2">&bull; Prenotazione diretta senza commissioni</span>
+            <span data-i18n="hero.note3">&bull; Tre camini e legna inclusa</span>
           </div>
         </div>
       </div>
@@ -652,35 +664,35 @@
       <div class="max-w-5xl mx-auto text-center reveal">
         <div class="section-eyebrow mb-4">
           <span class="eyebrow-line"></span>
-          <span>La casa e l’ospitalità</span>
+          <span data-i18n="casa.eyebrow">La casa e l’ospitalità</span>
           <span class="eyebrow-line"></span>
         </div>
-        <h2 class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:45px;font-weight:800;">
+        <h2 data-i18n-html="casa.title" class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:45px;font-weight:800;">
           Pietra viva, legni caldi,<br>vista sulle montagne<br> e sul lago di Barrea
         </h2>
-        <p class="max-w-4xl mx-auto mb-14 leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+        <p data-i18n-html="casa.desc" class="max-w-4xl mx-auto mb-14 leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
           <span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> nasce dal restauro conservativo della nostra casa<br> di famiglia situata nell'area pedonale del centro<br> storico di Civitella Alfedena <br> Pensata per escursionisti, famiglie e amanti della quiete,<br> unisce il fascino autentico delle case di montagna<br> abruzzesi ai comfort contemporanei<br> Dopo una giornata sui sentieri della Val di Rose o un'alba alla ricerca del camoscio, rientra e goditi il calore del camino scoppiettante, gusta un buon calice di vino o sorseggia una tisana alle erbe del Parco e assapora il silenzio stellato a oltre mille metri di quota
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
           <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
             <i data-lucide="bed" class="w-8 h-8 text-[#f12911]"></i>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">4 camere</div>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">+ divano letto</div>
+            <div data-i18n="casa.stat1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">4 camere</div>
+            <div data-i18n="casa.stat1s" style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">+ divano letto</div>
           </div>
           <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
             <i data-lucide="home" class="w-8 h-8 text-[#f12911]"></i>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">250 mq</div>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ampi spazi comuni</div>
+            <div data-i18n="casa.stat2" style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">250 mq</div>
+            <div data-i18n="casa.stat2s" style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ampi spazi comuni</div>
           </div>
           <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
             <i data-lucide="users" class="w-8 h-8 text-[#f12911]"></i>
             <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">2-10</div>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ospiti</div>
+            <div data-i18n="casa.stat3s" style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">ospiti</div>
           </div>
           <div class="bg-[#ebe3d9] border border-black/20 rounded-2xl p-6 flex flex-col items-center gap-2 shadow-sm">
             <i data-lucide="flame" class="w-8 h-8 text-[#f12911]"></i>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">3 camini</div>
-            <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">riscaldamento autonomo</div>
+            <div data-i18n="casa.stat4" style="font-family:'Josefin Sans',sans-serif;font-weight:700;text-transform:lowercase;font-size:20px;color:#000000;">3 camini</div>
+            <div data-i18n="casa.stat4s" style="font-family:'Josefin Sans',sans-serif;font-weight:400;text-transform:lowercase;font-size:20px;color:#000000;">riscaldamento autonomo</div>
           </div>
         </div>
       </div>
@@ -689,10 +701,10 @@
     <section id="galleria" class="py-20 px-6">
       <div class="max-w-7xl mx-auto reveal">
         <div class="text-center mb-10">
-          <h2 class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;text-transform:uppercase;font-size:40px;letter-spacing:1px;text-shadow: 0 0 12px rgba(234, 168, 82, 0.9), 0 0 24px rgba(234, 168, 82, 0.55);">
+          <h2 data-i18n="gal.title" class="mb-3" style="font-family:'Fredericka the Great',serif;font-weight:800;text-transform:uppercase;font-size:40px;letter-spacing:1px;text-shadow: 0 0 12px rgba(234, 168, 82, 0.9), 0 0 24px rgba(234, 168, 82, 0.55);">
             Uno sguardo dentro e fuori
           </h2>
-          <p style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-style:italic;font-size:22px;">
+          <p data-i18n="gal.sub" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-style:italic;font-size:22px;">
             Scegli da dove iniziare la tua visita
           </p>
         </div>
@@ -796,13 +808,13 @@
         <div class="text-center mb-12">
           <div class="section-eyebrow mb-4">
             <span class="eyebrow-line"></span>
-            <span>Il territorio e il Parco Nazionale</span>
+            <span data-i18n="parco.eyebrow">Il territorio e il Parco Nazionale</span>
             <span class="eyebrow-line"></span>
           </div>
-          <h2 class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:40px;letter-spacing:1px;font-weight:800;">
+          <h2 data-i18n-html="parco.title" class="mb-8 leading-tight" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:40px;letter-spacing:1px;font-weight:800;">
             Civitella Alfedena,<br> un gioiello di pietra <br>nel cuore selvaggio d’Italia
           </h2>
-          <p class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+          <p data-i18n-html="parco.desc" class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
             Con meno di 300 abitanti, <span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Civitella Alfedena</span> è uno dei borghi<br> più piccoli e intatti d'Italia e, da oltre un decennio,<br> <span style="display:inline-flex; align-items:center; justify-content:center; gap:24px; vertical-align:middle;"><img src="./bandieraarancione.svg" alt="Logo Bandiera Arancione del Touring Club Italiano" style="height:88px; width:auto; display:block;" /><span>è <span class="cormorant-extra-italic" style="font-size:35px;">Bandiera Arancione del Touring Club Italiano</span></span></span><br> riconoscimento della qualità turistica e ambientale
             <br><br>
             Arroccato su uno sperone roccioso affacciato sul <span class="cormorant-extra-italic" style="font-size:35px;">lago di Barrea</span>,<br> è il punto di partenza privilegiato per immergersi<br> nella <span class="cormorant-extra-italic" style="font-size:35px;">biodiversità</span> più antica d'Europa<br><br>
@@ -893,10 +905,10 @@
         <div class="text-center mb-10">
           <div class="section-eyebrow mb-4">
             <span class="eyebrow-line"></span>
-            <span>Natura da vivere 365 giorni</span>
+            <span data-i18n="exp.eyebrow">Natura da vivere 365 giorni</span>
             <span class="eyebrow-line"></span>
           </div>
-          <h2 class="mb-6" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+          <h2 data-i18n="exp.title" class="mb-6" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
             ESPERIENZE PER OGNI STAGIONE
           </h2>
           <p class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
@@ -904,14 +916,14 @@
           </p>
         </div>
         <div class="text-center mb-10">
-          <h3 class="mb-4" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:35px;color:#eaa852;">
+          <h3 data-i18n="exp.choose" class="mb-4" style="font-family:'Fredericka the Great',serif;font-weight:800;font-size:35px;color:#eaa852;">
             Scegli la stagione
           </h3>
           <div class="inline-grid grid-cols-2 gap-2 px-6 py-3 bg-[#ebe3d9] rounded-2xl border border-black/15">
-            <button id="tab-estate" type="button" onclick="switchSeason('estate')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer bg-[#f12911] text-[#eaa852] shadow-sm" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
+            <button id="tab-estate" data-i18n="exp.tabSummer" type="button" onclick="switchSeason('estate')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer bg-[#f12911] text-[#eaa852] shadow-sm" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
               Primavera e Estate
             </button>
-            <button id="tab-inverno" type="button" onclick="switchSeason('inverno')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
+            <button id="tab-inverno" data-i18n="exp.tabWinter" type="button" onclick="switchSeason('inverno')" class="px-6 py-3 rounded-xl transition-colors cursor-pointer text-brand-slate" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;">
               Autunno e Inverno
             </button>
           </div>
@@ -980,17 +992,17 @@
         </div>
         <section class="winter-widget" id="civitella-winter-widget" aria-live="polite">
           <div class="widget-header">
-            <h2 class="widget-title">Bollettino Invernale</h2>
+            <h2 data-i18n="weather.title" class="widget-title">Bollettino Invernale</h2>
             <div class="widget-datetime" id="widget-datetime">Caricamento data e ora…</div>
           </div>
           <div class="rows-head">
-            <span>Località</span>
-            <span>Meteo</span>
-            <span style="text-align: right;">Neve</span>
+            <span data-i18n="weather.loc">Località</span>
+            <span data-i18n="weather.meteo">Meteo</span>
+            <span data-i18n="weather.snowCol" style="text-align: right;">Neve</span>
           </div>
           <div class="rows-list" id="widget-rows"></div>
           <div class="widget-footer">
-            <span>Fonte: Open-Meteo (altezza neve modellata, indicativa)</span>
+            <span data-i18n="weather.source">Fonte: Open-Meteo (altezza neve modellata, indicativa)</span>
             <button type="button" class="refresh-btn" id="widget-refresh">Aggiorna</button>
           </div>
         </section>
@@ -1002,13 +1014,13 @@
         <div class="text-center mb-12">
           <div class="section-eyebrow mb-4">
             <span class="eyebrow-line"></span>
-            <span>Comfort e attenzioni</span>
+            <span data-i18n="srv.eyebrow">Comfort e attenzioni</span>
             <span class="eyebrow-line"></span>
           </div>
-          <h2 class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+          <h2 data-i18n-html="srv.title" class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
             TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>
           </h2>
-          <p class="max-w-4xl mx-auto" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+          <p data-i18n-html="srv.sub" class="max-w-4xl mx-auto" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
             Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna
           </p>
         </div>
@@ -1066,10 +1078,10 @@
           <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
         </div>
-        <h2 class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+        <h2 data-i18n="rev.title" class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
           I RACCONTI DI CHI È STATO NOSTRO OSPITE
         </h2>
-        <p class="mb-10" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
+        <p data-i18n="rev.sub" class="mb-10" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
           Le recensioni sono tratte da quelle lasciate su Booking.com e su Google
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1082,7 +1094,7 @@
               </span>
               <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
             </div>
-            <p class="font-cormorant italic text-2xl">Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.</p>
+            <p data-i18n="rev.booking" class="font-cormorant italic text-2xl">Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.</p>
           </a>
           <a href="https://www.google.it/travel/hotels/entity/ChkIr5Lnpe_09LNjGg0vZy8xMW5obDhfd2JxEAE" target="_blank" rel="noopener noreferrer" class="block bg-[#ebe3d9] text-black p-8 rounded-2xl border border-black/20 hover:border-[#f12911] transition-colors text-left">
             <div class="flex items-center justify-between mb-4">
@@ -1095,7 +1107,7 @@
               </span>
               <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
             </div>
-            <p class="font-cormorant italic text-2xl">Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel.</p>
+            <p data-i18n="rev.google" class="font-cormorant italic text-2xl">Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel.</p>
           </a>
         </div>
       </div>
@@ -1106,12 +1118,12 @@
         <div class="grid grid-cols-1 lg:grid-cols-7 gap-10">
           <div class="lg:col-span-4 bg-[#ebe3d9] p-8 rounded-3xl border border-black/15 shadow-lg">
             <div class="section-eyebrow mb-3 w-full justify-center text-center" style="display:flex;width:100%;justify-content:center;text-align:center;text-transform:uppercase;font-size:clamp(11px, 1.5vw, 17px);white-space:nowrap;">
-              <span>richiesta diretta, senza intermediari né commissioni</span>
+              <span data-i18n="book.eyebrow">richiesta diretta, senza intermediari né commissioni</span>
             </div>
-            <h2 class="mb-3" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+            <h2 data-i18n="book.title" class="mb-3" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
               PIANIFICA IL TUO SOGGIORNO
             </h2>
-            <p class="mb-6" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;line-height:1.2;">
+            <p data-i18n-html="book.sub" class="mb-6" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;line-height:1.2;">
               Seleziona le date per ottenere subito una stima trasparente del soggiorno
               <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;">
                 <br>* dati obbligatori
@@ -1121,17 +1133,17 @@
             <form id="booking-form" class="space-y-5">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="book-checkin" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di arrivo (check-in)*</label>
+                  <label for="book-checkin" data-i18n="book.checkin" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di arrivo (check-in)*</label>
                   <input type="date" id="book-checkin" required class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
                 </div>
                 <div>
-                  <label for="book-checkout" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di uscita (check-out)*</label>
+                  <label for="book-checkout" data-i18n="book.checkout" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Data di uscita (check-out)*</label>
                   <input type="date" id="book-checkout" required class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
                 </div>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="book-guests" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Numero ospiti</label>
+                  <label for="book-guests" data-i18n="book.guests" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Numero ospiti</label>
                   <select id="book-guests" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg">
                     <option value="2">2</option>
                     <option value="3">3</option>
@@ -1145,37 +1157,37 @@
                   </select>
                 </div>
                 <div>
-                  <label for="book-extra" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Esigenze speciali</label>
+                  <label for="book-extra" data-i18n="book.extra" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Esigenze speciali</label>
                   <select id="book-extra" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg">
-                    <option value="nessuna">nessuna esigenza extra</option>
-                    <option value="pet">viaggio con animale domestico (+20€ di pulizia)</option>
-                    <option value="culla">richiedo lettino bimbo (gratuito)</option>
+                    <option value="nessuna" data-i18n="book.extraNone">nessuna esigenza extra</option>
+                    <option value="pet" data-i18n="book.extraPet">viaggio con animale domestico (+20€ di pulizia)</option>
+                    <option value="culla" data-i18n="book.extraCrib">richiedo lettino bimbo (gratuito)</option>
                   </select>
                 </div>
               </div>
               <div class="bg-white rounded-2xl p-6 border-2 border-[#f12911]/30">
-                <div style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:25px;" class="mb-2">Stima preventivo per il soggiorno</div>
+                <div data-i18n="book.quoteTitle" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:25px;" class="mb-2">Stima preventivo per il soggiorno</div>
                 <div class="flex flex-wrap items-center justify-between gap-2 text-sm font-josefin text-black/70 mb-2">
                   <span id="quote-nights-text">2 notti</span>
                 </div>
                 <div id="quote-total" class="text-2xl sm:text-3xl" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#000000;">350 €</div>
-                <div class="mt-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">Inclusi legna per i camini; pulizie; biancheria da letto e da bagno</div>
+                <div data-i18n="book.quoteIncl" class="mt-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">Inclusi legna per i camini; pulizie; biancheria da letto e da bagno</div>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="book-name" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Nome e Cognome*</label>
+                  <label for="book-name" data-i18n="book.name" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Nome e Cognome*</label>
                   <input type="text" id="book-name" required placeholder="Mario Rossi" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
                 </div>
                 <div>
-                  <label for="book-contact" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Email o Whatsapp*</label>
+                  <label for="book-contact" data-i18n="book.contact" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Email o Whatsapp*</label>
                   <input type="text" id="book-contact" required placeholder="email o numero di telefono" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg" />
                 </div>
               </div>
               <div>
-                <label for="book-message" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Messaggio o domande (facoltativo)</label>
+                <label for="book-message" data-i18n="book.msg" class="block mb-1" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;">Messaggio o domande (facoltativo)</label>
                 <textarea id="book-message" rows="3" class="w-full px-4 py-3 rounded-xl border border-black/25 bg-white font-josefin text-lg"></textarea>
               </div>
-              <button type="submit" class="w-full py-4 rounded-xl cursor-pointer hover:opacity-95 transition-opacity" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#ffffff;background-color:#f12911;">
+              <button type="submit" data-i18n="book.submit" class="w-full py-4 rounded-xl cursor-pointer hover:opacity-95 transition-opacity" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#ffffff;background-color:#f12911;">
                 Invia richiesta
               </button>
             </form>
@@ -1188,8 +1200,8 @@
           </div>
           <div class="lg:col-span-3 flex flex-col gap-6">
             <div class="bg-[#1b1f2b] text-[#f0efe9] p-7 rounded-3xl shadow-lg text-center space-y-5">
-              <h3 style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;color:#eaa852;">Contattaci</h3>
-              <p style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:30px;text-align:center;line-height:1.25;">Scrivici su whatsapp<br><span style="font-family:'Josefin Sans',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Rispondiamo sempre con piacere</span></p>
+              <h3 data-i18n="contact.title" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:30px;color:#eaa852;">Contattaci</h3>
+              <p data-i18n-html="contact.waSub" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:30px;text-align:center;line-height:1.25;">Scrivici su whatsapp<br><span style="font-family:'Josefin Sans',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Rispondiamo sempre con piacere</span></p>
               <a href="https://wa.me/393335204790" target="_blank" rel="noopener noreferrer" class="block bg-white/10 border border-white/20 rounded-2xl p-5 hover:bg-white/15 transition-colors text-center">
                 <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:30px;color:#25D366;">Whatsapp</div>
                 <div style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:30px;color:#ffffff;">+39 333 5204790</div>
@@ -1198,7 +1210,7 @@
                 <div style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:30px;color:#f12911;">Email</div>
                 <div class="break-all" style="font-family:'Josefin Sans',sans-serif;font-weight:800;font-size:22px;color:#eaa852;">alcampobase.civitella@gmail.com</div>
                 <button type="button" onclick="copyEmail()" class="mt-3 px-4 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-josefin font-bold uppercase tracking-wider cursor-pointer">
-                  <span id="copy-btn-text">Copia</span>
+                  <span id="copy-btn-text" data-i18n="contact.copy">Copia</span>
                 </button>
               </div>
             </div>
@@ -1296,31 +1308,31 @@
           </div>
         </div>
         <div>
-          <h4 class="mb-4" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:800;font-size:15px;">Esplora</h4>
+          <h4 data-i18n="footer.explore" class="mb-4" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:800;font-size:15px;">Esplora</h4>
           <ul class="space-y-2" style="font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:15px;">
-            <li><a href="#la-casa" class="hover:underline">La nostra casa</a></li>
-            <li><a href="#parco" class="hover:underline">Civitella Alfedena e il Parco Nazionale</a></li>
-            <li><a href="#esperienze" class="hover:underline">Esperienze</a></li>
-            <li><a href="#servizi" class="hover:underline">Servizi</a></li>
-            <li><a href="#prenota" class="hover:underline">Prenota</a></li>
+            <li><a href="#la-casa" data-i18n="footer.casa" class="hover:underline">La nostra casa</a></li>
+            <li><a href="#parco" data-i18n="footer.parco" class="hover:underline">Civitella Alfedena e il Parco Nazionale</a></li>
+            <li><a href="#esperienze" data-i18n="nav.esperienze" class="hover:underline">Esperienze</a></li>
+            <li><a href="#servizi" data-i18n="nav.servizi" class="hover:underline">Servizi</a></li>
+            <li><a href="#prenota" data-i18n="footer.book" class="hover:underline">Prenota</a></li>
             <li><button type="button" onclick="openPrivacyModal()" class="hover:underline cursor-pointer">Privacy &amp; Cookie Policy</button></li>
           </ul>
         </div>
         <div class="space-y-4">
           <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex items-start gap-3" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:400;font-size:15px;">
             <i data-lucide="map-pin" class="w-5 h-5 text-[#f12911] shrink-0 mt-0.5"></i>
-            <span>Indirizzo: via Castello, 28 – 67030 Civitella Alfedena (AQ)</span>
+            <span data-i18n="footer.address">Indirizzo: via Castello, 28 – 67030 Civitella Alfedena (AQ)</span>
           </div>
           <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex items-start gap-3" style="font-family:'Josefin Sans',sans-serif;text-transform:uppercase;font-weight:400;font-size:15px;">
             <i data-lucide="clock" class="w-5 h-5 text-[#f12911] shrink-0 mt-0.5"></i>
-            <span>Check-in: dalle 17.00 alle 20.00<br>Check-out: entro le ore 10.00</span>
+            <span data-i18n-html="footer.hours">Check-in: dalle 17.00 alle 20.00<br>Check-out: entro le ore 10.00</span>
           </div>
         </div>
       </div>
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs opacity-75">
         <p>&copy; <span id="current-year">2026</span> Al Campo Base – Casa Vacanze Civitella Alfedena. Tutti i diritti riservati.</p>
         <p class="flex items-center gap-1.5">
-          <span>Ospitalità autentica nel Parco Nazionale d'Abruzzo, Lazio e Molise</span>
+          <span data-i18n="footer.tagline">Ospitalità autentica nel Parco Nazionale d'Abruzzo, Lazio e Molise</span>
           <span class="text-brand-red">&hearts;</span>
         </p>
       </div>
@@ -1334,8 +1346,8 @@
         <button type="button" onclick="openPrivacyModal()" class="underline text-[#8BB9DA] cursor-pointer">Privacy &amp; Cookie Policy</button>.
       </p>
       <div class="flex gap-2 shrink-0">
-        <button type="button" onclick="setCookieConsent('necessary')" class="px-4 py-2 rounded-lg border border-white/30 text-sm font-josefin cursor-pointer">Solo necessari</button>
-        <button type="button" onclick="setCookieConsent('all')" class="px-4 py-2 rounded-lg bg-[#f12911] text-white text-sm font-josefin font-bold cursor-pointer">Accetta tutto</button>
+        <button type="button" data-i18n="cookie.necessary" onclick="setCookieConsent('necessary')" class="px-4 py-2 rounded-lg border border-white/30 text-sm font-josefin cursor-pointer">Solo necessari</button>
+        <button type="button" data-i18n="cookie.all" onclick="setCookieConsent('all')" class="px-4 py-2 rounded-lg bg-[#f12911] text-white text-sm font-josefin font-bold cursor-pointer">Accetta tutto</button>
       </div>
     </div>
   </div>
@@ -1787,6 +1799,330 @@
     if (!localStorage.getItem('acb_cookie_consent')) {
       document.getElementById('cookie-banner').classList.remove('hidden');
     }
+  </script>
+
+  <!-- ==================== DIZIONARIO MULTILINGUA COMPLETO (IT / EN / FR / DE / ES) ==================== -->
+  <script>
+    const I18N = {
+      it: {
+        'meta.title': 'Al Campo Base – Casa Vacanze a Civitella Alfedena (AQ)',
+        'meta.desc': 'Al Campo Base – Casa vacanze in Via Castello, 28 a Civitella Alfedena (AQ), nel cuore del Parco Nazionale d\'Abruzzo, Lazio e Molise. Prenotazione diretta senza commissioni.',
+        'header.address': 'CASA VACANZE<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
+        'nav.menu': 'Menu', 'nav.casa': 'La casa', 'nav.parco': 'Il Parco Nazionale', 'nav.esperienze': 'Esperienze',
+        'nav.servizi': 'Servizi', 'nav.recensioni': 'Recensioni', 'nav.mappa': 'Mappa', 'nav.contatti': 'Contatti',
+        'hero.title': 'Il tuo rifugio<br> tra le vette<br> d’Abruzzo',
+        'hero.subtitle': 'Nel cuore di <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> dove i vicoli in pietra incontrano<br> i sentieri silenziosi dei faggi secolari,<br> del lupo, dei cervi e dell’orso marsicano',
+        'hero.checkin': 'Data di check-in', 'hero.checkout': 'Data di check-out', 'hero.guests': 'Numero ospiti',
+        'hero.cta': 'Cerca e Calcola', 'hero.note1': '• Durata minima del soggiorno: 2 notti',
+        'hero.note2': '• Prenotazione diretta senza commissioni', 'hero.note3': '• Tre camini e legna inclusa',
+        'casa.eyebrow': 'La casa e l’ospitalità',
+        'casa.title': 'Pietra viva, legni caldi,<br>vista sulle montagne<br> e sul lago di Barrea',
+        'casa.desc': '<span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> nasce dal restauro conservativo della nostra casa<br> di famiglia situata nell\'area pedonale del centro<br> storico di Civitella Alfedena <br> Pensata per escursionisti, famiglie e amanti della quiete,<br> unisce il fascino autentico delle case di montagna<br> abruzzesi ai comfort contemporanei<br> Dopo una giornata sui sentieri della Val di Rose o un\'alba alla ricerca del camoscio, rientra e goditi il calore del camino scoppiettante, gusta un buon calice di vino o sorseggia una tisana alle erbe del Parco e assapora il silenzio stellato a oltre mille metri di quota',
+        'casa.stat1': '4 camere', 'casa.stat1s': '+ divano letto',
+        'casa.stat2': '250 mq', 'casa.stat2s': 'ampi spazi comuni',
+        'casa.stat3s': 'ospiti',
+        'casa.stat4': '3 camini', 'casa.stat4s': 'riscaldamento autonomo',
+        'gal.title': 'Uno sguardo dentro e fuori', 'gal.sub': 'Scegli da dove iniziare la tua visita',
+        'parco.eyebrow': 'Il territorio e il Parco Nazionale',
+        'parco.title': 'Civitella Alfedena,<br> un gioiello di pietra <br>nel cuore selvaggio d’Italia',
+        'exp.eyebrow': 'Natura da vivere 365 giorni', 'exp.title': 'ESPERIENZE PER OGNI STAGIONE',
+        'exp.choose': 'Scegli la stagione', 'exp.tabSummer': 'Primavera e Estate', 'exp.tabWinter': 'Autunno e Inverno',
+        'weather.title': 'Bollettino Invernale', 'weather.loc': 'Località', 'weather.meteo': 'Meteo', 'weather.snowCol': 'Neve',
+        'weather.source': 'Fonte: Open-Meteo (altezza neve modellata, indicativa)',
+        'weather.loading': 'Caricamento data e ora…', 'weather.refresh': 'Aggiorna',
+        'srv.eyebrow': 'Comfort e attenzioni',
+        'srv.title': 'TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
+        'srv.sub': 'Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna',
+        'rev.title': 'I RACCONTI DI CHI È STATO NOSTRO OSPITE',
+        'rev.sub': 'Le recensioni sono tratte da quelle lasciate su Booking.com e su Google',
+        'rev.booking': 'Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.',
+        'rev.google': 'Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel.',
+        'book.eyebrow': 'richiesta diretta, senza intermediari né commissioni',
+        'book.title': 'PIANIFICA IL TUO SOGGIORNO',
+        'book.sub': 'Seleziona le date per ottenere subito una stima trasparente del soggiorno<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* dati obbligatori<br>Nota: minimo 2 notti</span>',
+        'book.checkin': 'Data di arrivo (check-in)*', 'book.checkout': 'Data di uscita (check-out)*',
+        'book.guests': 'Numero ospiti', 'book.extra': 'Esigenze speciali',
+        'book.extraNone': 'nessuna esigenza extra', 'book.extraPet': 'viaggio con animale domestico (+20€ di pulizia)',
+        'book.extraCrib': 'richiedo lettino bimbo (gratuito)',
+        'book.quoteTitle': 'Stima preventivo per il soggiorno',
+        'book.quoteIncl': 'Inclusi legna per i camini; pulizie; biancheria da letto e da bagno',
+        'book.name': 'Nome e Cognome*', 'book.contact': 'Email o Whatsapp*',
+        'book.msg': 'Messaggio o domande (facoltativo)', 'book.submit': 'Invia richiesta',
+        'contact.title': 'Contattaci',
+        'contact.waSub': 'Scrivici su whatsapp<br><span style="font-family:\'Josefin Sans\',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Rispondiamo sempre con piacere</span>',
+        'contact.copy': 'Copia',
+        'footer.explore': 'Esplora', 'footer.casa': 'La nostra casa',
+        'footer.parco': 'Civitella Alfedena e il Parco Nazionale', 'footer.book': 'Prenota',
+        'footer.address': 'Indirizzo: via Castello, 28 – 67030 Civitella Alfedena (AQ)',
+        'footer.hours': 'Check-in: dalle 17.00 alle 20.00<br>Check-out: entro le ore 10.00',
+        'footer.tagline': 'Ospitalità autentica nel Parco Nazionale d\'Abruzzo, Lazio e Molise',
+        'cookie.necessary': 'Solo necessari', 'cookie.all': 'Accetta tutto',
+        'casa.guestWord': 'ospiti', 'locale': 'it-IT'
+      },
+      en: {
+        'meta.title': 'Al Campo Base – Holiday Home in Civitella Alfedena (AQ)',
+        'meta.desc': 'Al Campo Base – Holiday home in Via Castello 28, Civitella Alfedena (AQ), in the heart of Abruzzo, Lazio and Molise National Park. Direct booking with no fees.',
+        'header.address': 'HOLIDAY HOME<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
+        'nav.menu': 'Menu', 'nav.casa': 'The house', 'nav.parco': 'National Park', 'nav.esperienze': 'Experiences',
+        'nav.servizi': 'Amenities', 'nav.recensioni': 'Reviews', 'nav.mappa': 'Map', 'nav.contatti': 'Contact',
+        'hero.title': 'Your refuge<br> among the peaks<br> of Abruzzo',
+        'hero.subtitle': 'In the heart of <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> where stone alleys meet<br> the quiet trails of ancient beeches,<br> wolves, deer and the Marsican bear',
+        'hero.checkin': 'Check-in date', 'hero.checkout': 'Check-out date', 'hero.guests': 'Guests',
+        'hero.cta': 'Search & Estimate', 'hero.note1': '• Minimum stay: 2 nights',
+        'hero.note2': '• Direct booking, no commission', 'hero.note3': '• Three fireplaces, firewood included',
+        'casa.eyebrow': 'The house & hospitality',
+        'casa.title': 'Living stone, warm wood,<br>views of the mountains<br> and Lake Barrea',
+        'casa.desc': '<span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> was born from the careful restoration of our family<br> home in the pedestrian historic centre<br> of Civitella Alfedena.<br> Designed for hikers, families and lovers of quiet,<br> it blends authentic Abruzzo mountain charm<br> with modern comfort.<br> After a day on the trails of Val di Rose or watching chamois at dawn, come back to the warmth of a crackling fireplace, a glass of wine or a herbal tea from the Park, and enjoy the starry silence over 1,000 m above sea level.',
+        'casa.stat1': '4 bedrooms', 'casa.stat1s': '+ sofa bed',
+        'casa.stat2': '250 sqm', 'casa.stat2s': 'spacious common areas',
+        'casa.stat3s': 'guests',
+        'casa.stat4': '3 fireplaces', 'casa.stat4s': 'independent heating',
+        'gal.title': 'A look inside and out', 'gal.sub': 'Choose where to start your visit',
+        'parco.eyebrow': 'The territory & National Park',
+        'parco.title': 'Civitella Alfedena,<br> a stone jewel<br> in the wild heart of Italy',
+        'exp.eyebrow': 'Nature 365 days a year', 'exp.title': 'EXPERIENCES FOR EVERY SEASON',
+        'exp.choose': 'Choose the season', 'exp.tabSummer': 'Spring & Summer', 'exp.tabWinter': 'Autumn & Winter',
+        'weather.title': 'Winter Snow Report', 'weather.loc': 'Location', 'weather.meteo': 'Weather', 'weather.snowCol': 'Snow',
+        'weather.source': 'Source: Open-Meteo (modelled snow depth, indicative)',
+        'weather.loading': 'Loading date & time…', 'weather.refresh': 'Refresh',
+        'srv.eyebrow': 'Comfort & care',
+        'srv.title': 'EVERYTHING YOU NEED FOR YOUR STAY<br> IS AT <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
+        'srv.sub': 'We took care of every detail so you only need<br> to pack your backpack and enjoy the mountains',
+        'rev.title': 'STORIES FROM OUR GUESTS',
+        'rev.sub': 'Reviews taken from Booking.com and Google',
+        'rev.booking': 'Read verified reviews and check availability directly on our Booking.com profile.',
+        'rev.google': 'Discover the experiences and ratings left by our guests on Google Travel.',
+        'book.eyebrow': 'direct request, no intermediaries or commissions',
+        'book.title': 'PLAN YOUR STAY',
+        'book.sub': 'Select your dates for an instant, transparent stay estimate<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* required fields<br>Note: minimum 2 nights</span>',
+        'book.checkin': 'Arrival date (check-in)*', 'book.checkout': 'Departure date (check-out)*',
+        'book.guests': 'Guests', 'book.extra': 'Special requests',
+        'book.extraNone': 'no extra needs', 'book.extraPet': 'travelling with a pet (+€20 cleaning)',
+        'book.extraCrib': 'baby cot requested (free)',
+        'book.quoteTitle': 'Estimated total for your stay',
+        'book.quoteIncl': 'Includes firewood, final cleaning, bed linen & towels',
+        'book.name': 'Full Name*', 'book.contact': 'Email or WhatsApp*',
+        'book.msg': 'Message or questions (optional)', 'book.submit': 'Send request',
+        'contact.title': 'Contact us',
+        'contact.waSub': 'Message us on WhatsApp<br><span style="font-family:\'Josefin Sans\',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">We are always happy to reply</span>',
+        'contact.copy': 'Copy',
+        'footer.explore': 'Explore', 'footer.casa': 'Our house',
+        'footer.parco': 'Civitella Alfedena & National Park', 'footer.book': 'Book',
+        'footer.address': 'Address: Via Castello, 28 – 67030 Civitella Alfedena (AQ)',
+        'footer.hours': 'Check-in: 5:00 PM to 8:00 PM<br>Check-out: by 10:00 AM',
+        'footer.tagline': 'Authentic hospitality in the Abruzzo, Lazio and Molise National Park',
+        'cookie.necessary': 'Necessary only', 'cookie.all': 'Accept all',
+        'casa.guestWord': 'guests', 'locale': 'en-GB'
+      },
+      fr: {
+        'meta.title': 'Al Campo Base – Maison de Vacances à Civitella Alfedena (AQ)',
+        'meta.desc': 'Al Campo Base – Maison de vacances Via Castello 28 à Civitella Alfedena (AQ), au cœur du Parc National des Abruzzes. Réservation directe sans commission.',
+        'header.address': 'MAISON DE VACANCES<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
+        'nav.menu': 'Menu', 'nav.casa': 'La maison', 'nav.parco': 'Parc National', 'nav.esperienze': 'Expériences',
+        'nav.servizi': 'Services', 'nav.recensioni': 'Avis', 'nav.mappa': 'Carte', 'nav.contatti': 'Contact',
+        'hero.title': 'Votre refuge<br> parmi les sommets<br> des Abruzzes',
+        'hero.subtitle': 'Au cœur de <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> où les ruelles en pierre rencontrent<br> les sentiers silencieux des hêtres séculaires,<br> du loup, des cerfs et de l’ours marsicain',
+        'hero.checkin': 'Date d’arrivée', 'hero.checkout': 'Date de départ', 'hero.guests': 'Voyageurs',
+        'hero.cta': 'Rechercher & Estimer', 'hero.note1': '• Séjour minimum : 2 nuits',
+        'hero.note2': '• Réservation directe sans commission', 'hero.note3': '• Trois cheminées et bois inclus',
+        'casa.eyebrow': 'La maison et l’hospitalité',
+        'casa.title': 'Pierre vivante, bois chaleureux,<br>vue sur les montagnes<br> et le lac de Barrea',
+        'casa.desc': '<span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> est né de la restauration de notre maison<br> familiale située dans la zone piétonne du centre<br> historique de Civitella Alfedena.<br> Pensée pour les randonneurs, familles et amoureux du calme,<br> elle unit le charme authentique de la montagne<br> au confort contemporain.',
+        'casa.stat1': '4 chambres', 'casa.stat1s': '+ canapé-lit',
+        'casa.stat2': '250 m²', 'casa.stat2s': 'grands espaces communs',
+        'casa.stat3s': 'voyageurs',
+        'casa.stat4': '3 cheminées', 'casa.stat4s': 'chauffage autonome',
+        'gal.title': 'Un regard dedans et dehors', 'gal.sub': 'Choisissez par où commencer votre visite',
+        'parco.eyebrow': 'Le territoire et le Parc National',
+        'parco.title': 'Civitella Alfedena,<br> un joyau de pierre<br> au cœur sauvage de l’Italie',
+        'exp.eyebrow': 'La nature 365 jours par an', 'exp.title': 'EXPÉRIENCES EN TOUTE SAISON',
+        'exp.choose': 'Choisissez la saison', 'exp.tabSummer': 'Printemps et Été', 'exp.tabWinter': 'Automne et Hiver',
+        'weather.title': 'Bulletin Hivernal', 'weather.loc': 'Localité', 'weather.meteo': 'Météo', 'weather.snowCol': 'Neige',
+        'weather.source': 'Source : Open-Meteo (hauteur de neige modélisée, indicative)',
+        'weather.loading': 'Chargement date et heure…', 'weather.refresh': 'Actualiser',
+        'srv.eyebrow': 'Confort et attentions',
+        'srv.title': 'TOUT CE QU’IL FAUT POUR VOTRE SÉJOUR<br> EST <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
+        'srv.sub': 'Nous avons soigné chaque détail pour que vous ne pensiez<br> qu’à préparer votre sac et profiter de la montagne',
+        'rev.title': 'LES RÉCITS DE NOS VOYAGEURS',
+        'rev.sub': 'Avis provenant de Booking.com et Google',
+        'rev.booking': 'Lisez les avis vérifiés et consultez les disponibilités sur notre profil Booking.com.',
+        'rev.google': 'Découvrez les expériences et notes laissées par nos voyageurs sur Google Travel.',
+        'book.eyebrow': 'demande directe, sans intermédiaire ni commission',
+        'book.title': 'PLANIFIEZ VOTRE SÉJOUR',
+        'book.sub': 'Sélectionnez vos dates pour obtenir une estimation transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* champs obligatoires<br>Note : minimum 2 nuits</span>',
+        'book.checkin': 'Date d’arrivée*', 'book.checkout': 'Date de départ*',
+        'book.guests': 'Voyageurs', 'book.extra': 'Besoins particuliers',
+        'book.extraNone': 'aucun besoin supplémentaire', 'book.extraPet': 'avec animal domestique (+20€ ménage)',
+        'book.extraCrib': 'lit bébé demandé (gratuit)',
+        'book.quoteTitle': 'Estimation du séjour',
+        'book.quoteIncl': 'Bois pour les cheminées, ménage et linge inclus',
+        'book.name': 'Nom et Prénom*', 'book.contact': 'Email ou WhatsApp*',
+        'book.msg': 'Message ou questions (facultatif)', 'book.submit': 'Envoyer la demande',
+        'contact.title': 'Contactez-nous',
+        'contact.waSub': 'Écrivez-nous sur WhatsApp<br><span style="font-family:\'Josefin Sans\',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Nous répondons toujours avec plaisir</span>',
+        'contact.copy': 'Copier',
+        'footer.explore': 'Explorer', 'footer.casa': 'Notre maison',
+        'footer.parco': 'Civitella Alfedena et le Parc National', 'footer.book': 'Réserver',
+        'footer.address': 'Adresse : Via Castello, 28 – 67030 Civitella Alfedena (AQ)',
+        'footer.hours': 'Check-in : de 17h00 à 20h00<br>Check-out : avant 10h00',
+        'footer.tagline': 'Hospitalité authentique dans le Parc National des Abruzzes',
+        'cookie.necessary': 'Nécessaires uniquement', 'cookie.all': 'Tout accepter',
+        'casa.guestWord': 'voyageurs', 'locale': 'fr-FR'
+      },
+      de: {
+        'meta.title': 'Al Campo Base – Ferienhaus in Civitella Alfedena (AQ)',
+        'meta.desc': 'Al Campo Base – Ferienhaus in Via Castello 28, Civitella Alfedena (AQ), im Herzen des Nationalparks Abruzzen. Direktbuchung ohne Provision.',
+        'header.address': 'FERIENHAUS<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
+        'nav.menu': 'Menü', 'nav.casa': 'Das Haus', 'nav.parco': 'Nationalpark', 'nav.esperienze': 'Erlebnisse',
+        'nav.servizi': 'Ausstattung', 'nav.recensioni': 'Bewertungen', 'nav.mappa': 'Karte', 'nav.contatti': 'Kontakt',
+        'hero.title': 'Ihr Rückzugsort<br> zwischen den Gipfeln<br> der Abruzzen',
+        'hero.subtitle': 'Im Herzen von <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> wo Steingassen auf<br> die stillen Pfade alter Buchenwälder,<br> Wölfe, Hirsche und den Marsischen Bären treffen',
+        'hero.checkin': 'Anreisedatum', 'hero.checkout': 'Abreisedatum', 'hero.guests': 'Gäste',
+        'hero.cta': 'Suchen & Berechnen', 'hero.note1': '• Mindestaufenthalt: 2 Nächte',
+        'hero.note2': '• Direktbuchung ohne Provision', 'hero.note3': '• Drei Kamine, Brennholz inklusive',
+        'casa.eyebrow': 'Das Haus & Gastfreundschaft',
+        'casa.title': 'Naturstein, warmes Holz,<br>Blick auf die Berge<br> und den Lago di Barrea',
+        'casa.desc': '<span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> entstand aus der liebevollen Restaurierung unseres<br> Familienhauses in der Fußgängerzone der Altstadt<br> von Civitella Alfedena.<br> Für Wanderer, Familien und Ruhesuchende konzipiert,<br> vereint es den authentischen Charme der Abruzzen<br> mit modernem Komfort.',
+        'casa.stat1': '4 Schlafzimmer', 'casa.stat1s': '+ Schlafsofa',
+        'casa.stat2': '250 m²', 'casa.stat2s': 'große Gemeinschaftsräume',
+        'casa.stat3s': 'Gäste',
+        'casa.stat4': '3 Kamine', 'casa.stat4s': 'autonome Heizung',
+        'gal.title': 'Ein Blick nach drinnen und draußen', 'gal.sub': 'Wählen Sie, wo Ihr Rundgang beginnt',
+        'parco.eyebrow': 'Region & Nationalpark',
+        'parco.title': 'Civitella Alfedena,<br> ein Steinjuwel<br> im wilden Herzen Italiens',
+        'exp.eyebrow': 'Natur 365 Tage im Jahr', 'exp.title': 'ERLEBNISSE ZU JEDER JAHRESZEIT',
+        'exp.choose': 'Wählen Sie die Jahreszeit', 'exp.tabSummer': 'Frühling & Sommer', 'exp.tabWinter': 'Herbst & Winter',
+        'weather.title': 'Winterbericht', 'weather.loc': 'Ort', 'weather.meteo': 'Wetter', 'weather.snowCol': 'Schnee',
+        'weather.source': 'Quelle: Open-Meteo (modellierte Schneehöhe, Richtwert)',
+        'weather.loading': 'Datum & Uhrzeit werden geladen…', 'weather.refresh': 'Aktualisieren',
+        'srv.eyebrow': 'Komfort & Details',
+        'srv.title': 'ALLES FÜR IHREN AUFENTHALT<br> FINDEN SIE <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
+        'srv.sub': 'Wir haben an jedes Detail gedacht, damit Sie nur<br> Ihren Rucksack packen und die Berge genießen müssen',
+        'rev.title': 'ERFAHRUNGEN UNSERER GÄSTE',
+        'rev.sub': 'Bewertungen von Booking.com und Google',
+        'rev.booking': 'Lesen Sie verifizierte Bewertungen und prüfen Sie die Verfügbarkeit auf unserem Booking.com-Profil.',
+        'rev.google': 'Entdecken Sie Bewertungen unserer Gäste auf Google Travel.',
+        'book.eyebrow': 'Direktanfrage ohne Vermittler oder Provision',
+        'book.title': 'PLANEN SIE IHREN AUFENTHALT',
+        'book.sub': 'Wählen Sie Ihre Daten für eine sofortige, transparente Schätzung<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* Pflichtfelder<br>Hinweis: mindestens 2 Nächte</span>',
+        'book.checkin': 'Anreisedatum*', 'book.checkout': 'Abreisedatum*',
+        'book.guests': 'Gäste', 'book.extra': 'Besondere Wünsche',
+        'book.extraNone': 'keine Extras', 'book.extraPet': 'mit Haustier (+20€ Reinigung)',
+        'book.extraCrib': 'Babybett gewünscht (kostenlos)',
+        'book.quoteTitle': 'Geschätzter Gesamtpreis',
+        'book.quoteIncl': 'Inklusive Brennholz, Endreinigung, Bettwäsche & Handtücher',
+        'book.name': 'Vor- und Nachname*', 'book.contact': 'E-Mail oder WhatsApp*',
+        'book.msg': 'Nachricht oder Fragen (optional)', 'book.submit': 'Anfrage senden',
+        'contact.title': 'Kontakt',
+        'contact.waSub': 'Schreiben Sie uns auf WhatsApp<br><span style="font-family:\'Josefin Sans\',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Wir antworten immer gerne</span>',
+        'contact.copy': 'Kopieren',
+        'footer.explore': 'Entdecken', 'footer.casa': 'Unser Haus',
+        'footer.parco': 'Civitella Alfedena & Nationalpark', 'footer.book': 'Buchen',
+        'footer.address': 'Adresse: Via Castello, 28 – 67030 Civitella Alfedena (AQ)',
+        'footer.hours': 'Check-in: 17:00 bis 20:00 Uhr<br>Check-out: bis 10:00 Uhr',
+        'footer.tagline': 'Authentische Gastfreundschaft im Nationalpark Abruzzen',
+        'cookie.necessary': 'Nur notwendige', 'cookie.all': 'Alle akzeptieren',
+        'casa.guestWord': 'Gäste', 'locale': 'de-DE'
+      },
+      es: {
+        'meta.title': 'Al Campo Base – Casa de Vacaciones en Civitella Alfedena (AQ)',
+        'meta.desc': 'Al Campo Base – Casa de vacaciones en Via Castello 28, Civitella Alfedena (AQ), en el corazón del Parque Nacional de los Abruzos. Reserva directa sin comisiones.',
+        'header.address': 'CASA DE VACACIONES<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
+        'nav.menu': 'Menú', 'nav.casa': 'La casa', 'nav.parco': 'Parque Nacional', 'nav.esperienze': 'Experiencias',
+        'nav.servizi': 'Servicios', 'nav.recensioni': 'Reseñas', 'nav.mappa': 'Mapa', 'nav.contatti': 'Contacto',
+        'hero.title': 'Tu refugio<br> entre las cumbres<br> de los Abruzos',
+        'hero.subtitle': 'En el corazón de <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> donde los callejones de piedra se encuentran<br> con los senderos silenciosos de hayas centenarias,<br> del lobo, los ciervos y el oso marsicano',
+        'hero.checkin': 'Fecha de entrada', 'hero.checkout': 'Fecha de salida', 'hero.guests': 'Huéspedes',
+        'hero.cta': 'Buscar y Calcular', 'hero.note1': '• Estancia mínima: 2 noches',
+        'hero.note2': '• Reserva directa sin comisiones', 'hero.note3': '• Tres chimeneas con leña incluida',
+        'casa.eyebrow': 'La casa y la hospitalidad',
+        'casa.title': 'Piedra viva, maderas cálidas,<br>vistas a las montañas<br> y al lago de Barrea',
+        'casa.desc': '<span class="cormorant-extra-italic" style="font-size:35px;color:#eaa852;">Al Campo Base</span> nace de la restauración de nuestra casa<br> familiar en la zona peatonal del casco<br> histórico de Civitella Alfedena.<br> Pensada para senderistas, familias y amantes de la calma,<br> une el encanto auténtico de la montaña<br> con el confort moderno.',
+        'casa.stat1': '4 dormitorios', 'casa.stat1s': '+ sofá cama',
+        'casa.stat2': '250 m²', 'casa.stat2s': 'amplios espacios comunes',
+        'casa.stat3s': 'huéspedes',
+        'casa.stat4': '3 chimeneas', 'casa.stat4s': 'calefacción autónoma',
+        'gal.title': 'Una mirada dentro y fuera', 'gal.sub': 'Elige por dónde empezar tu visita',
+        'parco.eyebrow': 'El territorio y el Parque Nacional',
+        'parco.title': 'Civitella Alfedena,<br> una joya de piedra<br> en el corazón salvaje de Italia',
+        'exp.eyebrow': 'Naturaleza 365 días al año', 'exp.title': 'EXPERIENCIAS PARA CADA ESTACIÓN',
+        'exp.choose': 'Elige la estación', 'exp.tabSummer': 'Primavera y Verano', 'exp.tabWinter': 'Otoño e Invierno',
+        'weather.title': 'Boletín Invernal', 'weather.loc': 'Localidad', 'weather.meteo': 'Tiempo', 'weather.snowCol': 'Nieve',
+        'weather.source': 'Fuente: Open-Meteo (altura de nieve modelada, orientativa)',
+        'weather.loading': 'Cargando fecha y hora…', 'weather.refresh': 'Actualizar',
+        'srv.eyebrow': 'Confort y detalles',
+        'srv.title': 'TODO LO QUE NECESITAS PARA TU ESTANCIA<br> ESTÁ EN <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
+        'srv.sub': 'Hemos cuidado cada detalle para que solo tengas<br> que preparar la mochila y disfrutar de la montaña',
+        'rev.title': 'RELATOS DE NUESTROS HUÉSPEDES',
+        'rev.sub': 'Reseñas procedentes de Booking.com y Google',
+        'rev.booking': 'Lee las reseñas verificadas y consulta disponibilidad en nuestro perfil de Booking.com.',
+        'rev.google': 'Descubre las experiencias y valoraciones de nuestros huéspedes en Google Travel.',
+        'book.eyebrow': 'solicitud directa, sin intermediarios ni comisiones',
+        'book.title': 'PLANIFICA TU ESTANCIA',
+        'book.sub': 'Selecciona las fechas para obtener una estimación transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* campos obligatorios<br>Nota: mínimo 2 noches</span>',
+        'book.checkin': 'Fecha de llegada*', 'book.checkout': 'Fecha de salida*',
+        'book.guests': 'Huéspedes', 'book.extra': 'Necesidades especiales',
+        'book.extraNone': 'ninguna necesidad extra', 'book.extraPet': 'con mascota (+20€ limpieza)',
+        'book.extraCrib': 'solicito cuna (gratis)',
+        'book.quoteTitle': 'Estimación para la estancia',
+        'book.quoteIncl': 'Incluye leña, limpieza, ropa de cama y toallas',
+        'book.name': 'Nombre y Apellidos*', 'book.contact': 'Email o WhatsApp*',
+        'book.msg': 'Mensaje o preguntas (opcional)', 'book.submit': 'Enviar solicitud',
+        'contact.title': 'Contáctanos',
+        'contact.waSub': 'Escríbenos por WhatsApp<br><span style="font-family:\'Josefin Sans\',sans-serif;font-style:italic;font-size:20px;white-space:nowrap;">Siempre respondemos con gusto</span>',
+        'contact.copy': 'Copiar',
+        'footer.explore': 'Explora', 'footer.casa': 'Nuestra casa',
+        'footer.parco': 'Civitella Alfedena y el Parque Nacional', 'footer.book': 'Reservar',
+        'footer.address': 'Dirección: Via Castello, 28 – 67030 Civitella Alfedena (AQ)',
+        'footer.hours': 'Check-in: de 17:00 a 20:00<br>Check-out: antes de las 10:00',
+        'footer.tagline': 'Hospitalidad auténtica en el Parque Nacional de los Abruzos',
+        'cookie.necessary': 'Solo necesarias', 'cookie.all': 'Aceptar todo',
+        'casa.guestWord': 'huéspedes', 'locale': 'es-ES'
+      }
+    };
+
+    let currentLang = localStorage.getItem('acb_lang') || 'it';
+
+    function setLanguage(lang) {
+      if (!I18N[lang]) lang = 'it';
+      currentLang = lang;
+      localStorage.setItem('acb_lang', lang);
+      document.documentElement.lang = lang;
+      const dict = I18N[lang];
+
+      const sel = document.getElementById('lang-select');
+      if (sel && sel.value !== lang) sel.value = lang;
+
+      if (dict['meta.title']) document.title = dict['meta.title'];
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc && dict['meta.desc']) metaDesc.setAttribute('content', dict['meta.desc']);
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.dataset.i18nHtml;
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+
+      const hg = document.getElementById('hero-guests');
+      if (hg) {
+        Array.from(hg.options).forEach((opt) => {
+          opt.textContent = `${opt.value} ${dict['casa.guestWord']}`;
+        });
+      }
+
+      const refreshBtn = document.getElementById('widget-refresh');
+      if (refreshBtn && dict['weather.refresh']) refreshBtn.textContent = dict['weather.refresh'];
+      if (typeof calculateQuote === 'function') calculateQuote();
+      if (typeof loadWinterWidget === 'function') loadWinterWidget();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLanguage(currentLang);
+    });
   </script>
 </body>
 </html>
