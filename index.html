@@ -567,15 +567,44 @@
         CASA VACANZE<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)
       </div>
       <div class="flex items-center gap-3 shrink-0">
-        <div class="relative" aria-label="Selezione lingua">
-          <label for="lang-select" class="sr-only">Lingua</label>
-          <select id="lang-select" onchange="setLanguage(this.value)" class="px-3 py-2 rounded-lg border border-[#f12911]/30 bg-white hover:bg-[#f12911]/10 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#f12911]/40" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:16px;color:#f12911;">
-            <option value="it">IT · Italiano</option>
-            <option value="en">EN · English</option>
-            <option value="fr">FR · Français</option>
-            <option value="de">DE · Deutsch</option>
-            <option value="es">ES · Español</option>
-          </select>
+        <div class="relative" id="lang-dropdown-wrapper" aria-label="Selezione lingua">
+          <button id="lang-btn" type="button" class="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#f12911]/30 bg-white hover:bg-[#f12911]/10 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#f12911]/40" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:16px;color:#f12911;" aria-haspopup="listbox" aria-expanded="false">
+            <span id="lang-btn-flag" class="inline-flex items-center shrink-0"></span>
+            <span id="lang-btn-label">IT</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <ul id="lang-menu" role="listbox" class="hidden absolute right-0 top-full mt-1.5 min-w-[165px] bg-[#f0efe9] border border-black/15 rounded-xl shadow-xl py-1.5 z-[110]" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:15px;">
+            <li>
+              <button type="button" data-lang="it" role="option" class="lang-option w-full flex items-center gap-2.5 px-3.5 py-2 text-left text-[#f12911] hover:bg-[#f12911]/10 transition-colors cursor-pointer">
+                <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#009246"/><rect width="1" height="2" x="1" fill="#ffffff"/><rect width="1" height="2" x="2" fill="#ce2b37"/></svg>
+                <span>IT · Italiano</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-lang="en" role="option" class="lang-option w-full flex items-center gap-2.5 px-3.5 py-2 text-left text-[#f12911] hover:bg-[#f12911]/10 transition-colors cursor-pointer">
+                <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
+                <span>EN · English</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-lang="fr" role="option" class="lang-option w-full flex items-center gap-2.5 px-3.5 py-2 text-left text-[#f12911] hover:bg-[#f12911]/10 transition-colors cursor-pointer">
+                <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#002395"/><rect width="1" height="2" x="1" fill="#ffffff"/><rect width="1" height="2" x="2" fill="#ED2939"/></svg>
+                <span>FR · Français</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-lang="de" role="option" class="lang-option w-full flex items-center gap-2.5 px-3.5 py-2 text-left text-[#f12911] hover:bg-[#f12911]/10 transition-colors cursor-pointer">
+                <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="3" fill="#000000"/><rect width="5" height="2" y="1" fill="#DD0000"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg>
+                <span>DE · Deutsch</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" data-lang="es" role="option" class="lang-option w-full flex items-center gap-2.5 px-3.5 py-2 text-left text-[#f12911] hover:bg-[#f12911]/10 transition-colors cursor-pointer">
+                <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#AA151B"/><rect width="3" height="1" y="0.5" fill="#F1BF00"/></svg>
+                <span>ES · Español</span>
+              </button>
+            </li>
+          </ul>
         </div>
         <nav class="relative dropdown-wrapper" aria-label="Menu principale">
         <button id="dropdown-btn" type="button" class="flex items-center gap-2 px-4 py-2 rounded-lg border border-[#f12911]/30 hover:bg-[#f12911]/10 transition-colors cursor-pointer" style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;color:#f12911;" aria-expanded="false">
@@ -2090,8 +2119,22 @@
       document.documentElement.lang = lang;
       const dict = I18N[lang];
 
-      const sel = document.getElementById('lang-select');
-      if (sel && sel.value !== lang) sel.value = lang;
+      const LANG_FLAGS = {
+        it: '<svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#009246"/><rect width="1" height="2" x="1" fill="#ffffff"/><rect width="1" height="2" x="2" fill="#ce2b37"/></svg>',
+        en: '<svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><clipPath id="s-btn"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t-btn"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s-btn)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t-btn)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>',
+        fr: '<svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#002395"/><rect width="1" height="2" x="1" fill="#ffffff"/><rect width="1" height="2" x="2" fill="#ED2939"/></svg>',
+        de: '<svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 5 3" xmlns="http://www.w3.org/2000/svg"><rect width="5" height="3" fill="#000000"/><rect width="5" height="2" y="1" fill="#DD0000"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg>',
+        es: '<svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#AA151B"/><rect width="3" height="1" y="0.5" fill="#F1BF00"/></svg>'
+      };
+      const flagEl = document.getElementById('lang-btn-flag');
+      const labelEl = document.getElementById('lang-btn-label');
+      if (flagEl) flagEl.innerHTML = LANG_FLAGS[lang] || LANG_FLAGS.it;
+      if (labelEl) labelEl.textContent = lang.toUpperCase();
+      document.querySelectorAll('.lang-option').forEach((opt) => {
+        const isActive = opt.dataset.lang === lang;
+        opt.setAttribute('aria-selected', String(isActive));
+        opt.classList.toggle('bg-[#f12911]/10', isActive);
+      });
 
       if (dict['meta.title']) document.title = dict['meta.title'];
       const metaDesc = document.querySelector('meta[name="description"]');
@@ -2121,6 +2164,37 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      const langBtn = document.getElementById('lang-btn');
+      const langMenu = document.getElementById('lang-menu');
+      const langWrapper = document.getElementById('lang-dropdown-wrapper');
+      if (langBtn && langMenu) {
+        langBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isHidden = langMenu.classList.toggle('hidden');
+          langBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.lang-option').forEach((opt) => {
+          opt.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const chosen = opt.dataset.lang;
+            langMenu.classList.add('hidden');
+            langBtn.setAttribute('aria-expanded', 'false');
+            setLanguage(chosen);
+          });
+        });
+        document.addEventListener('click', (e) => {
+          if (langWrapper && !langWrapper.contains(e.target)) {
+            langMenu.classList.add('hidden');
+            langBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            langMenu.classList.add('hidden');
+            langBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
       setLanguage(currentLang);
     });
   </script>
