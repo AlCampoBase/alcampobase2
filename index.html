@@ -184,12 +184,8 @@
       color: var(--text-main);
     }
     #servizi {
-      background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-alt) 80%, var(--bg-page) 100%) !important;
+      background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-alt) 100%) !important;
       color: #000000;
-    }
-    #recensioni {
-      background: linear-gradient(180deg, var(--bg-page) 0%, var(--bg-page) 80%, var(--bg-alt) 100%) !important;
-      color: var(--text-main);
     }
     #prenota {
       background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-alt) 80%, var(--bg-dark-section) 100%) !important;
@@ -484,39 +480,6 @@
       color: #ffffff !important;
     }
 
-    /* =====================================================================
-       ANIMAZIONE STELLINE RECENSIONI (Pop d'entrata + Bagliore caldo)
-    ===================================================================== */
-    #recensioni .stars-row svg {
-      opacity: 0;
-      transform-origin: center;
-    }
-    #recensioni .reveal.active .stars-row svg {
-      animation:
-        starPopIn 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards,
-        starWarmGlow 2.6s ease-in-out infinite alternate;
-    }
-    #recensioni .reveal.active .stars-row svg:nth-child(1) { animation-delay: 0.05s, 0.65s; }
-    #recensioni .reveal.active .stars-row svg:nth-child(2) { animation-delay: 0.15s, 0.85s; }
-    #recensioni .reveal.active .stars-row svg:nth-child(3) { animation-delay: 0.25s, 1.05s; }
-    #recensioni .reveal.active .stars-row svg:nth-child(4) { animation-delay: 0.35s, 1.25s; }
-    #recensioni .reveal.active .stars-row svg:nth-child(5) { animation-delay: 0.45s, 1.45s; }
-
-    @keyframes starPopIn {
-      0% {
-        opacity: 0;
-        transform: scale(0.35) rotate(-18deg);
-      }
-      70% {
-        opacity: 1;
-        transform: scale(1.16) rotate(4deg);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) rotate(0deg);
-      }
-    }
-
     @keyframes starWarmGlow {
       0% {
         filter: drop-shadow(0 0 2px rgba(255, 215, 0, 0.35))
@@ -616,7 +579,6 @@
           <a href="#parco" data-i18n="nav.parco">Il Parco Nazionale</a>
           <a href="#esperienze" data-i18n="nav.esperienze">Esperienze</a>
           <a href="#servizi" data-i18n="nav.servizi">Servizi</a>
-          <a href="#recensioni" data-i18n="nav.recensioni">Recensioni</a>
           <a href="#mappa" data-i18n="nav.mappa">Mappa</a>
           <a href="#prenota" data-i18n="nav.contatti">Contatti</a>
         </div>
@@ -1094,50 +1056,6 @@
             <h3 data-i18n="srv.8Title" style="font-family:'Fredericka the Great',serif;font-weight:700;font-size:20px;" class="mb-2">Fumetti e libri</h3>
             <p data-i18n="srv.8Desc" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;">Nella sala di lettura trovate libri di avventure e fumetti per i più piccoli</p>
           </div>
-        </div>
-      </div>
-    </section>
-    <!-- ==================== SEZIONE: RECENSIONI ==================== -->
-    <section id="recensioni" class="py-20 px-6">
-      <div class="max-w-5xl mx-auto text-center reveal">
-        <div class="stars-row flex justify-center gap-2 mb-6" aria-label="5 stelle">
-          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#eaa852" stroke="#f12911" stroke-width="0.7"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        </div>
-        <h2 data-i18n="rev.title" class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
-          I RACCONTI DI CHI È STATO NOSTRO OSPITE
-        </h2>
-        <p data-i18n="rev.sub" class="mb-10" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
-          Le recensioni sono tratte da quelle lasciate su Booking.com e su Google
-        </p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <a href="https://www.booking.com/hotel/it/al-campo-base.it.html" target="_blank" rel="noopener noreferrer" class="block bg-[#ebe3d9] text-black p-8 rounded-2xl border border-black/20 hover:border-[#f12911] transition-colors text-left">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center" style="height: 28px;" aria-label="Booking.com">
-                <svg viewBox="0 0 182 32" style="height: 28px; width: auto; display: block;" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Booking.com">
-                  <text x="0" y="25" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="27" letter-spacing="-0.8" fill="#003580">Booking<tspan fill="#009FE3">.com</tspan></text>
-                </svg>
-              </span>
-              <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
-            </div>
-            <p data-i18n="rev.booking" class="font-cormorant italic text-2xl">Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.</p>
-          </a>
-          <a href="https://www.google.it/travel/hotels/entity/ChkIr5Lnpe_09LNjGg0vZy8xMW5obDhfd2JxEAE" target="_blank" rel="noopener noreferrer" class="block bg-[#ebe3d9] text-black p-8 rounded-2xl border border-black/20 hover:border-[#f12911] transition-colors text-left">
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center" style="height: 28px;" aria-label="Google">
-                <svg viewBox="0 0 92 32" style="height: 28px; width: auto; display: block;" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Google">
-                  <text x="0" y="25" font-family="'Product Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="-0.5">
-                    <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan>
-                  </text>
-                </svg>
-              </span>
-              <i data-lucide="external-link" class="w-5 h-5 text-[#f12911]"></i>
-            </div>
-            <p data-i18n="rev.google" class="font-cormorant italic text-2xl">Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel.</p>
-          </a>
         </div>
       </div>
     </section>
@@ -1838,7 +1756,7 @@
         'meta.desc': 'Al Campo Base – Casa vacanze in Via Castello, 28 a Civitella Alfedena (AQ), nel cuore del Parco Nazionale d\'Abruzzo, Lazio e Molise. Prenotazione diretta senza commissioni.',
         'header.address': 'CASA VACANZE<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
         'nav.menu': 'Menu', 'nav.casa': 'La casa', 'nav.parco': 'Il Parco Nazionale', 'nav.esperienze': 'Esperienze',
-        'nav.servizi': 'Servizi', 'nav.recensioni': 'Recensioni', 'nav.mappa': 'Mappa', 'nav.contatti': 'Contatti',
+        'nav.servizi': 'Servizi', 'nav.mappa': 'Mappa', 'nav.contatti': 'Contatti',
         'hero.title': 'Il tuo rifugio<br> tra le vette<br> d’Abruzzo',
         'hero.subtitle': 'Nel cuore di <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> dove i vicoli in pietra incontrano<br> i sentieri silenziosi dei faggi secolari,<br> del lupo, dei cervi e dell’orso marsicano',
         'hero.checkin': 'Data di check-in', 'hero.checkout': 'Data di check-out', 'hero.guests': 'Numero ospiti',
@@ -1862,10 +1780,6 @@
         'srv.eyebrow': 'Comfort e attenzioni',
         'srv.title': 'TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
         'srv.sub': 'Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna',
-        'rev.title': 'I RACCONTI DI CHI È STATO NOSTRO OSPITE',
-        'rev.sub': 'Le recensioni sono tratte da quelle lasciate su Booking.com e su Google',
-        'rev.booking': 'Leggi le recensioni certificate e controlla il calendario delle prenotazioni direttamente sul nostro profilo Booking.com.',
-        'rev.google': 'Scopri le esperienze e le valutazioni lasciate dai nostri ospiti su Google Travel.',
         'book.eyebrow': 'richiesta diretta, senza intermediari né commissioni',
         'book.title': 'PIANIFICA IL TUO SOGGIORNO',
         'book.sub': 'Seleziona le date per ottenere subito una stima trasparente del soggiorno<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* dati obbligatori<br>Nota: minimo 2 notti</span>',
@@ -1946,7 +1860,7 @@
         'meta.desc': 'Al Campo Base – Holiday home in Via Castello 28, Civitella Alfedena (AQ), in the heart of Abruzzo, Lazio and Molise National Park. Direct booking with no fees.',
         'header.address': 'HOLIDAY HOME<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
         'nav.menu': 'Menu', 'nav.casa': 'The house', 'nav.parco': 'National Park', 'nav.esperienze': 'Experiences',
-        'nav.servizi': 'Amenities', 'nav.recensioni': 'Reviews', 'nav.mappa': 'Map', 'nav.contatti': 'Contact',
+        'nav.servizi': 'Amenities', 'nav.mappa': 'Map', 'nav.contatti': 'Contact',
         'hero.title': 'Your refuge<br> among the peaks<br> of Abruzzo',
         'hero.subtitle': 'In the heart of <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> where stone alleys meet<br> the quiet trails of ancient beeches,<br> wolves, deer and the Marsican bear',
         'hero.checkin': 'Check-in date', 'hero.checkout': 'Check-out date', 'hero.guests': 'Guests',
@@ -1970,10 +1884,6 @@
         'srv.eyebrow': 'Comfort & care',
         'srv.title': 'EVERYTHING YOU NEED FOR YOUR STAY<br> IS AT <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
         'srv.sub': 'We took care of every detail so you only need<br> to pack your backpack and enjoy the mountains',
-        'rev.title': 'STORIES FROM OUR GUESTS',
-        'rev.sub': 'Reviews taken from Booking.com and Google',
-        'rev.booking': 'Read verified reviews and check availability directly on our Booking.com profile.',
-        'rev.google': 'Discover the experiences and ratings left by our guests on Google Travel.',
         'book.eyebrow': 'direct request, no intermediaries or commissions',
         'book.title': 'PLAN YOUR STAY',
         'book.sub': 'Select your dates for an instant, transparent stay estimate<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* required fields<br>Note: minimum 2 nights</span>',
@@ -2054,7 +1964,7 @@
         'meta.desc': 'Al Campo Base – Maison de vacances Via Castello 28 à Civitella Alfedena (AQ), au cœur du Parc National des Abruzzes. Réservation directe sans commission.',
         'header.address': 'MAISON DE VACANCES<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
         'nav.menu': 'Menu', 'nav.casa': 'La maison', 'nav.parco': 'Parc National', 'nav.esperienze': 'Expériences',
-        'nav.servizi': 'Services', 'nav.recensioni': 'Avis', 'nav.mappa': 'Carte', 'nav.contatti': 'Contact',
+        'nav.servizi': 'Services', 'nav.mappa': 'Carte', 'nav.contatti': 'Contact',
         'hero.title': 'Votre refuge<br> parmi les sommets<br> des Abruzzes',
         'hero.subtitle': 'Au cœur de <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> où les ruelles en pierre rencontrent<br> les sentiers silencieux des hêtres séculaires,<br> du loup, des cerfs et de l’ours marsicain',
         'hero.checkin': 'Date d’arrivée', 'hero.checkout': 'Date de départ', 'hero.guests': 'Voyageurs',
@@ -2078,10 +1988,6 @@
         'srv.eyebrow': 'Confort et attentions',
         'srv.title': 'TOUT CE QU’IL FAUT POUR VOTRE SÉJOUR<br> EST <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
         'srv.sub': 'Nous avons soigné chaque détail pour que vous ne pensiez<br> qu’à préparer votre sac et profiter de la montagne',
-        'rev.title': 'LES RÉCITS DE NOS VOYAGEURS',
-        'rev.sub': 'Avis provenant de Booking.com et Google',
-        'rev.booking': 'Lisez les avis vérifiés et consultez les disponibilités sur notre profil Booking.com.',
-        'rev.google': 'Découvrez les expériences et notes laissées par nos voyageurs sur Google Travel.',
         'book.eyebrow': 'demande directe, sans intermédiaire ni commission',
         'book.title': 'PLANIFIEZ VOTRE SÉJOUR',
         'book.sub': 'Sélectionnez vos dates pour obtenir une estimation transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* champs obligatoires<br>Note : minimum 2 nuits</span>',
@@ -2162,7 +2068,7 @@
         'meta.desc': 'Al Campo Base – Ferienhaus in Via Castello 28, Civitella Alfedena (AQ), im Herzen des Nationalparks Abruzzen. Direktbuchung ohne Provision.',
         'header.address': 'FERIENHAUS<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
         'nav.menu': 'Menü', 'nav.casa': 'Das Haus', 'nav.parco': 'Nationalpark', 'nav.esperienze': 'Erlebnisse',
-        'nav.servizi': 'Ausstattung', 'nav.recensioni': 'Bewertungen', 'nav.mappa': 'Karte', 'nav.contatti': 'Kontakt',
+        'nav.servizi': 'Ausstattung', 'nav.mappa': 'Karte', 'nav.contatti': 'Kontakt',
         'hero.title': 'Ihr Rückzugsort<br> zwischen den Gipfeln<br> der Abruzzen',
         'hero.subtitle': 'Im Herzen von <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> wo Steingassen auf<br> die stillen Pfade alter Buchenwälder,<br> Wölfe, Hirsche und den Marsischen Bären treffen',
         'hero.checkin': 'Anreisedatum', 'hero.checkout': 'Abreisedatum', 'hero.guests': 'Gäste',
@@ -2186,10 +2092,6 @@
         'srv.eyebrow': 'Komfort & Details',
         'srv.title': 'ALLES FÜR IHREN AUFENTHALT<br> FINDEN SIE <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
         'srv.sub': 'Wir haben an jedes Detail gedacht, damit Sie nur<br> Ihren Rucksack packen und die Berge genießen müssen',
-        'rev.title': 'ERFAHRUNGEN UNSERER GÄSTE',
-        'rev.sub': 'Bewertungen von Booking.com und Google',
-        'rev.booking': 'Lesen Sie verifizierte Bewertungen und prüfen Sie die Verfügbarkeit auf unserem Booking.com-Profil.',
-        'rev.google': 'Entdecken Sie Bewertungen unserer Gäste auf Google Travel.',
         'book.eyebrow': 'Direktanfrage ohne Vermittler oder Provision',
         'book.title': 'PLANEN SIE IHREN AUFENTHALT',
         'book.sub': 'Wählen Sie Ihre Daten für eine sofortige, transparente Schätzung<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* Pflichtfelder<br>Hinweis: mindestens 2 Nächte</span>',
@@ -2270,7 +2172,7 @@
         'meta.desc': 'Al Campo Base – Casa de vacaciones en Via Castello 28, Civitella Alfedena (AQ), en el corazón del Parque Nacional de los Abruzos. Reserva directa sin comisiones.',
         'header.address': 'CASA DE VACACIONES<br>VIA CASTELLO, 28<br>CIVITELLA ALFEDENA (AQ)',
         'nav.menu': 'Menú', 'nav.casa': 'La casa', 'nav.parco': 'Parque Nacional', 'nav.esperienze': 'Experiencias',
-        'nav.servizi': 'Servicios', 'nav.recensioni': 'Reseñas', 'nav.mappa': 'Mapa', 'nav.contatti': 'Contacto',
+        'nav.servizi': 'Servicios', 'nav.mappa': 'Mapa', 'nav.contatti': 'Contacto',
         'hero.title': 'Tu refugio<br> entre las cumbres<br> de los Abruzos',
         'hero.subtitle': 'En el corazón de <span class="cormorant-extra-italic" style="font-size:45px;letter-spacing:1px;color:#eaa852;">Civitella Alfedena</span>,<br> donde los callejones de piedra se encuentran<br> con los senderos silenciosos de hayas centenarias,<br> del lobo, los ciervos y el oso marsicano',
         'hero.checkin': 'Fecha de entrada', 'hero.checkout': 'Fecha de salida', 'hero.guests': 'Huéspedes',
@@ -2294,10 +2196,6 @@
         'srv.eyebrow': 'Confort y detalles',
         'srv.title': 'TODO LO QUE NECESITAS PARA TU ESTANCIA<br> ESTÁ EN <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
         'srv.sub': 'Hemos cuidado cada detalle para que solo tengas<br> que preparar la mochila y disfrutar de la montaña',
-        'rev.title': 'RELATOS DE NUESTROS HUÉSPEDES',
-        'rev.sub': 'Reseñas procedentes de Booking.com y Google',
-        'rev.booking': 'Lee las reseñas verificadas y consulta disponibilidad en nuestro perfil de Booking.com.',
-        'rev.google': 'Descubre las experiencias y valoraciones de nuestros huéspedes en Google Travel.',
         'book.eyebrow': 'solicitud directa, sin intermediarios ni comisiones',
         'book.title': 'PLANIFICA TU ESTANCIA',
         'book.sub': 'Selecciona las fechas para obtener una estimación transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* campos obligatorios<br>Nota: mínimo 2 noches</span>',
