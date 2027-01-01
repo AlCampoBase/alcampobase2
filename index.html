@@ -604,7 +604,7 @@
           <text transform="matrix(0.195 0 0 0.273 49.323 29.253)" x="0" y="0" xml:space="preserve" class="cls-4"><tspan x="0" y="0">AL CAMPO BASE</tspan></text>
         </svg>
         </div>
-        <h1 data-i18n-html="hero.title" class="leading-tight mb-8" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:clamp(24px, 3.85vw, 48px);letter-spacing:clamp(1px, 0.25vw, 3.2px);white-space:nowrap;">
+        <h1 id="hero-title" data-i18n-html="hero.title" class="leading-tight mb-8 mx-auto" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:36px;letter-spacing:0px;white-space:nowrap;display:inline-block;max-width:100%;">
           Il tuo rifugio tra le vette d’Abruzzo
         </h1>
         <div class="hero-media-wrap hero-media-wrap--lg" data-effect="kenburns-crossfade" data-interval="2500">
@@ -2410,6 +2410,39 @@
         e.preventDefault();
       }
     }, true);
+  </script>
+  <!-- ==================== ADATTAMENTO ESATTO TITOLO HERO ALLA LARGHEZZA FOTO ==================== -->
+  <script>
+    function fitHeroTitleToPhoto() {
+      const title = document.getElementById('hero-title');
+      const photoWrap = document.querySelector('.hero-media-wrap--lg');
+      if (!title || !photoWrap) return;
+      const targetWidth = photoWrap.getBoundingClientRect().width;
+      if (targetWidth <= 0) return;
+
+      // Imposta una dimensione di base per misurare la larghezza reale del testo
+      const baseSize = 40;
+      title.style.letterSpacing = '0px';
+      title.style.fontSize = baseSize + 'px';
+      const measured = title.getBoundingClientRect().width;
+      if (measured <= 0) return;
+
+      // Scala il font-size in modo che la larghezza coincida ESATTAMENTE con la foto
+      const newSize = baseSize * (targetWidth / measured);
+      title.style.fontSize = newSize.toFixed(2) + 'px';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      fitHeroTitleToPhoto();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(fitHeroTitleToPhoto);
+      }
+      window.addEventListener('resize', fitHeroTitleToPhoto);
+      const photoWrap = document.querySelector('.hero-media-wrap--lg');
+      if (photoWrap && typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(fitHeroTitleToPhoto).observe(photoWrap);
+      }
+    });
   </script>
 </body>
 </html>
