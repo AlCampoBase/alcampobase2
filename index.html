@@ -2463,5 +2463,55 @@
       setLanguage(currentLang);
     });
   </script>
+  <!-- ==================== CONTROLLO DISPONIBILITÀ CLOUDFLARE ==================== -->
+  <script>
+    const AVAILABILITY_URL = "https://alcampobase-sync.alcampobase-civitella.workers.dev/api/availability";
+    let blockedRanges = [];
+
+    function overlapsRange(startA, endA, startB, endB) {
+      return startA < endB && endA > startB;
+    }
+
+    function isDateRangeAvailable(checkin, checkout) {
+      if (!checkin || !checkout || checkin >= checkout) return false;
+      return !blockedRanges.some((r) => overlapsRange(checkin, checkout, r.start, r.end));
+    }
+
+    async function loadBlockedRanges() {
+      try {
+        const res = await fetch(AVAILABILITY_URL);
+        const data = await res.json();
+        blockedRanges = Array.isArray(data.blockedRanges) ? data.blockedRanges : [];
+      } catch (err) {
+        console.error("Errore nel caricamento disponibilità:", err);
+      }
+    }
+
+    function checkAndWarn(checkinId, checkoutId) {
+      const ci = document.getElementById(checkinId)?.value;
+      const co = document.getElementById(checkoutId)?.value;
+      if (ci && co && !isDateRangeAvailable(ci, co)) {
+        alert("Attenzione: alcune delle date selezionate non sono disponibili.");
+        return false;
+      }
+      return true;
+    }
+
+    loadBlockedRanges();
+
+    document.getElementById("hero-search-form")?.addEventListener("submit", (e) => {
+      if (!checkAndWarn("hero-checkin", "hero-checkout")) {
+        e.stopImmediatePropagation();
+        e.preventDefault();
+      }
+    }, true);
+
+    document.getElementById("booking-form")?.addEventListener("submit", (e) => {
+      if (!checkAndWarn("book-checkin", "book-checkout")) {
+        e.stopImmediatePropagation();
+        e.preventDefault();
+      }
+    }, true);
+  </script>
 </body>
 </html>
