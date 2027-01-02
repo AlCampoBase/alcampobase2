@@ -913,12 +913,12 @@
     <section id="esperienze" class="py-20 px-6">
       <div class="max-w-6xl mx-auto reveal">
         <div class="text-center mb-10">
-          <div class="section-eyebrow mb-4">
-            <span class="eyebrow-line"></span>
+          <div class="section-eyebrow mb-4" style="color: #f12911; text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 20px rgba(255, 255, 255, 0.35);">
+            <span class="eyebrow-line" style="background-color: #f12911; box-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 16px rgba(255, 255, 255, 0.45);"></span>
             <span data-i18n="exp.eyebrow">Natura da vivere 365 giorni</span>
-            <span class="eyebrow-line"></span>
+            <span class="eyebrow-line" style="background-color: #f12911; box-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 16px rgba(255, 255, 255, 0.45);"></span>
           </div>
-          <h2 data-i18n="exp.title" class="mb-6" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
+          <h2 id="exp-title" data-i18n="exp.title" class="mb-8 leading-none mx-auto whitespace-nowrap" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:clamp(12px, 2.3vw, 30px);letter-spacing:0.01em;width:100%;max-width:1180px;text-align:center;transform:scaleY(1.45);transform-origin:center;margin-top:0.5rem;margin-bottom:2.75rem;">
             ESPERIENZE PER OGNI STAGIONE
           </h2>
           <p data-i18n-html="exp.intro" class="max-w-4xl mx-auto leading-relaxed" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
@@ -2591,6 +2591,11 @@
       title.style.marginLeft = 'auto';
       title.style.marginRight = 'auto';
       title.style.textAlign = 'center';
+
+      const expTitle = document.getElementById('exp-title');
+      if (expTitle) {
+        expTitle.style.fontSize = title.style.fontSize;
+      }
     }
     window.addEventListener('resize', fitParcoTitle);
     window.addEventListener('load', fitParcoTitle);
