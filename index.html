@@ -172,8 +172,8 @@
       padding-bottom: 5rem;
     }
     #galleria {
-      background: linear-gradient(180deg, color-mix(in srgb, var(--bg-page) 22%, var(--bg-alt)) 0%, var(--bg-alt) 10%, var(--bg-alt) 90%, color-mix(in srgb, var(--bg-page) 22%, var(--bg-alt)) 100%) !important;
-      color: #000000;
+      background: linear-gradient(180deg, rgba(234, 168, 82, 0.08) 0%, rgba(139, 185, 218, 0.24) 22%, rgba(139, 185, 218, 0.28) 50%, rgba(139, 185, 218, 0.24) 78%, rgba(234, 168, 82, 0.08) 100%) !important;
+      color: #f0efe9;
       padding-top: 6rem;
       padding-bottom: 8rem;
     }
@@ -1000,25 +1000,27 @@
             </div>
           </div>
         </div>
-        <div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-top: 2rem; margin-bottom: 5rem;">
+        <div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-top: 2rem; margin-bottom: -5rem;">
           <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35);"></div>
+          <div class="w-full py-16 px-5" style="background: linear-gradient(180deg, rgba(234, 168, 82, 0.08) 0%, rgba(139, 185, 218, 0.24) 22%, rgba(139, 185, 218, 0.28) 50%, rgba(139, 185, 218, 0.24) 78%, rgba(234, 168, 82, 0.08) 100%);">
+            <section class="winter-widget" id="civitella-winter-widget" aria-live="polite">
+              <div class="widget-header">
+                <h2 data-i18n="weather.title" class="widget-title">Bollettino Invernale</h2>
+                <div class="widget-datetime" id="widget-datetime">Caricamento data e ora…</div>
+              </div>
+              <div class="rows-head">
+                <span data-i18n="weather.loc">Località</span>
+                <span data-i18n="weather.meteo">Meteo</span>
+                <span data-i18n="weather.snowCol" style="text-align: right;">Neve</span>
+              </div>
+              <div class="rows-list" id="widget-rows"></div>
+              <div class="widget-footer">
+                <span data-i18n="weather.source">Fonte: Open-Meteo (altezza neve modellata, indicativa)</span>
+                <button type="button" class="refresh-btn" id="widget-refresh">Aggiorna</button>
+              </div>
+            </section>
+          </div>
         </div>
-        <section class="winter-widget" id="civitella-winter-widget" aria-live="polite">
-          <div class="widget-header">
-            <h2 data-i18n="weather.title" class="widget-title">Bollettino Invernale</h2>
-            <div class="widget-datetime" id="widget-datetime">Caricamento data e ora…</div>
-          </div>
-          <div class="rows-head">
-            <span data-i18n="weather.loc">Località</span>
-            <span data-i18n="weather.meteo">Meteo</span>
-            <span data-i18n="weather.snowCol" style="text-align: right;">Neve</span>
-          </div>
-          <div class="rows-list" id="widget-rows"></div>
-          <div class="widget-footer">
-            <span data-i18n="weather.source">Fonte: Open-Meteo (altezza neve modellata, indicativa)</span>
-            <button type="button" class="refresh-btn" id="widget-refresh">Aggiorna</button>
-          </div>
-        </section>
       </div>
     </section>
     <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35);"></div>
