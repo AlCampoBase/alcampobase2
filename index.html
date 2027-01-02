@@ -196,7 +196,18 @@
       color: var(--text-main);
     }
     #servizi {
-      background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-alt) 100%) !important;
+      background: #1c1f2a !important;
+      color: #f0efe9 !important;
+    }
+    #servizi .section-eyebrow {
+      color: #f12911;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 20px rgba(255, 255, 255, 0.35);
+    }
+    #servizi .eyebrow-line {
+      background-color: #f12911;
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 16px rgba(255, 255, 255, 0.45);
+    }
+    #servizi .grid h3, #servizi .grid p {
       color: #000000;
     }
     #prenota {
@@ -1026,18 +1037,18 @@
     <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35);"></div>
     <!-- ==================== SEZIONE: COMFORT & ATTENZIONI ==================== -->
     <section id="servizi" class="py-20 px-6">
-      <div class="max-w-6xl mx-auto reveal">
+      <div class="max-w-[1180px] mx-auto reveal">
         <div class="text-center mb-12">
-          <div class="section-eyebrow mb-4">
-            <span class="eyebrow-line"></span>
+          <div class="section-eyebrow mb-4" style="color: #f12911; text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 20px rgba(255, 255, 255, 0.35);">
+            <span class="eyebrow-line" style="background-color: #f12911; box-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 16px rgba(255, 255, 255, 0.45);"></span>
             <span data-i18n="srv.eyebrow">Comfort e attenzioni</span>
-            <span class="eyebrow-line"></span>
+            <span class="eyebrow-line" style="background-color: #f12911; box-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 16px rgba(255, 255, 255, 0.45);"></span>
           </div>
-          <h2 data-i18n-html="srv.title" class="mb-4" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-size:30px;font-weight:800;">
-            TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>
+          <h2 id="srv-title" data-i18n-html="srv.title" class="mb-8 leading-none mx-auto whitespace-nowrap" style="font-family:'Fredericka the Great',serif;text-transform:uppercase;font-weight:800;font-size:clamp(12px, 2.3vw, 30px);letter-spacing:0.01em;color:#ffffff;width:100%;max-width:1180px;text-align:center;transform:scaleY(1.45);transform-origin:center;margin-top:0.5rem;margin-bottom:2.75rem;">
+            TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO LO TROVI <span style="color:#eaa852;">AL CAMPO BASE</span>
           </h2>
-          <p data-i18n-html="srv.sub" class="max-w-4xl mx-auto" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:35px;">
-            Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna
+          <p id="srv-subtitle" data-i18n-html="srv.sub" class="mx-auto whitespace-nowrap" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(12px, 2.1vw, 28px);letter-spacing:-0.01em;color:#f0efe9;width:100%;max-width:1180px;text-align:center;">
+            Abbiamo curato ogni dettaglio perché tu debba pensare solo a preparare lo zaino e goderti la montagna
           </p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -1084,6 +1095,7 @@
         </div>
       </div>
     </section>
+    <div class="w-full" style="height: 2px; background-color: #eaa952; box-shadow: 0 0 10px rgba(234, 169, 82, 0.65), 0 0 20px rgba(234, 169, 82, 0.35);"></div>
     <!-- ==================== SEZIONE: PRENOTAZIONE E CONTATTI ==================== -->
     <section id="prenota" class="py-20 px-6">
       <div class="max-w-7xl mx-auto reveal">
@@ -1803,8 +1815,8 @@
         'weather.source': 'Fonte: Open-Meteo (altezza neve modellata, indicativa)',
         'weather.loading': 'Caricamento data e ora…', 'weather.refresh': 'Aggiorna',
         'srv.eyebrow': 'Comfort e attenzioni',
-        'srv.title': 'TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO<br> LO TROVI <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
-        'srv.sub': 'Abbiamo curato ogni dettaglio perché tu debba pensare<br> solo a preparare lo zaino e goderti la montagna',
+        'srv.title': 'TUTTO CIÒ CHE SERVE PER IL TUO SOGGIORNO LO TROVI <span style="color:#eaa852;">AL CAMPO BASE</span>',
+        'srv.sub': 'Abbiamo curato ogni dettaglio perché tu debba pensare solo a preparare lo zaino e goderti la montagna',
         'book.eyebrow': 'richiesta diretta, senza intermediari né commissioni',
         'book.title': 'PIANIFICA IL TUO SOGGIORNO',
         'book.sub': 'Seleziona le date per ottenere subito una stima trasparente del soggiorno<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* dati obbligatori<br>Nota: minimo 2 notti</span>',
@@ -1907,8 +1919,8 @@
         'weather.source': 'Source: Open-Meteo (modelled snow depth, indicative)',
         'weather.loading': 'Loading date & time…', 'weather.refresh': 'Refresh',
         'srv.eyebrow': 'Comfort & care',
-        'srv.title': 'EVERYTHING YOU NEED FOR YOUR STAY<br> IS AT <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
-        'srv.sub': 'We took care of every detail so you only need<br> to pack your backpack and enjoy the mountains',
+        'srv.title': 'EVERYTHING YOU NEED FOR YOUR STAY IS AT <span style="color:#eaa852;">AL CAMPO BASE</span>',
+        'srv.sub': 'We took care of every detail so you only need to pack your backpack and enjoy the mountains',
         'book.eyebrow': 'direct request, no intermediaries or commissions',
         'book.title': 'PLAN YOUR STAY',
         'book.sub': 'Select your dates for an instant, transparent stay estimate<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* required fields<br>Note: minimum 2 nights</span>',
@@ -2011,8 +2023,8 @@
         'weather.source': 'Source : Open-Meteo (hauteur de neige modélisée, indicative)',
         'weather.loading': 'Chargement date et heure…', 'weather.refresh': 'Actualiser',
         'srv.eyebrow': 'Confort et attentions',
-        'srv.title': 'TOUT CE QU’IL FAUT POUR VOTRE SÉJOUR<br> EST <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
-        'srv.sub': 'Nous avons soigné chaque détail pour que vous ne pensiez<br> qu’à préparer votre sac et profiter de la montagne',
+        'srv.title': 'TOUT CE QU’IL FAUT POUR VOTRE SÉJOUR EST <span style="color:#eaa852;">AL CAMPO BASE</span>',
+        'srv.sub': 'Nous avons soigné chaque détail pour que vous ne pensiez qu’à préparer votre sac et profiter de la montagne',
         'book.eyebrow': 'demande directe, sans intermédiaire ni commission',
         'book.title': 'PLANIFIEZ VOTRE SÉJOUR',
         'book.sub': 'Sélectionnez vos dates pour obtenir une estimation transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* champs obligatoires<br>Note : minimum 2 nuits</span>',
@@ -2115,8 +2127,8 @@
         'weather.source': 'Quelle: Open-Meteo (modellierte Schneehöhe, Richtwert)',
         'weather.loading': 'Datum & Uhrzeit werden geladen…', 'weather.refresh': 'Aktualisieren',
         'srv.eyebrow': 'Komfort & Details',
-        'srv.title': 'ALLES FÜR IHREN AUFENTHALT<br> FINDEN SIE <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
-        'srv.sub': 'Wir haben an jedes Detail gedacht, damit Sie nur<br> Ihren Rucksack packen und die Berge genießen müssen',
+        'srv.title': 'ALLES FÜR IHREN AUFENTHALT FINDEN SIE <span style="color:#eaa852;">AL CAMPO BASE</span>',
+        'srv.sub': 'Wir haben an jedes Detail gedacht, damit Sie nur Ihren Rucksack packen und die Berge genießen müssen',
         'book.eyebrow': 'Direktanfrage ohne Vermittler oder Provision',
         'book.title': 'PLANEN SIE IHREN AUFENTHALT',
         'book.sub': 'Wählen Sie Ihre Daten für eine sofortige, transparente Schätzung<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* Pflichtfelder<br>Hinweis: mindestens 2 Nächte</span>',
@@ -2219,8 +2231,8 @@
         'weather.source': 'Fuente: Open-Meteo (altura de nieve modelada, orientativa)',
         'weather.loading': 'Cargando fecha y hora…', 'weather.refresh': 'Actualizar',
         'srv.eyebrow': 'Confort y detalles',
-        'srv.title': 'TODO LO QUE NECESITAS PARA TU ESTANCIA<br> ESTÁ EN <span style="color:#eaa852; -webkit-text-stroke: 0.5px #000000;">AL CAMPO BASE</span>',
-        'srv.sub': 'Hemos cuidado cada detalle para que solo tengas<br> que preparar la mochila y disfrutar de la montaña',
+        'srv.title': 'TODO LO QUE NECESITAS PARA TU ESTANCIA ESTÁ EN <span style="color:#eaa852;">AL CAMPO BASE</span>',
+        'srv.sub': 'Hemos cuidado cada detalle para que solo tengas que preparar la mochila y disfrutar de la montaña',
         'book.eyebrow': 'solicitud directa, sin intermediarios ni comisiones',
         'book.title': 'PLANIFICA TU ESTANCIA',
         'book.sub': 'Selecciona las fechas para obtener una estimación transparente<span style="font-family:\'Cormorant Garamond\',serif;font-style:italic;font-size:15px;"><br>* campos obligatorios<br>Nota: mínimo 2 noches</span>',
@@ -2353,6 +2365,8 @@
       if (typeof fitHeroSubtitle === 'function') fitHeroSubtitle();
       if (typeof fitCasaTitle === 'function') fitCasaTitle();
       if (typeof fitParcoTitle === 'function') fitParcoTitle();
+      if (typeof fitSrvTitle === 'function') fitSrvTitle();
+      if (typeof fitSrvSubtitle === 'function') fitSrvSubtitle();
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -2607,6 +2621,90 @@
     window.addEventListener('load', fitParcoTitle);
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(fitParcoTitle);
+    }
+
+    // Adattamento dinamico del titolo "Tutto ciò che serve..." su una sola riga alla larghezza esatta delle foto in apertura
+    function fitSrvTitle() {
+      const title = document.getElementById('srv-title');
+      const photoWrap = document.querySelector('.hero-media-wrap');
+      if (!title || !photoWrap) return;
+      const targetWidth = photoWrap.getBoundingClientRect().width;
+      if (targetWidth <= 0) return;
+
+      title.style.whiteSpace = 'nowrap';
+      title.style.letterSpacing = '0.01em';
+      title.style.display = 'inline-block';
+      title.style.width = 'auto';
+      title.style.maxWidth = 'none';
+
+      let minSize = 8;
+      let maxSize = 60;
+      let bestSize = 24;
+      for (let i = 0; i < 16; i++) {
+        const mid = (minSize + maxSize) / 2;
+        title.style.fontSize = mid + 'px';
+        const currentWidth = title.getBoundingClientRect().width;
+        if (currentWidth <= targetWidth) {
+          bestSize = mid;
+          minSize = mid;
+        } else {
+          maxSize = mid;
+        }
+      }
+      title.style.fontSize = Math.floor(bestSize * 10) / 10 + 'px';
+      title.style.display = 'block';
+      title.style.width = targetWidth + 'px';
+      title.style.maxWidth = '1180px';
+      title.style.marginLeft = 'auto';
+      title.style.marginRight = 'auto';
+      title.style.textAlign = 'center';
+    }
+    window.addEventListener('resize', fitSrvTitle);
+    window.addEventListener('load', fitSrvTitle);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitSrvTitle);
+    }
+
+    // Adattamento dinamico del sottotitolo "Abbiamo curato ogni dettaglio..." su una sola riga alla larghezza esatta della foto
+    function fitSrvSubtitle() {
+      const sub = document.getElementById('srv-subtitle');
+      const photoWrap = document.querySelector('.hero-media-wrap');
+      if (!sub || !photoWrap) return;
+      const targetWidth = photoWrap.getBoundingClientRect().width;
+      if (targetWidth <= 0) return;
+
+      sub.style.whiteSpace = 'nowrap';
+      sub.style.letterSpacing = '-0.01em';
+      sub.style.display = 'inline-block';
+      sub.style.width = 'auto';
+      sub.style.maxWidth = 'none';
+
+      let minSize = 8;
+      let maxSize = 60;
+      let bestSize = 24;
+      for (let i = 0; i < 16; i++) {
+        const mid = (minSize + maxSize) / 2;
+        sub.style.fontSize = mid + 'px';
+        const currentWidth = sub.getBoundingClientRect().width;
+        if (currentWidth <= targetWidth) {
+          bestSize = mid;
+          minSize = mid;
+        } else {
+          maxSize = mid;
+        }
+      }
+      sub.style.fontSize = Math.floor(bestSize * 10) / 10 + 'px';
+      sub.style.display = 'block';
+      sub.style.width = targetWidth + 'px';
+      sub.style.maxWidth = '1180px';
+      sub.style.marginLeft = 'auto';
+      sub.style.marginRight = 'auto';
+      sub.style.textAlign = 'center';
+    }
+    window.addEventListener('resize', fitSrvSubtitle);
+    window.addEventListener('load', fitSrvSubtitle);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitSrvSubtitle);
     }
   </script>
 </body>
