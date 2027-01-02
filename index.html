@@ -124,7 +124,7 @@
           var(--bg-page) 100%
         );
       color: var(--text-main);
-      padding: 48px 20px 56px;
+      padding: 48px 20px 0;
       border-bottom: none;
       text-align: center;
     }
@@ -166,7 +166,7 @@
        SFUMATURE CONTINUE TRA LE SEZIONI (Nessuna cesura netta)
     ===================================================================== */
     #la-casa {
-      background: linear-gradient(180deg, color-mix(in srgb, var(--bg-page) 82%, #000000) 0%, var(--bg-page) 14%, var(--bg-page) 78%, var(--bg-alt) 100%) !important;
+      background: linear-gradient(180deg, var(--bg-page) 0%, var(--bg-page) 78%, var(--bg-alt) 100%) !important;
       color: var(--text-main);
       padding-top: 6rem;
     }
@@ -616,8 +616,10 @@
         <p id="hero-subtitle" data-i18n-html="hero.subtitle" class="mx-auto mb-16 md:mb-20 leading-snug" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(14px, 2.5vw, 32px);letter-spacing:0.01em;width:100%;max-width:1180px;text-align:center;">
           Nel cuore di <span class="cormorant-extra-italic" style="font-size:inherit;letter-spacing:inherit;color:#eaa852;">Civitella Alfedena</span>, dove i vicoli in pietra incontrano<br> i sentieri silenziosi dei faggi secolari, del lupo, dei cervi e dell’orso marsicano
         </p>
-        <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35); margin-top: 3rem; margin-bottom: 0;"></div>
-        <div class="w-full py-12" style="background: linear-gradient(180deg, rgba(234, 168, 82, 0.08) 0%, rgba(139, 185, 218, 0.24) 22%, rgba(139, 185, 218, 0.28) 50%, rgba(139, 185, 218, 0.24) 78%, rgba(27, 31, 43, 0.35) 100%);">
+      </div>
+      <div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-top: 3rem;">
+        <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35);"></div>
+        <div class="w-full py-12 px-5" style="background: linear-gradient(180deg, rgba(234, 168, 82, 0.08) 0%, rgba(139, 185, 218, 0.24) 22%, rgba(139, 185, 218, 0.28) 50%, rgba(139, 185, 218, 0.24) 78%, rgba(27, 31, 43, 0.0) 100%);">
         <div class="max-w-4xl mx-auto bg-[#e6dccd] text-black rounded-2xl p-6 shadow-[0_0_28px_rgba(234,168,82,0.45),0_20px_50px_rgba(0,0,0,0.5)] border border-[#eaa852]/70" style="margin-top: 0; margin-bottom: 0;">
           <form id="hero-search-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end text-left">
             <div>
@@ -653,8 +655,9 @@
           </div>
         </div>
         </div>
-        <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35); margin-top: 0; margin-bottom: 0;"></div>
+        <div class="w-full" style="height: 2px; background-color: #eaa852; box-shadow: 0 0 10px rgba(234, 168, 82, 0.65), 0 0 20px rgba(234, 168, 82, 0.35);"></div>
       </div>
+      <div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; height: 56px; background: linear-gradient(180deg, rgba(27, 31, 43, 0.0) 0%, var(--bg-page) 100%);"></div>
     </section>
     <!-- ==================== SEZIONE: LA NOSTRA CASA ==================== -->
     <section id="la-casa" class="py-20 px-6">
