@@ -210,6 +210,19 @@
     #servizi .grid h3, #servizi .grid p {
       color: #000000;
     }
+    #servizi .grid > div {
+      border: 1px solid rgba(234, 168, 82, 0.55);
+      box-shadow:
+        0 0 22px rgba(234, 168, 82, 0.28),
+        0 0 46px rgba(234, 168, 82, 0.14);
+      transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    #servizi .grid > div:hover {
+      border-color: rgba(234, 168, 82, 0.85);
+      box-shadow:
+        0 0 28px rgba(234, 168, 82, 0.42),
+        0 0 60px rgba(234, 168, 82, 0.22);
+    }
     #prenota {
       background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg-alt) 80%, var(--bg-dark-section) 100%) !important;
       color: #000000;
